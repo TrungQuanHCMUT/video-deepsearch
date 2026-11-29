@@ -1,0 +1,51 @@
+{
+  "n": 294,
+  "exact_jump_pct": 86.39,
+  "exact_jump_cnt": 254,
+  "accepted_jump_pct": 92.18,
+  "accepted_jump_cnt": 271,
+  "r1_iou03_pct": 80.27,
+  "r1_iou05_pct": 60.2,
+  "r1_iou05_cnt": 177,
+  "r1_iou07_pct": 32.31,
+  "r8_iou05_pct": 75.51,
+  "seek_hit1_pct": 67.69,
+  "seek_hit8_pct": 95.58,
+  "miou_top1_pct": 54.42,
+  "mtgs8_pct": 30.71,
+  "median_latency_s": 4.594,
+  "variant_pairs_n": 31,
+  "variant_both_hit_pct": 48.39,
+  "by_style": {
+    "keyword": {
+      "n": 66,
+      "exact_jump_pct": 84.85,
+      "r1_iou05_pct": 57.58,
+      "seek_hit1_pct": 57.58
+    },
+    "paraphrase": {
+      "n": 51,
+      "exact_jump_pct": 92.16,
+      "r1_iou05_pct": 56.86,
+      "seek_hit1_pct": 64.71
+    },
+    "question": {
+      "n": 63,
+      "exact_jump_pct": 87.3,
+      "r1_iou05_pct": 71.43,
+      "seek_hit1_pct": 58.73
+    },
+    "short_keyword": {
+      "n": 67,
+      "exact_jump_pct": 92.54,
+      "r1_iou05_pct": 56.72,
+      "seek_hit1_pct": 89.55
+    },
+    "visual_desc": {
+      "n": 47,
+      "exact_jump_pct": 72.34,
+      "r1_iou05_pct": 57.45,
+      "seek_hit1_pct": 65.96
+    }
+  }
+}

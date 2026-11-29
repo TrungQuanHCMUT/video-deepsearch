@@ -1,0 +1,5849 @@
+[
+  {
+    "query_id": "en_q001",
+    "video_id": "en_01",
+    "query": "job interviews and entrance exams",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 102,
+      "end_sec": 135,
+      "start_str": "01:42",
+      "end_str": "02:15"
+    },
+    "allowed_interval": {
+      "start_sec": 92,
+      "end_sec": 145,
+      "start_str": "01:32",
+      "end_str": "02:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 102,
+          "end_sec": 135,
+          "start_str": "01:42",
+          "end_str": "02:15"
+        },
+        "allowed": {
+          "start_sec": 92,
+          "end_sec": 145,
+          "start_str": "01:32",
+          "end_str": "02:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Speaker states he will cover key points useful for answering algorithm questions in job interviews and entrance exams.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q002",
+    "video_id": "en_01",
+    "query": "Why does the instructor ask viewers for feedback on audio and video quality?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 145,
+      "end_sec": 190,
+      "start_str": "02:25",
+      "end_str": "03:10"
+    },
+    "allowed_interval": {
+      "start_sec": 135,
+      "end_sec": 200,
+      "start_str": "02:15",
+      "end_str": "03:20"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 145,
+          "end_sec": 190,
+          "start_str": "02:25",
+          "end_str": "03:10"
+        },
+        "allowed": {
+          "start_sec": 135,
+          "end_sec": 200,
+          "start_str": "02:15",
+          "end_str": "03:20"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Spoken-only remark explaining that he previously made videos using presentations, is new to lecturing on a whiteboard, and noticed video and audio results differ across playback devices.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q003",
+    "video_id": "en_01",
+    "query": "step by step procedure computational problem",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_01_g1",
+    "exact_interval": {
+      "start_sec": 195,
+      "end_sec": 235,
+      "start_str": "03:15",
+      "end_str": "03:55"
+    },
+    "allowed_interval": {
+      "start_sec": 185,
+      "end_sec": 245,
+      "start_str": "03:05",
+      "end_str": "04:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 195,
+          "end_sec": 235,
+          "start_str": "03:15",
+          "end_str": "03:55"
+        },
+        "allowed": {
+          "start_sec": 185,
+          "end_sec": 245,
+          "start_str": "03:05",
+          "end_str": "04:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Speaker states the common definition of an algorithm as a step-by-step procedure for solving a computational problem and notes that a program is also a step-by-step procedure.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q004",
+    "video_id": "en_01",
+    "query": "defining both a computational recipe and software code as ordered sequences of instructions",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_01_g1",
+    "exact_interval": {
+      "start_sec": 195,
+      "end_sec": 235,
+      "start_str": "03:15",
+      "end_str": "03:55"
+    },
+    "allowed_interval": {
+      "start_sec": 185,
+      "end_sec": 245,
+      "start_str": "03:05",
+      "end_str": "04:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 195,
+          "end_sec": 235,
+          "start_str": "03:15",
+          "end_str": "03:55"
+        },
+        "allowed": {
+          "start_sec": 185,
+          "end_sec": 245,
+          "start_str": "03:05",
+          "end_str": "04:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Conceptual paraphrase of the same segment (en_01_g1) where the lecturer defines both an algorithm and a program as step-by-step procedures before comparing them.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q005",
+    "video_id": "en_01",
+    "query": "engineering analogy against constructing and tearing down projects by guesswork before planning",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 280,
+      "end_sec": 334,
+      "start_str": "04:40",
+      "end_str": "05:34"
+    },
+    "allowed_interval": {
+      "start_sec": 270,
+      "end_sec": 344,
+      "start_str": "04:30",
+      "end_str": "05:44"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 280,
+          "end_sec": 334,
+          "start_str": "04:40",
+          "end_str": "05:34"
+        },
+        "allowed": {
+          "start_sec": 270,
+          "end_sec": 344,
+          "start_str": "04:30",
+          "end_str": "05:44"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Speaker argues that in engineering you cannot build on a trial-and-error basis—destroying a wrong structure and rebuilding it—whereas software engineers can delete and rewrite code, risking wasted time without prior design.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q006",
+    "video_id": "en_01",
+    "query": "When are algorithms written compared to programs in the software development lifecycle?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_01_g2",
+    "exact_interval": {
+      "start_sec": 365,
+      "end_sec": 404,
+      "start_str": "06:05",
+      "end_str": "06:44"
+    },
+    "allowed_interval": {
+      "start_sec": 355,
+      "end_sec": 414,
+      "start_str": "05:55",
+      "end_str": "06:54"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 365,
+          "end_sec": 404,
+          "start_str": "06:05",
+          "end_str": "06:44"
+        },
+        "allowed": {
+          "start_sec": 355,
+          "end_sec": 414,
+          "start_str": "05:55",
+          "end_str": "06:54"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Speaker summarizes that algorithms are written at design time and programs at implementation time while writing 'Design' (visible 06:15) under 'Algorithm' and 'Implementation' (visible 06:30) under 'Program'.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q007",
+    "video_id": "en_01",
+    "query": "Two-column whiteboard table showing only the first pair of handwritten entries beneath the two underlined headings as the lecturer stands on the far left",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_01_g2",
+    "exact_interval": {
+      "start_sec": 365,
+      "end_sec": 404,
+      "start_str": "06:05",
+      "end_str": "06:44"
+    },
+    "allowed_interval": {
+      "start_sec": 355,
+      "end_sec": 414,
+      "start_str": "05:55",
+      "end_str": "06:54"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 365,
+          "end_sec": 404,
+          "start_str": "06:05",
+          "end_str": "06:44"
+        },
+        "allowed": {
+          "start_sec": 355,
+          "end_sec": 414,
+          "start_str": "05:55",
+          "end_str": "06:54"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Visual match for en_01_g2: frames at 06:15 and 06:30 show the lecturer at the left edge gesturing toward the whiteboard with only the first comparison row written beneath the two underlined headers.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q008",
+    "video_id": "en_01",
+    "query": "Who writes an algorithm versus a program, and what accounting and hospital examples illustrate domain knowledge?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 410,
+      "end_sec": 485,
+      "start_str": "06:50",
+      "end_str": "08:05"
+    },
+    "allowed_interval": {
+      "start_sec": 400,
+      "end_sec": 495,
+      "start_str": "06:40",
+      "end_str": "08:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 410,
+          "end_sec": 485,
+          "start_str": "06:50",
+          "end_str": "08:05"
+        },
+        "allowed": {
+          "start_sec": 400,
+          "end_sec": 495,
+          "start_str": "06:40",
+          "end_str": "08:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Speaker explains that someone with domain knowledge—such as an accountant for accounting software or doctors and hospital staff for a hospital system—designs the algorithm ('Domain knowledge' at 07:45), while a programmer writes the code ('Programmer' at 08:00).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q009",
+    "video_id": "en_01",
+    "query": "Instructor standing with his back to the camera writing the third entry in the right-hand column of the whiteboard list",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 534,
+      "end_sec": 562,
+      "start_str": "08:54",
+      "end_str": "09:22"
+    },
+    "allowed_interval": {
+      "start_sec": 524,
+      "end_sec": 572,
+      "start_str": "08:44",
+      "end_str": "09:32"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 534,
+          "end_sec": 562,
+          "start_str": "08:54",
+          "end_str": "09:22"
+        },
+        "allowed": {
+          "start_sec": 524,
+          "end_sec": 572,
+          "start_str": "08:44",
+          "end_str": "09:32"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 09:00 the lecturer faces away from the camera writing the third item in the right column ('Prog Lang', clearly visible by 09:15) while discussing programming languages like C, C++, Java, and Python.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q010",
+    "video_id": "en_01",
+    "query": "platform neutrality of an abstract procedure versus machine and system dependence of executable code",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 566,
+      "end_sec": 613,
+      "start_str": "09:26",
+      "end_str": "10:13"
+    },
+    "allowed_interval": {
+      "start_sec": 556,
+      "end_sec": 623,
+      "start_str": "09:16",
+      "end_str": "10:23"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 566,
+          "end_sec": 613,
+          "start_str": "09:26",
+          "end_str": "10:13"
+        },
+        "allowed": {
+          "start_sec": 556,
+          "end_sec": 623,
+          "start_str": "09:16",
+          "end_str": "10:23"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Conceptual paraphrase of en_01_g3 contrasting algorithms being independent of machine configuration or OS against programs depending on specific hardware and operating systems such as Linux or Windows.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q011",
+    "video_id": "en_01",
+    "query": "C language syntax for writing algorithms",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 660,
+      "end_sec": 708,
+      "start_str": "11:00",
+      "end_str": "11:48"
+    },
+    "allowed_interval": {
+      "start_sec": 650,
+      "end_sec": 708,
+      "start_str": "10:50",
+      "end_str": "11:48"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 660,
+          "end_sec": 708,
+          "start_str": "11:00",
+          "end_str": "11:48"
+        },
+        "allowed": {
+          "start_sec": 650,
+          "end_sec": 708,
+          "start_str": "10:50",
+          "end_str": "11:48"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "In the closing minute, the speaker explains aloud that because university graduates and even school students know C, he will use C language syntax for writing algorithms so everyone understands without confusion.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q012",
+    "video_id": "en_01",
+    "query": "design time",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 255,
+      "end_sec": 404,
+      "start_str": "04:15",
+      "end_str": "06:44"
+    },
+    "allowed_interval": {
+      "start_sec": 243,
+      "end_sec": 416,
+      "start_str": "04:03",
+      "end_str": "06:56"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 255,
+          "end_sec": 404,
+          "start_str": "04:15",
+          "end_str": "06:44"
+        },
+        "allowed": {
+          "start_sec": 243,
+          "end_sec": 416,
+          "start_str": "04:03",
+          "end_str": "06:56"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (04:15-06:44): Algorithms are written during the design phase/time",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q013",
+    "video_id": "en_01",
+    "query": "domain knowledge",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 405,
+      "end_sec": 485,
+      "start_str": "06:45",
+      "end_str": "08:05"
+    },
+    "allowed_interval": {
+      "start_sec": 393,
+      "end_sec": 497,
+      "start_str": "06:33",
+      "end_str": "08:17"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 405,
+          "end_sec": 485,
+          "start_str": "06:45",
+          "end_str": "08:05"
+        },
+        "allowed": {
+          "start_sec": 393,
+          "end_sec": 497,
+          "start_str": "06:33",
+          "end_str": "08:17"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (06:45-08:05): Designer needs domain knowledge (accounting, hospital)",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q014",
+    "video_id": "en_01",
+    "query": "hardware",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 562,
+      "end_sec": 613,
+      "start_str": "09:22",
+      "end_str": "10:13"
+    },
+    "allowed_interval": {
+      "start_sec": 550,
+      "end_sec": 625,
+      "start_str": "09:10",
+      "end_str": "10:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 562,
+          "end_sec": 613,
+          "start_str": "09:22",
+          "end_str": "10:13"
+        },
+        "allowed": {
+          "start_sec": 550,
+          "end_sec": 625,
+          "start_str": "09:10",
+          "end_str": "10:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (09:22-10:13): Algorithms are hardware/OS independent while programs depend on them",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q015",
+    "video_id": "en_01",
+    "query": "testing",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 613,
+      "end_sec": 663,
+      "start_str": "10:13",
+      "end_str": "11:03"
+    },
+    "allowed_interval": {
+      "start_sec": 601,
+      "end_sec": 675,
+      "start_str": "10:01",
+      "end_str": "11:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 613,
+          "end_sec": 663,
+          "start_str": "10:13",
+          "end_str": "11:03"
+        },
+        "allowed": {
+          "start_sec": 601,
+          "end_sec": 675,
+          "start_str": "10:01",
+          "end_str": "11:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (10:13-11:03): Programs are tested whereas algorithms are analyzed",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q016",
+    "video_id": "en_02",
+    "query": "How does the house pricing analytics example illustrate the computer science view of vectors?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "ocr",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_02_g1",
+    "exact_interval": {
+      "start_sec": 59,
+      "end_sec": 90,
+      "start_str": "00:59",
+      "end_str": "01:30"
+    },
+    "allowed_interval": {
+      "start_sec": 49,
+      "end_sec": 100,
+      "start_str": "00:49",
+      "end_str": "01:40"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 59,
+          "end_sec": 90,
+          "start_str": "00:59",
+          "end_str": "01:30"
+        },
+        "allowed": {
+          "start_sec": 49,
+          "end_sec": 100,
+          "start_str": "00:49",
+          "end_str": "01:40"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Narrator models houses as ordered pairs of square footage and price, displaying a cyan house icon next to '[2,600 ft^2 / $300,000]' (01:00, 01:15), emphasizing that order matters and length two makes it 2D.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q017",
+    "video_id": "en_02",
+    "query": "Light blue cartoon house silhouette next to white square brackets on a black screen with a purple character on the right",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_02_g1",
+    "exact_interval": {
+      "start_sec": 59,
+      "end_sec": 90,
+      "start_str": "00:59",
+      "end_str": "01:30"
+    },
+    "allowed_interval": {
+      "start_sec": 49,
+      "end_sec": 100,
+      "start_str": "00:49",
+      "end_str": "01:40"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 59,
+          "end_sec": 90,
+          "start_str": "00:59",
+          "end_str": "01:30"
+        },
+        "allowed": {
+          "start_sec": 49,
+          "end_sec": 100,
+          "start_str": "00:49",
+          "end_str": "01:40"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Visual match for en_03_g1: frames at 01:00 and 01:15 show a solid cyan house silhouette beside tall white square brackets on the left and a purple pi creature on the right.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q018",
+    "video_id": "en_02",
+    "query": "mathematician perspective ignore him for now",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 90,
+      "end_sec": 125,
+      "start_str": "01:30",
+      "end_str": "02:05"
+    },
+    "allowed_interval": {
+      "start_sec": 80,
+      "end_sec": 135,
+      "start_str": "01:20",
+      "end_str": "02:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 90,
+          "end_sec": 125,
+          "start_str": "01:30",
+          "end_str": "02:05"
+        },
+        "allowed": {
+          "start_sec": 80,
+          "end_sec": 135,
+          "start_str": "01:20",
+          "end_str": "02:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Narrator introduces the mathematician's abstract generalization focused on addition and scaling, noting it is healthy to ignore it until the final video while purple text 'We'll ignore him for now' appears (01:45, 02:00).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q019",
+    "video_id": "en_02",
+    "query": "coordinates vertically square brackets distinguish points",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 200,
+      "end_sec": 245,
+      "start_str": "03:20",
+      "end_str": "04:05"
+    },
+    "allowed_interval": {
+      "start_sec": 190,
+      "end_sec": 255,
+      "start_str": "03:10",
+      "end_str": "04:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 200,
+          "end_sec": 245,
+          "start_str": "03:20",
+          "end_str": "04:05"
+        },
+        "allowed": {
+          "start_sec": 190,
+          "end_sec": 255,
+          "start_str": "03:10",
+          "end_str": "04:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Narrator describes vector coordinates as horizontal and vertical walking instructions ('[-2, 3]' at 03:30, 03:45) and explains the convention of writing them vertically inside square brackets to distinguish vectors from points.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q020",
+    "video_id": "en_02",
+    "query": "Three perpendicular yellow axes in 3D space with a pink arrow decomposed into green, red, and blue orthogonal segments beside a column of three colored numbers",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 250,
+      "end_sec": 285,
+      "start_str": "04:10",
+      "end_str": "04:45"
+    },
+    "allowed_interval": {
+      "start_sec": 240,
+      "end_sec": 295,
+      "start_str": "04:00",
+      "end_str": "04:55"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 250,
+          "end_sec": 285,
+          "start_str": "04:10",
+          "end_str": "04:45"
+        },
+        "allowed": {
+          "start_sec": 240,
+          "end_sec": 295,
+          "start_str": "04:00",
+          "end_str": "04:55"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frames at 04:15 and 04:30 show three orthogonal yellow 3D axes with a pink vector and green, red, and blue step components aligned next to a color-coded vertical triplet of numbers.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q021",
+    "video_id": "en_02",
+    "query": "placing the start of a second arrow onto the arrowhead of the first to combine two displacements",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_02_g2",
+    "exact_interval": {
+      "start_sec": 286,
+      "end_sec": 335,
+      "start_str": "04:46",
+      "end_str": "05:35"
+    },
+    "allowed_interval": {
+      "start_sec": 276,
+      "end_sec": 345,
+      "start_str": "04:36",
+      "end_str": "05:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 286,
+          "end_sec": 335,
+          "start_str": "04:46",
+          "end_str": "05:35"
+        },
+        "allowed": {
+          "start_sec": 276,
+          "end_sec": 345,
+          "start_str": "04:36",
+          "end_str": "05:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Narrator demonstrates geometric vector addition by moving the tail of the pink vector w to the tip of the yellow vector v (05:00, 05:15) and drawing their sum from the origin to the new tip.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q022",
+    "video_id": "en_02",
+    "query": "When is the one time in linear algebra that vectors are allowed to move away from the origin?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "hard",
+    "variant_group": "en_02_g2",
+    "exact_interval": {
+      "start_sec": 286,
+      "end_sec": 335,
+      "start_str": "04:46",
+      "end_str": "05:35"
+    },
+    "allowed_interval": {
+      "start_sec": 276,
+      "end_sec": 345,
+      "start_str": "04:36",
+      "end_str": "05:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 286,
+          "end_sec": 335,
+          "start_str": "04:46",
+          "end_str": "05:35"
+        },
+        "allowed": {
+          "start_sec": 276,
+          "end_sec": 345,
+          "start_str": "04:36",
+          "end_str": "05:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Matches en_03_g2: spoken-only remark noting that the tip-to-tail definition of vector addition is pretty much the only time in linear algebra where vectors stray away from the origin.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q023",
+    "video_id": "en_02",
+    "query": "number line addition 2 + 5",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 345,
+      "end_sec": 368,
+      "start_str": "05:45",
+      "end_str": "06:08"
+    },
+    "allowed_interval": {
+      "start_sec": 335,
+      "end_sec": 378,
+      "start_str": "05:35",
+      "end_str": "06:18"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 345,
+          "end_sec": 368,
+          "start_str": "05:45",
+          "end_str": "06:08"
+        },
+        "allowed": {
+          "start_sec": 335,
+          "end_sec": 378,
+          "start_str": "05:35",
+          "end_str": "06:18"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Narrator compares vector addition to teaching kids '2 + 5' on a number line, showing a yellow arrow of length 2 followed by a pink arrow of length 5 ending at 7 (06:00).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q024",
+    "video_id": "en_02",
+    "query": "How does reorganizing the four-step path explain adding vectors numerically coordinate by coordinate?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 368,
+      "end_sec": 418,
+      "start_str": "06:08",
+      "end_str": "06:58"
+    },
+    "allowed_interval": {
+      "start_sec": 358,
+      "end_sec": 428,
+      "start_str": "05:58",
+      "end_str": "07:08"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 368,
+          "end_sec": 418,
+          "start_str": "06:08",
+          "end_str": "06:58"
+        },
+        "allowed": {
+          "start_sec": 358,
+          "end_sec": 428,
+          "start_str": "05:58",
+          "end_str": "07:08"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Adding '[1, 2] + [3, -1]' (06:15–06:45), narrator breaks the tip-to-tail route into four axis-aligned steps and regroups all horizontal motion as '1 + 3' and all vertical motion as '2 + (-1)'.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q025",
+    "video_id": "en_02",
+    "query": "multiplying every entry in a numeric coordinate list by the same stretching factor",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 475,
+      "end_sec": 505,
+      "start_str": "07:55",
+      "end_str": "08:25"
+    },
+    "allowed_interval": {
+      "start_sec": 465,
+      "end_sec": 515,
+      "start_str": "07:45",
+      "end_str": "08:35"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 475,
+          "end_sec": 505,
+          "start_str": "07:55",
+          "end_str": "08:25"
+        },
+        "allowed": {
+          "start_sec": 465,
+          "end_sec": 515,
+          "start_str": "07:45",
+          "end_str": "08:35"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "While displaying '2 · [3, 1] = [6, 2]' (08:00), narrator explains that multiplying a list-of-numbers vector by a scalar means multiplying each component by that scalar.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q026",
+    "video_id": "en_02",
+    "query": "Five lines of colored source code on the left side of a black screen beside a yellow-bordered curved grid containing a pink character",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 548,
+      "end_sec": 568,
+      "start_str": "09:08",
+      "end_str": "09:28"
+    },
+    "allowed_interval": {
+      "start_sec": 538,
+      "end_sec": 578,
+      "start_str": "08:58",
+      "end_str": "09:38"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 548,
+          "end_sec": 568,
+          "start_str": "09:08",
+          "end_str": "09:28"
+        },
+        "allowed": {
+          "start_sec": 538,
+          "end_sec": 578,
+          "start_str": "08:58",
+          "end_str": "09:38"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 09:15 syntax-highlighted Python animation code sits on the left next to a yellow-framed cyan coordinate grid curving around a pink pi creature on the right as Grant explains coding math animations.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q027",
+    "video_id": "en_02",
+    "query": "physics student",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 22,
+      "end_sec": 60,
+      "start_str": "00:22",
+      "end_str": "01:00"
+    },
+    "allowed_interval": {
+      "start_sec": 10,
+      "end_sec": 72,
+      "start_str": "00:10",
+      "end_str": "01:12"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 22,
+          "end_sec": 60,
+          "start_str": "00:22",
+          "end_str": "01:00"
+        },
+        "allowed": {
+          "start_sec": 10,
+          "end_sec": 72,
+          "start_str": "00:10",
+          "end_str": "01:12"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 140,
+          "end_sec": 152,
+          "start_str": "02:20",
+          "end_str": "02:32"
+        },
+        "allowed": {
+          "start_sec": 128,
+          "end_sec": 164,
+          "start_str": "02:08",
+          "end_str": "02:44"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (00:22-01:00, 02:20-02:32): Physics student perspective on vectors as arrows in space",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q028",
+    "video_id": "en_02",
+    "query": "vector addition",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 111,
+      "end_sec": 123,
+      "start_str": "01:51",
+      "end_str": "02:03"
+    },
+    "allowed_interval": {
+      "start_sec": 99,
+      "end_sec": 135,
+      "start_str": "01:39",
+      "end_str": "02:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 111,
+          "end_sec": 123,
+          "start_str": "01:51",
+          "end_str": "02:03"
+        },
+        "allowed": {
+          "start_sec": 99,
+          "end_sec": 135,
+          "start_str": "01:39",
+          "end_str": "02:15"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 277,
+          "end_sec": 418,
+          "start_str": "04:37",
+          "end_str": "06:58"
+        },
+        "allowed": {
+          "start_sec": 265,
+          "end_sec": 430,
+          "start_str": "04:25",
+          "end_str": "07:10"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 497,
+          "end_sec": 509,
+          "start_str": "08:17",
+          "end_str": "08:29"
+        },
+        "allowed": {
+          "start_sec": 485,
+          "end_sec": 521,
+          "start_str": "08:05",
+          "end_str": "08:41"
+        }
+      }
+    ],
+    "num_occurrences": 3,
+    "evidence": "Short keyword appears across 3 segment(s) (01:51-02:03, 04:37-06:58, 08:17-08:29): Tip-to-tail and numeric vector addition",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q029",
+    "video_id": "en_02",
+    "query": "coordinates",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 133,
+      "end_sec": 285,
+      "start_str": "02:13",
+      "end_str": "04:45"
+    },
+    "allowed_interval": {
+      "start_sec": 121,
+      "end_sec": 297,
+      "start_str": "02:01",
+      "end_str": "04:57"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 133,
+          "end_sec": 285,
+          "start_str": "02:13",
+          "end_str": "04:45"
+        },
+        "allowed": {
+          "start_sec": 121,
+          "end_sec": 297,
+          "start_str": "02:01",
+          "end_str": "04:57"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 366,
+          "end_sec": 415,
+          "start_str": "06:06",
+          "end_str": "06:55"
+        },
+        "allowed": {
+          "start_sec": 354,
+          "end_sec": 427,
+          "start_str": "05:54",
+          "end_str": "07:07"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (02:13-04:45, 06:06-06:55): Representing vectors with numeric coordinates",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q030",
+    "video_id": "en_02",
+    "query": "scalar",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 418,
+      "end_sec": 509,
+      "start_str": "06:58",
+      "end_str": "08:29"
+    },
+    "allowed_interval": {
+      "start_sec": 406,
+      "end_sec": 521,
+      "start_str": "06:46",
+      "end_str": "08:41"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 418,
+          "end_sec": 509,
+          "start_str": "06:58",
+          "end_str": "08:29"
+        },
+        "allowed": {
+          "start_sec": 406,
+          "end_sec": 521,
+          "start_str": "06:46",
+          "end_str": "08:41"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (06:58-08:29): Scaling a vector by a scalar number",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q031",
+    "video_id": "en_03",
+    "query": "graph isomorphism formal definition bijection",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_03_g1",
+    "exact_interval": {
+      "start_sec": 10,
+      "end_sec": 54,
+      "start_str": "00:10",
+      "end_str": "00:54"
+    },
+    "allowed_interval": {
+      "start_sec": 5,
+      "end_sec": 64,
+      "start_str": "00:05",
+      "end_str": "01:04"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 10,
+          "end_sec": 54,
+          "start_str": "00:10",
+          "end_str": "00:54"
+        },
+        "allowed": {
+          "start_sec": 5,
+          "end_sec": 64,
+          "start_str": "00:05",
+          "end_str": "01:04"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 00:10 to 00:54, the blackboard displays the formal definition 'G1 ≅ G2 (G1 is isomorphic to G2) iff ∃f: V1 -> V2 where (i) f is bijective, and (ii) ∀a,b ∈ V1, {a,b} ∈ E1 iff {f(a), f(b)} ∈ E2' while the instructor reads it aloud.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q032",
+    "video_id": "en_03",
+    "query": "mathematical rule requiring a one-to-one vertex correspondence that preserves all connections between two networks",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "hard",
+    "variant_group": "en_03_g1",
+    "exact_interval": {
+      "start_sec": 10,
+      "end_sec": 54,
+      "start_str": "00:10",
+      "end_str": "00:54"
+    },
+    "allowed_interval": {
+      "start_sec": 5,
+      "end_sec": 64,
+      "start_str": "00:05",
+      "end_str": "01:04"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 10,
+          "end_sec": 54,
+          "start_str": "00:10",
+          "end_str": "00:54"
+        },
+        "allowed": {
+          "start_sec": 5,
+          "end_sec": 64,
+          "start_str": "00:05",
+          "end_str": "01:04"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Between 00:10 and 00:54, the lecturer defines structural equivalence using a bijective mapping between vertex sets that preserves every edge relationship between the two graphs.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q033",
+    "video_id": "en_03",
+    "query": "curved white arrow tucking a protruding node from the top right into the interior of a triangle on a black background",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 95,
+      "end_sec": 115,
+      "start_str": "01:35",
+      "end_str": "01:55"
+    },
+    "allowed_interval": {
+      "start_sec": 85,
+      "end_sec": 125,
+      "start_str": "01:25",
+      "end_str": "02:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 95,
+          "end_sec": 115,
+          "start_str": "01:35",
+          "end_str": "01:55"
+        },
+        "allowed": {
+          "start_sec": 85,
+          "end_sec": 125,
+          "start_str": "01:25",
+          "end_str": "02:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Visible at 01:45 (spoken 01:38-01:54): the instructor draws a dashed inner edge and a curved white arrow moving the outer top-right vertex inside the left triangle to match the right triangle.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q034",
+    "video_id": "en_03",
+    "query": "two triangular graphs side by side with matching edges highlighted in green, yellow, light blue, and purple",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 200,
+      "end_sec": 245,
+      "start_str": "03:20",
+      "end_str": "04:05"
+    },
+    "allowed_interval": {
+      "start_sec": 190,
+      "end_sec": 255,
+      "start_str": "03:10",
+      "end_str": "04:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 200,
+          "end_sec": 245,
+          "start_str": "03:20",
+          "end_str": "04:05"
+        },
+        "allowed": {
+          "start_sec": 190,
+          "end_sec": 255,
+          "start_str": "03:10",
+          "end_str": "04:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frames 03:30, 03:45, and 04:00 show corresponding edges across both triangular diagrams highlighted in matching green, yellow, cyan, and purple strokes as each mapped edge pair is verified.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q035",
+    "video_id": "en_03",
+    "query": "How does the instructor show a 10-vertex grid graph is isomorphic to a two-column ladder layout?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 298,
+      "end_sec": 370,
+      "start_str": "04:58",
+      "end_str": "06:10"
+    },
+    "allowed_interval": {
+      "start_sec": 288,
+      "end_sec": 380,
+      "start_str": "04:48",
+      "end_str": "06:20"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 298,
+          "end_sec": 370,
+          "start_str": "04:58",
+          "end_str": "06:10"
+        },
+        "allowed": {
+          "start_sec": 288,
+          "end_sec": 380,
+          "start_str": "04:48",
+          "end_str": "06:20"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 04:58 to 06:10 (frames 05:00-06:00), under 'Another Example', G1 is a 10-node grid and G2 is a two-column step-ladder using the identity mapping f(1)=1 through f(10)=10, revealing that edges only cross between the two columns.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q036",
+    "video_id": "en_03",
+    "query": "bipartite graph definition Va Vb",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_03_g2",
+    "exact_interval": {
+      "start_sec": 374,
+      "end_sec": 422,
+      "start_str": "06:14",
+      "end_str": "07:02"
+    },
+    "allowed_interval": {
+      "start_sec": 364,
+      "end_sec": 432,
+      "start_str": "06:04",
+      "end_str": "07:12"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 374,
+          "end_sec": 422,
+          "start_str": "06:14",
+          "end_str": "07:02"
+        },
+        "allowed": {
+          "start_sec": 364,
+          "end_sec": 432,
+          "start_str": "06:04",
+          "end_str": "07:12"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 06:14 to 07:02 (frames 06:15-07:00), the slide titled 'Bipartite Graphs' defines splitting V into components Va and Vb so every edge e ∈ E has the form {v ∈ Va, v ∈ Vb}.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q037",
+    "video_id": "en_03",
+    "query": "network whose nodes can be divided into two separate groups so every link connects a node from one group to the other",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "hard",
+    "variant_group": "en_03_g2",
+    "exact_interval": {
+      "start_sec": 374,
+      "end_sec": 422,
+      "start_str": "06:14",
+      "end_str": "07:02"
+    },
+    "allowed_interval": {
+      "start_sec": 364,
+      "end_sec": 432,
+      "start_str": "06:04",
+      "end_str": "07:12"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 374,
+          "end_sec": 422,
+          "start_str": "06:14",
+          "end_str": "07:02"
+        },
+        "allowed": {
+          "start_sec": 364,
+          "end_sec": 432,
+          "start_str": "06:04",
+          "end_str": "07:12"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 06:14 to 07:02, the instructor defines bipartite graphs by splitting vertices into two subsets where no two vertices on the same side connect and every edge spans across the two groups.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q038",
+    "video_id": "en_03",
+    "query": "complete bipartite graph K2,3",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 455,
+      "end_sec": 500,
+      "start_str": "07:35",
+      "end_str": "08:20"
+    },
+    "allowed_interval": {
+      "start_sec": 445,
+      "end_sec": 510,
+      "start_str": "07:25",
+      "end_str": "08:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 455,
+          "end_sec": 500,
+          "start_str": "07:35",
+          "end_str": "08:20"
+        },
+        "allowed": {
+          "start_sec": 445,
+          "end_sec": 510,
+          "start_str": "07:25",
+          "end_str": "08:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 07:35 to 08:20 (frames 07:30-08:15), under 'Complete Bipartite Graphs', the lecturer draws K2,3 with two blue vertices on the left each connected to all three blue vertices on the right.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q039",
+    "video_id": "en_03",
+    "query": "What future graph theory topic does the lecturer say will use the edge count of K_{m,n}?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 589,
+      "end_sec": 615,
+      "start_str": "09:49",
+      "end_str": "10:15"
+    },
+    "allowed_interval": {
+      "start_sec": 579,
+      "end_sec": 625,
+      "start_str": "09:39",
+      "end_str": "10:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 589,
+          "end_sec": 615,
+          "start_str": "09:49",
+          "end_str": "10:15"
+        },
+        "allowed": {
+          "start_sec": 579,
+          "end_sec": 625,
+          "start_str": "09:39",
+          "end_str": "10:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Spoken only (09:49-10:08, not written on screen): the instructor remarks that the m*n edge and m+n vertex counts will be used later for a theorem when covering planarity, before laughing that he forgot he had a slide asking the same question.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q040",
+    "video_id": "en_03",
+    "query": "complement of K_{m,n} edge formula K_{3,3}",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 690,
+      "end_sec": 780,
+      "start_str": "11:30",
+      "end_str": "13:00"
+    },
+    "allowed_interval": {
+      "start_sec": 680,
+      "end_sec": 790,
+      "start_str": "11:20",
+      "end_str": "13:10"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 690,
+          "end_sec": 780,
+          "start_str": "11:30",
+          "end_str": "13:00"
+        },
+        "allowed": {
+          "start_sec": 680,
+          "end_sec": 790,
+          "start_str": "11:20",
+          "end_str": "13:10"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 11:30 to 13:00 (frames 11:30-13:00), under 'What does K_{m,n} bar look like?', the lecturer draws K_{3,3}, writes the complement edge formula E_G bar = E_{Km} - E_G in green, and constructs the remaining within-partition edges.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q041",
+    "video_id": "en_03",
+    "query": "two white triangles with orange corner dots drawn directly below a crisscrossed yellow graph and two tall curved vertical ovals",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 815,
+      "end_sec": 842,
+      "start_str": "13:35",
+      "end_str": "14:02"
+    },
+    "allowed_interval": {
+      "start_sec": 805,
+      "end_sec": 852,
+      "start_str": "13:25",
+      "end_str": "14:12"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 815,
+          "end_sec": 842,
+          "start_str": "13:35",
+          "end_str": "14:02"
+        },
+        "allowed": {
+          "start_sec": 805,
+          "end_sec": 852,
+          "start_str": "13:25",
+          "end_str": "14:12"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frame 13:45 (spoken 13:30-14:01) shows the redrawn complement of K_{3,3} as two side-by-side white triangles with orange corner vertices placed directly beneath the yellow bipartite grid and curved vertical loops.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q042",
+    "video_id": "en_03",
+    "query": "When does the instructor accidentally count seven edges in the complement of K_{4,4} and realize he drew one edge twice?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 872,
+      "end_sec": 920,
+      "start_str": "14:32",
+      "end_str": "15:20"
+    },
+    "allowed_interval": {
+      "start_sec": 862,
+      "end_sec": 930,
+      "start_str": "14:22",
+      "end_str": "15:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 872,
+          "end_sec": 920,
+          "start_str": "14:32",
+          "end_str": "15:20"
+        },
+        "allowed": {
+          "start_sec": 862,
+          "end_sec": 930,
+          "start_str": "14:22",
+          "end_str": "15:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 14:32 to 15:20 (frames 14:45-15:15), while redrawing the spiral-like component of K_{4,4} complement, the lecturer counts seven edges by mistake, labels nodes a, b, c, d, catches the duplicated b-to-c edge, and redraws K4 as a square with both diagonals.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q043",
+    "video_id": "en_03",
+    "query": "creator explaining why heavy terminology requires pacing lessons slowly into separate videos",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 983,
+      "end_sec": 1017,
+      "start_str": "16:23",
+      "end_str": "16:57"
+    },
+    "allowed_interval": {
+      "start_sec": 973,
+      "end_sec": 1017,
+      "start_str": "16:13",
+      "end_str": "16:57"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 983,
+          "end_sec": 1017,
+          "start_str": "16:23",
+          "end_str": "16:57"
+        },
+        "allowed": {
+          "start_sec": 973,
+          "end_sec": 1017,
+          "start_str": "16:13",
+          "end_str": "16:57"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Spoken only during the outro (16:23-16:57, while the previous formula remains static on screen): the presenter explains why the video ran long and why he separates term-heavy topics into dedicated videos before pointing viewers to trevtutor.com.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q044",
+    "video_id": "en_03",
+    "query": "isomorphism",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 5,
+      "end_sec": 370,
+      "start_str": "00:05",
+      "end_str": "06:10"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 382,
+      "start_str": "00:00",
+      "end_str": "06:22"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 5,
+          "end_sec": 370,
+          "start_str": "00:05",
+          "end_str": "06:10"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 382,
+          "start_str": "00:00",
+          "end_str": "06:22"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 982,
+          "end_sec": 996,
+          "start_str": "16:22",
+          "end_str": "16:36"
+        },
+        "allowed": {
+          "start_sec": 970,
+          "end_sec": 1008,
+          "start_str": "16:10",
+          "end_str": "16:48"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (00:05-06:10, 16:22-16:36): Definition, examples, and edge-mapping proofs of graph isomorphism",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q045",
+    "video_id": "en_03",
+    "query": "bijection",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 20,
+      "end_sec": 54,
+      "start_str": "00:20",
+      "end_str": "00:54"
+    },
+    "allowed_interval": {
+      "start_sec": 8,
+      "end_sec": 66,
+      "start_str": "00:08",
+      "end_str": "01:06"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 20,
+          "end_sec": 54,
+          "start_str": "00:20",
+          "end_str": "00:54"
+        },
+        "allowed": {
+          "start_sec": 8,
+          "end_sec": 66,
+          "start_str": "00:08",
+          "end_str": "01:06"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 250,
+          "end_sec": 275,
+          "start_str": "04:10",
+          "end_str": "04:35"
+        },
+        "allowed": {
+          "start_sec": 238,
+          "end_sec": 287,
+          "start_str": "03:58",
+          "end_str": "04:47"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (00:20-00:54, 04:10-04:35): Bijective mapping requirement between vertex sets",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q046",
+    "video_id": "en_03",
+    "query": "vertices",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 121,
+      "end_sec": 161,
+      "start_str": "02:01",
+      "end_str": "02:41"
+    },
+    "allowed_interval": {
+      "start_sec": 109,
+      "end_sec": 173,
+      "start_str": "01:49",
+      "end_str": "02:53"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 121,
+          "end_sec": 161,
+          "start_str": "02:01",
+          "end_str": "02:41"
+        },
+        "allowed": {
+          "start_sec": 109,
+          "end_sec": 173,
+          "start_str": "01:49",
+          "end_str": "02:53"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 361,
+          "end_sec": 405,
+          "start_str": "06:01",
+          "end_str": "06:45"
+        },
+        "allowed": {
+          "start_sec": 349,
+          "end_sec": 417,
+          "start_str": "05:49",
+          "end_str": "06:57"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 463,
+          "end_sec": 601,
+          "start_str": "07:43",
+          "end_str": "10:01"
+        },
+        "allowed": {
+          "start_sec": 451,
+          "end_sec": 613,
+          "start_str": "07:31",
+          "end_str": "10:13"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 633,
+          "end_sec": 679,
+          "start_str": "10:33",
+          "end_str": "11:19"
+        },
+        "allowed": {
+          "start_sec": 621,
+          "end_sec": 691,
+          "start_str": "10:21",
+          "end_str": "11:31"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 808,
+          "end_sec": 824,
+          "start_str": "13:28",
+          "end_str": "13:44"
+        },
+        "allowed": {
+          "start_sec": 796,
+          "end_sec": 836,
+          "start_str": "13:16",
+          "end_str": "13:56"
+        }
+      }
+    ],
+    "num_occurrences": 5,
+    "evidence": "Short keyword appears across 5 segment(s) (02:01-02:41, 06:01-06:45, 07:43-10:01, 10:33-11:19, 13:28-13:44): Mapping and partitioning graph vertices",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q047",
+    "video_id": "en_03",
+    "query": "complete bipartite",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 450,
+      "end_sec": 615,
+      "start_str": "07:30",
+      "end_str": "10:15"
+    },
+    "allowed_interval": {
+      "start_sec": 438,
+      "end_sec": 627,
+      "start_str": "07:18",
+      "end_str": "10:27"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 450,
+          "end_sec": 615,
+          "start_str": "07:30",
+          "end_str": "10:15"
+        },
+        "allowed": {
+          "start_sec": 438,
+          "end_sec": 627,
+          "start_str": "07:18",
+          "end_str": "10:27"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 676,
+          "end_sec": 960,
+          "start_str": "11:16",
+          "end_str": "16:00"
+        },
+        "allowed": {
+          "start_sec": 664,
+          "end_sec": 972,
+          "start_str": "11:04",
+          "end_str": "16:12"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (07:30-10:15, 11:16-16:00): Complete bipartite graphs K_{m,n} and their complements",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q048",
+    "video_id": "en_04",
+    "query": "What everyday systems and factory-made items does the host say would fail if all computers suddenly shut down?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 22,
+      "end_sec": 48,
+      "start_str": "00:22",
+      "end_str": "00:48"
+    },
+    "allowed_interval": {
+      "start_sec": 12,
+      "end_sec": 58,
+      "start_str": "00:12",
+      "end_str": "00:58"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 22,
+          "end_sec": 48,
+          "start_str": "00:22",
+          "end_str": "00:48"
+        },
+        "allowed": {
+          "start_sec": 12,
+          "end_sec": 58,
+          "start_str": "00:12",
+          "end_str": "00:58"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 00:22 to 00:48, the host explains that if computers suddenly turned off, the power grid, cars, planes, water treatment plants, stock markets, food deliveries, payroll, and even factories making DFTBA shirts and chairs would halt.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q049",
+    "video_id": "en_04",
+    "query": "flat cartoon illustration of a person in a maroon shirt sitting at an office desk with a desktop computer flanked by two green potted plants",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 104,
+      "end_sec": 113,
+      "start_str": "01:44",
+      "end_str": "01:53"
+    },
+    "allowed_interval": {
+      "start_sec": 95,
+      "end_sec": 122,
+      "start_str": "01:35",
+      "end_str": "02:02"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 104,
+          "end_sec": 113,
+          "start_str": "01:44",
+          "end_str": "01:53"
+        },
+        "allowed": {
+          "start_sec": 95,
+          "end_sec": 122,
+          "start_str": "01:35",
+          "end_str": "02:02"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frame 01:45 shows a cartoon person in a maroon shirt seated in a swivel chair at a desk shopping on a computer monitor between two green potted plants while the narrator explains layers of abstraction.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q050",
+    "video_id": "en_04",
+    "query": "abacus powers of ten counting cattle",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_04_g1",
+    "exact_interval": {
+      "start_sec": 178,
+      "end_sec": 227,
+      "start_str": "02:58",
+      "end_str": "03:47"
+    },
+    "allowed_interval": {
+      "start_sec": 168,
+      "end_sec": 237,
+      "start_str": "02:48",
+      "end_str": "03:57"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 178,
+          "end_sec": 227,
+          "start_str": "02:58",
+          "end_str": "03:47"
+        },
+        "allowed": {
+          "start_sec": 168,
+          "end_sec": 237,
+          "start_str": "02:48",
+          "end_str": "03:57"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 02:58 to 03:47 (frames 03:00-03:45), an animated abacus labeled with rows 1, 10, 100, and 1000 counts cattle from TOTAL: 3 to TOTAL: 12 and TOTAL: 1,251.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q051",
+    "video_id": "en_04",
+    "query": "wooden bead counting frame with yellow, cream, red, and green rows on a bright blue background above cartoon spotted cows",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_04_g1",
+    "exact_interval": {
+      "start_sec": 178,
+      "end_sec": 227,
+      "start_str": "02:58",
+      "end_str": "03:47"
+    },
+    "allowed_interval": {
+      "start_sec": 168,
+      "end_sec": 237,
+      "start_str": "02:48",
+      "end_str": "03:57"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 178,
+          "end_sec": 227,
+          "start_str": "02:58",
+          "end_str": "03:47"
+        },
+        "allowed": {
+          "start_sec": 168,
+          "end_sec": 237,
+          "start_str": "02:48",
+          "end_str": "03:57"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frames 03:00 through 03:45 display a light-wood frame with four horizontal colored rows of beads against a blue spotlight background with cartoon spotted and brown cows gathered along the bottom.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q052",
+    "video_id": "en_04",
+    "query": "Gottfried Leibniz Stepped Reckoner odometer gears",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_04_g2",
+    "exact_interval": {
+      "start_sec": 300,
+      "end_sec": 366,
+      "start_str": "05:00",
+      "end_str": "06:06"
+    },
+    "allowed_interval": {
+      "start_sec": 290,
+      "end_sec": 376,
+      "start_str": "04:50",
+      "end_str": "06:16"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 300,
+          "end_sec": 366,
+          "start_str": "05:00",
+          "end_str": "06:06"
+        },
+        "allowed": {
+          "start_sec": 290,
+          "end_sec": 376,
+          "start_str": "04:50",
+          "end_str": "06:16"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 05:00 to 06:06 (frames 05:00 Stepped Reckoner, 05:15 car odometer '160648 km', 06:00 gear drum diagram), the host explains Gottfried Leibniz's 1694 Stepped Reckoner, its 10-tooth carry gears, and how it automated all four operations.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q053",
+    "video_id": "en_04",
+    "query": "seventeenth-century mechanical calculator with ten-tooth wheels that carry over like a car mileage counter and automate all four arithmetic operations",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": "en_04_g2",
+    "exact_interval": {
+      "start_sec": 300,
+      "end_sec": 366,
+      "start_str": "05:00",
+      "end_str": "06:06"
+    },
+    "allowed_interval": {
+      "start_sec": 290,
+      "end_sec": 376,
+      "start_str": "04:50",
+      "end_str": "06:16"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 300,
+          "end_sec": 366,
+          "start_str": "05:00",
+          "end_str": "06:06"
+        },
+        "allowed": {
+          "start_sec": 290,
+          "end_sec": 376,
+          "start_str": "04:50",
+          "end_str": "06:16"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 05:00 to 06:06, the narrator describes Leibniz's 1694 device using an odometer analogy for base-10 gear carryover and demonstrates repeated subtraction (17 divided by 5) to show how it handled add, subtract, multiply, and divide.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q054",
+    "video_id": "en_04",
+    "query": "printed lookup books compiled manually so people could find tricky roots in a minute instead of hand-cranking all day",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 374,
+      "end_sec": 401,
+      "start_str": "06:14",
+      "end_str": "06:41"
+    },
+    "allowed_interval": {
+      "start_sec": 364,
+      "end_sec": 411,
+      "start_str": "06:04",
+      "end_str": "06:51"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 374,
+          "end_sec": 401,
+          "start_str": "06:14",
+          "end_str": "06:41"
+        },
+        "allowed": {
+          "start_sec": 364,
+          "end_sec": 411,
+          "start_str": "06:04",
+          "end_str": "06:51"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Spoken (06:14-06:41, talking head at 06:30): because handcrafted calculators were slow and expensive, people relied on pre-computed tables made by human computers—such as looking up the square root of 8,675,309 in a giant book.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q055",
+    "video_id": "en_04",
+    "query": "cartoon workshop showing two figures building a giant machine frame next to an open yellow flat-pack box on the floor",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 475,
+      "end_sec": 497,
+      "start_str": "07:55",
+      "end_str": "08:17"
+    },
+    "allowed_interval": {
+      "start_sec": 465,
+      "end_sec": 505,
+      "start_str": "07:45",
+      "end_str": "08:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 475,
+          "end_sec": 497,
+          "start_str": "07:55",
+          "end_str": "08:17"
+        },
+        "allowed": {
+          "start_sec": 465,
+          "end_sec": 505,
+          "start_str": "07:45",
+          "end_str": "08:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frames 08:00 and 08:15 depict a Thought Bubble workshop cartoon with two characters assembling a huge mechanical frame beside blueprints and an open yellow IKEA-style cardboard box while describing Babbage's 25,000-part Difference Engine.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q056",
+    "video_id": "en_04",
+    "query": "Why is Ada Lovelace often called the world's first programmer and Charles Babbage the father of computing?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 527,
+      "end_sec": 556,
+      "start_str": "08:47",
+      "end_str": "09:16"
+    },
+    "allowed_interval": {
+      "start_sec": 517,
+      "end_sec": 566,
+      "start_str": "08:37",
+      "end_str": "09:26"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 527,
+          "end_sec": 556,
+          "start_str": "08:47",
+          "end_str": "09:16"
+        },
+        "allowed": {
+          "start_sec": 517,
+          "end_sec": 566,
+          "start_str": "08:37",
+          "end_str": "09:26"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 08:47 to 09:16 (frame 09:00 shows a 3x3 teal grid of cartoon pioneers around 'THE ANALYTICAL ENGINE'), the host notes Ada Lovelace wrote hypothetical programs for the Analytical Engine and Babbage's ideas inspired the first generation of computer scientists.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q057",
+    "video_id": "en_04",
+    "query": "Why was the 1890 U.S. census predicted to take 13 years to compile manually?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 558,
+      "end_sec": 593,
+      "start_str": "09:18",
+      "end_str": "09:53"
+    },
+    "allowed_interval": {
+      "start_sec": 548,
+      "end_sec": 603,
+      "start_str": "09:08",
+      "end_str": "10:03"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 558,
+          "end_sec": 593,
+          "start_str": "09:18",
+          "end_str": "09:53"
+        },
+        "allowed": {
+          "start_sec": 548,
+          "end_sec": 603,
+          "start_str": "09:08",
+          "end_str": "10:03"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Spoken (09:18-09:53, studio shot at 09:45): the host explains that the U.S. Constitution requires a census every 10 years, the 1880 count took 7 years manually, and booming population growth from immigration meant the 1890 census was projected to take 13 years.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q058",
+    "video_id": "en_04",
+    "query": "Herman Hollerith punch card tabulating machine mercury",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 593,
+      "end_sec": 646,
+      "start_str": "09:53",
+      "end_str": "10:46"
+    },
+    "allowed_interval": {
+      "start_sec": 583,
+      "end_sec": 656,
+      "start_str": "09:43",
+      "end_str": "10:56"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 593,
+          "end_sec": 646,
+          "start_str": "09:53",
+          "end_str": "10:46"
+        },
+        "allowed": {
+          "start_sec": 583,
+          "end_sec": 656,
+          "start_str": "09:43",
+          "end_str": "10:56"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 09:53 to 10:46 (frames 10:00, 10:15, 10:45 archival photos of tabulating machines), the host explains how Herman Hollerith's electromechanical machine used metal pins passing through punch card holes into vials of mercury to complete circuits and increment dial totals.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q059",
+    "video_id": "en_04",
+    "query": "astrolabe",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 228,
+      "end_sec": 255,
+      "start_str": "03:48",
+      "end_str": "04:15"
+    },
+    "allowed_interval": {
+      "start_sec": 216,
+      "end_sec": 267,
+      "start_str": "03:36",
+      "end_str": "04:27"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 228,
+          "end_sec": 255,
+          "start_str": "03:48",
+          "end_str": "04:15"
+        },
+        "allowed": {
+          "start_sec": 216,
+          "end_sec": 267,
+          "start_str": "03:36",
+          "end_str": "04:27"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (03:48-04:15): Astrolabe used for astronomical/maritime calculations",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q060",
+    "video_id": "en_04",
+    "query": "Analytical Engine",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 494,
+      "end_sec": 551,
+      "start_str": "08:14",
+      "end_str": "09:11"
+    },
+    "allowed_interval": {
+      "start_sec": 482,
+      "end_sec": 563,
+      "start_str": "08:02",
+      "end_str": "09:23"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 494,
+          "end_sec": 551,
+          "start_str": "08:14",
+          "end_str": "09:11"
+        },
+        "allowed": {
+          "start_sec": 482,
+          "end_sec": 563,
+          "start_str": "08:02",
+          "end_str": "09:23"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (08:14-09:11): Charles Babbage's general-purpose Analytical Engine",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q061",
+    "video_id": "en_04",
+    "query": "Ada Lovelace",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 525,
+      "end_sec": 556,
+      "start_str": "08:45",
+      "end_str": "09:16"
+    },
+    "allowed_interval": {
+      "start_sec": 513,
+      "end_sec": 568,
+      "start_str": "08:33",
+      "end_str": "09:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 525,
+          "end_sec": 556,
+          "start_str": "08:45",
+          "end_str": "09:16"
+        },
+        "allowed": {
+          "start_sec": 513,
+          "end_sec": 568,
+          "start_str": "08:33",
+          "end_str": "09:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (08:45-09:16): Ada Lovelace writing the first computer algorithm",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q062",
+    "video_id": "en_04",
+    "query": "IBM",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 591,
+      "end_sec": 672,
+      "start_str": "09:51",
+      "end_str": "11:12"
+    },
+    "allowed_interval": {
+      "start_sec": 579,
+      "end_sec": 684,
+      "start_str": "09:39",
+      "end_str": "11:24"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 591,
+          "end_sec": 672,
+          "start_str": "09:51",
+          "end_str": "11:12"
+        },
+        "allowed": {
+          "start_sec": 579,
+          "end_sec": 684,
+          "start_str": "09:39",
+          "end_str": "11:24"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (09:51-11:12): Hollerith's Tabulating Machine Company becoming IBM",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q063",
+    "video_id": "en_05",
+    "query": "full binary tree zero or two children",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_05_g1",
+    "exact_interval": {
+      "start_sec": 55,
+      "end_sec": 95,
+      "start_str": "00:55",
+      "end_str": "01:35"
+    },
+    "allowed_interval": {
+      "start_sec": 45,
+      "end_sec": 105,
+      "start_str": "00:45",
+      "end_str": "01:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 55,
+          "end_sec": 95,
+          "start_str": "00:55",
+          "end_str": "01:35"
+        },
+        "allowed": {
+          "start_sec": 45,
+          "end_sec": 105,
+          "start_str": "00:45",
+          "end_str": "01:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 00:55 to 01:35 (frames 01:00-01:30), pointing to the blue tree labeled 'Full', the presenter explains that every node in a full binary tree is either a leaf with zero children or an internal node with exactly two children—never just one.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q064",
+    "video_id": "en_05",
+    "query": "cartoon boy and girl face icons appearing on the left while the speaker holds up two fingers in front of a whiteboard",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_05_g1",
+    "exact_interval": {
+      "start_sec": 55,
+      "end_sec": 95,
+      "start_str": "00:55",
+      "end_str": "01:35"
+    },
+    "allowed_interval": {
+      "start_sec": 45,
+      "end_sec": 105,
+      "start_str": "00:45",
+      "end_str": "01:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 55,
+          "end_sec": 95,
+          "start_str": "00:55",
+          "end_str": "01:35"
+        },
+        "allowed": {
+          "start_sec": 45,
+          "end_sec": 105,
+          "start_str": "00:45",
+          "end_str": "01:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frame 01:15 (within the 00:55-01:35 full-tree explanation) shows cartoon boy and girl icons overlaid on the left while the presenter raises two fingers to emphasize that parent nodes must have two children.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q065",
+    "video_id": "en_05",
+    "query": "perfect binary tree leaves same level",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 136,
+      "end_sec": 178,
+      "start_str": "02:16",
+      "end_str": "02:58"
+    },
+    "allowed_interval": {
+      "start_sec": 126,
+      "end_sec": 188,
+      "start_str": "02:06",
+      "end_str": "03:08"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 136,
+          "end_sec": 178,
+          "start_str": "02:16",
+          "end_str": "02:58"
+        },
+        "allowed": {
+          "start_sec": 126,
+          "end_sec": 188,
+          "start_str": "02:06",
+          "end_str": "03:08"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 02:16 to 02:58 (frames 02:15-02:45 pointing to the black 'Perfect' tree with a green leaf icon at 02:45), the presenter defines a perfect binary tree as both full and complete with all leaves on the exact same level.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q066",
+    "video_id": "en_05",
+    "query": "three oversized lowercase letters with the first two in white and the third in bright blue overlaid across a whiteboard tree",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 266,
+      "end_sec": 284,
+      "start_str": "04:26",
+      "end_str": "04:44"
+    },
+    "allowed_interval": {
+      "start_sec": 256,
+      "end_sec": 294,
+      "start_str": "04:16",
+      "end_str": "04:54"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 266,
+          "end_sec": 284,
+          "start_str": "04:26",
+          "end_str": "04:44"
+        },
+        "allowed": {
+          "start_sec": 256,
+          "end_sec": 294,
+          "start_str": "04:16",
+          "end_str": "04:54"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frame 04:30 displays oversized 'l r n' overlay text on the left side of the whiteboard—with the first two letters in white and the final letter highlighted in bright blue—illustrating postorder visitation.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q067",
+    "video_id": "en_05",
+    "query": "recursion policy call stack state binary tree",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_05_g2",
+    "exact_interval": {
+      "start_sec": 302,
+      "end_sec": 345,
+      "start_str": "05:02",
+      "end_str": "05:45"
+    },
+    "allowed_interval": {
+      "start_sec": 292,
+      "end_sec": 355,
+      "start_str": "04:52",
+      "end_str": "05:55"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 302,
+          "end_sec": 345,
+          "start_str": "05:02",
+          "end_str": "05:45"
+        },
+        "allowed": {
+          "start_sec": 292,
+          "end_sec": 355,
+          "start_str": "04:52",
+          "end_str": "05:55"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 05:02 to 05:45 (frames 05:15-05:45 with 'nlr' written beside every node), the speaker introduces thinking of recursion as executing a fixed policy at each node while preserving progress state on the call stack.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q068",
+    "video_id": "en_05",
+    "query": "mental model treating recursive exploration as running one fixed checklist at every spot while tracking progress in memory frames",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "hard",
+    "variant_group": "en_05_g2",
+    "exact_interval": {
+      "start_sec": 302,
+      "end_sec": 345,
+      "start_str": "05:02",
+      "end_str": "05:45"
+    },
+    "allowed_interval": {
+      "start_sec": 292,
+      "end_sec": 355,
+      "start_str": "04:52",
+      "end_str": "05:55"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 302,
+          "end_sec": 345,
+          "start_str": "05:02",
+          "end_str": "05:45"
+        },
+        "allowed": {
+          "start_sec": 292,
+          "end_sec": 355,
+          "start_str": "04:52",
+          "end_str": "05:55"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 05:02 to 05:45, the presenter urges viewers to view tree recursion as a consistent set of tasks executed per node whose state stays saved on the call stack.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q069",
+    "video_id": "en_05",
+    "query": "How does preorder traversal step down the left branch through 10, 7, 6, and 1 and unwind after hitting empty children?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "ocr",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 372,
+      "end_sec": 465,
+      "start_str": "06:12",
+      "end_str": "07:45"
+    },
+    "allowed_interval": {
+      "start_sec": 362,
+      "end_sec": 475,
+      "start_str": "06:02",
+      "end_str": "07:55"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 372,
+          "end_sec": 465,
+          "start_str": "06:12",
+          "end_str": "07:45"
+        },
+        "allowed": {
+          "start_sec": 362,
+          "end_sec": 475,
+          "start_str": "06:02",
+          "end_str": "07:55"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 06:12 to 07:45 (frames 06:15-07:45), the presenter circles 'l' at each frame, visits 10, 7, 6, and 1 in order, hits null base cases at leaf 1's left and right pointers, and returns to node 6.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q070",
+    "video_id": "en_05",
+    "query": "clarifying that programmers can maintain an explicit manual stack instead of relying on automatic function frames",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 465,
+      "end_sec": 492,
+      "start_str": "07:45",
+      "end_str": "08:12"
+    },
+    "allowed_interval": {
+      "start_sec": 455,
+      "end_sec": 502,
+      "start_str": "07:35",
+      "end_str": "08:22"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 465,
+          "end_sec": 492,
+          "start_str": "07:45",
+          "end_str": "08:12"
+        },
+        "allowed": {
+          "start_sec": 455,
+          "end_sec": 502,
+          "start_str": "07:35",
+          "end_str": "08:22"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Spoken aside (07:46-08:03, not written on the whiteboard): the presenter notes that even though he refers to stack frames, developers do not have to use the call stack and can build their own stack to execute traversals iteratively.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q071",
+    "video_id": "en_05",
+    "query": "preorder traversal right subtree output 11 20 14 22",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 560,
+      "end_sec": 662,
+      "start_str": "09:20",
+      "end_str": "11:02"
+    },
+    "allowed_interval": {
+      "start_sec": 550,
+      "end_sec": 672,
+      "start_str": "09:10",
+      "end_str": "11:12"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 560,
+          "end_sec": 662,
+          "start_str": "09:20",
+          "end_str": "11:02"
+        },
+        "allowed": {
+          "start_sec": 550,
+          "end_sec": 672,
+          "start_str": "09:10",
+          "end_str": "11:12"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 09:20 to 11:02 (frames 09:45-11:00), preorder visits the right subtree of 10, appending 11, 20, 14, and 22 to the second column under 'Output:' before unwinding to root 10.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q072",
+    "video_id": "en_05",
+    "query": "Why does inorder traversal output 1, 6, 7, 8, and 9 before outputting the root node 10?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "ocr",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 735,
+      "end_sec": 815,
+      "start_str": "12:15",
+      "end_str": "13:35"
+    },
+    "allowed_interval": {
+      "start_sec": 725,
+      "end_sec": 825,
+      "start_str": "12:05",
+      "end_str": "13:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 735,
+          "end_sec": 815,
+          "start_str": "12:15",
+          "end_str": "13:35"
+        },
+        "allowed": {
+          "start_sec": 725,
+          "end_sec": 825,
+          "start_str": "12:05",
+          "end_str": "13:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 12:15 to 13:35 (frames 12:15-13:30), because every node must finish its left subtree first, traversal descends to 1 before printing 1, 6, 7, 8, and 9 and finally returning to root 10.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q073",
+    "video_id": "en_05",
+    "query": "why visiting left-then-current-then-right produces sorted ascending values when smaller items sit left and larger ones sit right",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 866,
+      "end_sec": 910,
+      "start_str": "14:26",
+      "end_str": "15:10"
+    },
+    "allowed_interval": {
+      "start_sec": 856,
+      "end_sec": 920,
+      "start_str": "14:16",
+      "end_str": "15:20"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 866,
+          "end_sec": 910,
+          "start_str": "14:26",
+          "end_str": "15:10"
+        },
+        "allowed": {
+          "start_sec": 856,
+          "end_sec": 920,
+          "start_str": "14:16",
+          "end_str": "15:20"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 14:26 to 15:10 (frames 14:30-15:00), the presenter reveals that the tree is a binary search tree where left subtrees hold smaller values and right subtrees hold larger values, explaining why inorder output is in strictly increasing order.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q074",
+    "video_id": "en_05",
+    "query": "How does postorder traversal at node 1 differ from inorder traversal right after checking the empty left branch?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "ocr",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 910,
+      "end_sec": 978,
+      "start_str": "15:10",
+      "end_str": "16:18"
+    },
+    "allowed_interval": {
+      "start_sec": 900,
+      "end_sec": 988,
+      "start_str": "15:00",
+      "end_str": "16:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 910,
+          "end_sec": 978,
+          "start_str": "15:10",
+          "end_str": "16:18"
+        },
+        "allowed": {
+          "start_sec": 900,
+          "end_sec": 988,
+          "start_str": "15:00",
+          "end_str": "16:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 15:10 to 16:18 (frames 15:15-16:15 with the cyan arrow on 'Postorder' and 'l r n' at each node), the speaker explains that after node 1 checks its empty left side, postorder checks its right side before printing 1 last.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q075",
+    "video_id": "en_05",
+    "query": "completing the upper-right branch from bottom leaves upward so the topmost starting element is emitted only at the very end",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1026,
+      "end_sec": 1104,
+      "start_str": "17:06",
+      "end_str": "18:24"
+    },
+    "allowed_interval": {
+      "start_sec": 1016,
+      "end_sec": 1114,
+      "start_str": "16:56",
+      "end_str": "18:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1026,
+          "end_sec": 1104,
+          "start_str": "17:06",
+          "end_str": "18:24"
+        },
+        "allowed": {
+          "start_sec": 1016,
+          "end_sec": 1114,
+          "start_str": "16:56",
+          "end_str": "18:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "From 17:06 to 18:24 (frames 17:15-18:15), postorder traverses the right subtree of 10—printing 14, 22, 20, 11—and finally prints root 10 last to finish the full output list.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q076",
+    "video_id": "en_05",
+    "query": "What future tree traversal patterns and queue-based approach does the speaker preview after finishing postorder?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1104,
+      "end_sec": 1140,
+      "start_str": "18:24",
+      "end_str": "19:00"
+    },
+    "allowed_interval": {
+      "start_sec": 1094,
+      "end_sec": 1150,
+      "start_str": "18:14",
+      "end_str": "19:10"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1104,
+          "end_sec": 1140,
+          "start_str": "18:24",
+          "end_str": "19:00"
+        },
+        "allowed": {
+          "start_sec": 1094,
+          "end_sec": 1150,
+          "start_str": "18:14",
+          "end_str": "19:10"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Spoken only (18:24-19:00, whiteboard unchanged): after noting explicit stack flexibility, the speaker previews breadth-first traversal and zigzag traversal using a queue for future videos.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q077",
+    "video_id": "en_05",
+    "query": "full tree",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 55,
+      "end_sec": 103,
+      "start_str": "00:55",
+      "end_str": "01:43"
+    },
+    "allowed_interval": {
+      "start_sec": 43,
+      "end_sec": 115,
+      "start_str": "00:43",
+      "end_str": "01:55"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 55,
+          "end_sec": 103,
+          "start_str": "00:55",
+          "end_str": "01:43"
+        },
+        "allowed": {
+          "start_sec": 43,
+          "end_sec": 115,
+          "start_str": "00:43",
+          "end_str": "01:55"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (00:55-01:43): Definition and whiteboard sketch of a full binary tree",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q078",
+    "video_id": "en_05",
+    "query": "complete tree",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 97,
+      "end_sec": 136,
+      "start_str": "01:37",
+      "end_str": "02:16"
+    },
+    "allowed_interval": {
+      "start_sec": 85,
+      "end_sec": 148,
+      "start_str": "01:25",
+      "end_str": "02:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 97,
+          "end_sec": 136,
+          "start_str": "01:37",
+          "end_str": "02:16"
+        },
+        "allowed": {
+          "start_sec": 85,
+          "end_sec": 148,
+          "start_str": "01:25",
+          "end_str": "02:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (01:37-02:16): Definition and sketch of a complete binary tree",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q079",
+    "video_id": "en_05",
+    "query": "perfect tree",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 134,
+      "end_sec": 178,
+      "start_str": "02:14",
+      "end_str": "02:58"
+    },
+    "allowed_interval": {
+      "start_sec": 122,
+      "end_sec": 190,
+      "start_str": "02:02",
+      "end_str": "03:10"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 134,
+          "end_sec": 178,
+          "start_str": "02:14",
+          "end_str": "02:58"
+        },
+        "allowed": {
+          "start_sec": 122,
+          "end_sec": 190,
+          "start_str": "02:02",
+          "end_str": "03:10"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (02:14-02:58): Definition and sketch of a perfect binary tree",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q080",
+    "video_id": "en_05",
+    "query": "preorder",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 208,
+      "end_sec": 670,
+      "start_str": "03:28",
+      "end_str": "11:10"
+    },
+    "allowed_interval": {
+      "start_sec": 196,
+      "end_sec": 682,
+      "start_str": "03:16",
+      "end_str": "11:22"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 208,
+          "end_sec": 670,
+          "start_str": "03:28",
+          "end_str": "11:10"
+        },
+        "allowed": {
+          "start_sec": 196,
+          "end_sec": 682,
+          "start_str": "03:16",
+          "end_str": "11:22"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (03:28-11:10): Preorder traversal policy and full tree walkthrough",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q081",
+    "video_id": "en_06",
+    "query": "three blue horizontal boxes connected by arrows with red labels underneath",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 0,
+      "end_sec": 44,
+      "start_str": "00:00",
+      "end_str": "00:44"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 50,
+      "start_str": "00:00",
+      "end_str": "00:50"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 0,
+          "end_sec": 44,
+          "start_str": "00:00",
+          "end_str": "00:44"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 50,
+          "start_str": "00:00",
+          "end_str": "00:50"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Opening slide showing 3 horizontal blue blocks (CPU -> MMU -> DRAM) before the Page Map diagram appears.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q082",
+    "video_id": "en_06",
+    "query": "Where does the lecturer explain time sharing and isolating memory between multiple programs?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_06_g1",
+    "exact_interval": {
+      "start_sec": 105,
+      "end_sec": 143,
+      "start_str": "01:45",
+      "end_str": "02:23"
+    },
+    "allowed_interval": {
+      "start_sec": 95,
+      "end_sec": 150,
+      "start_str": "01:35",
+      "end_str": "02:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 105,
+          "end_sec": 143,
+          "start_str": "01:45",
+          "end_str": "02:23"
+        },
+        "allowed": {
+          "start_sec": 95,
+          "end_sec": 150,
+          "start_str": "01:35",
+          "end_str": "02:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Pure speech: explains time sharing by swapping page maps and isolating one program's RAM from another; not written on slide.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q083",
+    "video_id": "en_06",
+    "query": "running several applications rapidly in turns without letting one access another's RAM",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_06_g1",
+    "exact_interval": {
+      "start_sec": 105,
+      "end_sec": 143,
+      "start_str": "01:45",
+      "end_str": "02:23"
+    },
+    "allowed_interval": {
+      "start_sec": 95,
+      "end_sec": 150,
+      "start_str": "01:35",
+      "end_str": "02:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 105,
+          "end_sec": 143,
+          "start_str": "01:45",
+          "end_str": "02:23"
+        },
+        "allowed": {
+          "start_sec": 95,
+          "end_sec": 150,
+          "start_str": "01:35",
+          "end_str": "02:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Paraphrase of time sharing and memory isolation via page maps (01:45-02:23).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q084",
+    "video_id": "en_06",
+    "query": "fixed-size blocks pages 2^p page offset",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 160,
+      "end_sec": 195,
+      "start_str": "02:40",
+      "end_str": "03:15"
+    },
+    "allowed_interval": {
+      "start_sec": 155,
+      "end_sec": 205,
+      "start_str": "02:35",
+      "end_str": "03:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 160,
+          "end_sec": 195,
+          "start_str": "02:40",
+          "end_str": "03:15"
+        },
+        "allowed": {
+          "start_sec": 155,
+          "end_sec": 205,
+          "start_str": "02:35",
+          "end_str": "03:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Slide 10 introduces paging, 2^p byte page sizes, and using low-order p bits as page offset.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q085",
+    "video_id": "en_06",
+    "query": "VPN to PPN translation page fault",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 285,
+      "end_sec": 321,
+      "start_str": "04:45",
+      "end_str": "05:21"
+    },
+    "allowed_interval": {
+      "start_sec": 280,
+      "end_sec": 328,
+      "start_str": "04:40",
+      "end_str": "05:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 285,
+          "end_sec": 321,
+          "start_str": "04:45",
+          "end_str": "05:21"
+        },
+        "allowed": {
+          "start_sec": 280,
+          "end_sec": 328,
+          "start_str": "04:40",
+          "end_str": "05:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Slide 10 shows MMU mapping virtual page number to physical page number and signaling a page fault when not resident.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q086",
+    "video_id": "en_06",
+    "query": "what happens when physical RAM is completely full and a new page must be loaded",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 397,
+      "end_sec": 440,
+      "start_str": "06:37",
+      "end_str": "07:20"
+    },
+    "allowed_interval": {
+      "start_sec": 390,
+      "end_sec": 448,
+      "start_str": "06:30",
+      "end_str": "07:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 397,
+          "end_sec": 440,
+          "start_str": "06:37",
+          "end_str": "07:20"
+        },
+        "allowed": {
+          "start_sec": 390,
+          "end_sec": 448,
+          "start_str": "06:30",
+          "end_str": "07:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Explains choosing a little-used resident page to replace ('swap out') to secondary storage to free a physical page.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q087",
+    "video_id": "en_06",
+    "query": "thrashing constant page faults",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_06_g2",
+    "exact_interval": {
+      "start_sec": 452,
+      "end_sec": 480,
+      "start_str": "07:32",
+      "end_str": "08:00"
+    },
+    "allowed_interval": {
+      "start_sec": 442,
+      "end_sec": 485,
+      "start_str": "07:22",
+      "end_str": "08:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 452,
+          "end_sec": 480,
+          "start_str": "07:32",
+          "end_str": "08:00"
+        },
+        "allowed": {
+          "start_sec": 442,
+          "end_sec": 485,
+          "start_str": "07:22",
+          "end_str": "08:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Pure speech: 'thrashing' is spoken during the Demand Paging slide but never appears as text on the slide.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q088",
+    "video_id": "en_06",
+    "query": "why a poorly behaved program slows to a crawl from nonstop disk access",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_06_g2",
+    "exact_interval": {
+      "start_sec": 452,
+      "end_sec": 480,
+      "start_str": "07:32",
+      "end_str": "08:00"
+    },
+    "allowed_interval": {
+      "start_sec": 442,
+      "end_sec": 485,
+      "start_str": "07:22",
+      "end_str": "08:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 452,
+          "end_sec": 480,
+          "start_str": "07:32",
+          "end_str": "08:00"
+        },
+        "allowed": {
+          "start_sec": 442,
+          "end_sec": 485,
+          "start_str": "07:22",
+          "end_str": "08:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Paraphrase of thrashing explanation (07:32-08:00) without using the word 'thrashing' or 'page fault'.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q089",
+    "video_id": "en_06",
+    "query": "What is the difference between the resident bit R and the dirty bit D in a page table entry?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 500,
+      "end_sec": 568,
+      "start_str": "08:20",
+      "end_str": "09:28"
+    },
+    "allowed_interval": {
+      "start_sec": 490,
+      "end_sec": 575,
+      "start_str": "08:10",
+      "end_str": "09:35"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 500,
+          "end_sec": 568,
+          "start_str": "08:20",
+          "end_str": "09:28"
+        },
+        "allowed": {
+          "start_sec": 490,
+          "end_sec": 575,
+          "start_str": "08:10",
+          "end_str": "09:35"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Slide 12 Simple Page Map Design defines Resident bit R (in RAM vs disk) and Dirty bit D (modified since loading from disk).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q090",
+    "video_id": "en_06",
+    "query": "How can an extra state bit protect code pages from errant writes while debugging?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 568,
+      "end_sec": 595,
+      "start_str": "09:28",
+      "end_str": "09:55"
+    },
+    "allowed_interval": {
+      "start_sec": 560,
+      "end_sec": 600,
+      "start_str": "09:20",
+      "end_str": "10:00"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 568,
+          "end_sec": 595,
+          "start_str": "09:28",
+          "end_str": "09:55"
+        },
+        "allowed": {
+          "start_sec": 560,
+          "end_sec": 600,
+          "start_str": "09:20",
+          "end_str": "10:00"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Pure speech: explains adding a 'read-only' bit to generate an exception on accidental stores into code pages; not on slide.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q091",
+    "video_id": "en_06",
+    "query": "single table row highlighted in bright yellow on the left side with a red arrow on the right",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 698,
+      "end_sec": 739,
+      "start_str": "11:38",
+      "end_str": "12:19"
+    },
+    "allowed_interval": {
+      "start_sec": 690,
+      "end_sec": 739,
+      "start_str": "11:30",
+      "end_str": "12:19"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 698,
+          "end_sec": 739,
+          "start_str": "11:38",
+          "end_str": "12:19"
+        },
+        "allowed": {
+          "start_sec": 690,
+          "end_sec": 739,
+          "start_str": "11:30",
+          "end_str": "12:19"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Row 2 (0 | 1 | 4) of the 16-entry Page Map turns bright yellow at 11:38 while red text/arrow appears on the right.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q092",
+    "video_id": "en_06",
+    "query": "time sharing",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 105,
+      "end_sec": 167,
+      "start_str": "01:45",
+      "end_str": "02:47"
+    },
+    "allowed_interval": {
+      "start_sec": 93,
+      "end_sec": 179,
+      "start_str": "01:33",
+      "end_str": "02:59"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 105,
+          "end_sec": 167,
+          "start_str": "01:45",
+          "end_str": "02:47"
+        },
+        "allowed": {
+          "start_sec": 93,
+          "end_sec": 179,
+          "start_str": "01:33",
+          "end_str": "02:59"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (01:45-02:47): Time sharing across multiple programs via page maps",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q093",
+    "video_id": "en_06",
+    "query": "thrashing",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 452,
+      "end_sec": 480,
+      "start_str": "07:32",
+      "end_str": "08:00"
+    },
+    "allowed_interval": {
+      "start_sec": 440,
+      "end_sec": 492,
+      "start_str": "07:20",
+      "end_str": "08:12"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 452,
+          "end_sec": 480,
+          "start_str": "07:32",
+          "end_str": "08:00"
+        },
+        "allowed": {
+          "start_sec": 440,
+          "end_sec": 492,
+          "start_str": "07:20",
+          "end_str": "08:12"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (07:32-08:00): Thrashing phenomenon when page faults happen nonstop",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q094",
+    "video_id": "en_06",
+    "query": "dirty bit",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 523,
+      "end_sec": 578,
+      "start_str": "08:43",
+      "end_str": "09:38"
+    },
+    "allowed_interval": {
+      "start_sec": 511,
+      "end_sec": 590,
+      "start_str": "08:31",
+      "end_str": "09:50"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 523,
+          "end_sec": 578,
+          "start_str": "08:43",
+          "end_str": "09:38"
+        },
+        "allowed": {
+          "start_sec": 511,
+          "end_sec": 590,
+          "start_str": "08:31",
+          "end_str": "09:50"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 620,
+          "end_sec": 646,
+          "start_str": "10:20",
+          "end_str": "10:46"
+        },
+        "allowed": {
+          "start_sec": 608,
+          "end_sec": 658,
+          "start_str": "10:08",
+          "end_str": "10:58"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (08:43-09:38, 10:20-10:46): Dirty bit D tracking modified pages in RAM",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q095",
+    "video_id": "en_06",
+    "query": "read-only bit",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 568,
+      "end_sec": 595,
+      "start_str": "09:28",
+      "end_str": "09:55"
+    },
+    "allowed_interval": {
+      "start_sec": 556,
+      "end_sec": 607,
+      "start_str": "09:16",
+      "end_str": "10:07"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 568,
+          "end_sec": 595,
+          "start_str": "09:28",
+          "end_str": "09:55"
+        },
+        "allowed": {
+          "start_sec": 556,
+          "end_sec": 607,
+          "start_str": "09:16",
+          "end_str": "10:07"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (09:28-09:55): Optional read-only state bit protecting code pages",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q096",
+    "video_id": "en_07",
+    "query": "What did Fortran and ALGOL call loops, and when does the speaker say programmers run out of steam with loops?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 3,
+      "end_sec": 41,
+      "start_str": "00:03",
+      "end_str": "00:41"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 48,
+      "start_str": "00:00",
+      "end_str": "00:48"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 3,
+          "end_sec": 41,
+          "start_str": "00:03",
+          "end_str": "00:41"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 48,
+          "start_str": "00:00",
+          "end_str": "00:48"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 00:03-00:41, speaker notes that ALGOL called them for loops, earlier Fortran called them do loops, and loops existed in assembler, before asking when you run out of steam with loops and need recursion.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q097",
+    "video_id": "en_07",
+    "query": "John Backus IBM 1950s Fortran scientific calculations",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 94,
+      "end_sec": 126,
+      "start_str": "01:34",
+      "end_str": "02:06"
+    },
+    "allowed_interval": {
+      "start_sec": 86,
+      "end_sec": 134,
+      "start_str": "01:26",
+      "end_str": "02:14"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 94,
+          "end_sec": 126,
+          "start_str": "01:34",
+          "end_str": "02:06"
+        },
+        "allowed": {
+          "start_sec": 86,
+          "end_sec": 134,
+          "start_str": "01:26",
+          "end_str": "02:14"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 01:34-02:06, speaker explains that Fortran was invented by John Backus and a team at IBM in the 1950s and became an excellent language for engineering and scientific calculations despite being low-level.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q098",
+    "video_id": "en_07",
+    "query": "How does a nested Fortran DO loop traverse all 200 elements of a two-dimensional matrix?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_07_g1",
+    "exact_interval": {
+      "start_sec": 210,
+      "end_sec": 258,
+      "start_str": "03:30",
+      "end_str": "04:18"
+    },
+    "allowed_interval": {
+      "start_sec": 202,
+      "end_sec": 268,
+      "start_str": "03:22",
+      "end_str": "04:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 210,
+          "end_sec": 258,
+          "start_str": "03:30",
+          "end_str": "04:18"
+        },
+        "allowed": {
+          "start_sec": 202,
+          "end_sec": 268,
+          "start_str": "03:22",
+          "end_str": "04:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 03:30-04:18, speaker adds an outer loop 'DO 200 J = 1, 20' around 'DO 180 I = 1, 10' (frames 03:45 and 04:00), explaining that for each setting of J, I runs 1 to 10 to visit 200 matrix rows and columns.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q099",
+    "video_id": "en_07",
+    "query": "overhead close-up of two hands writing blue ink wavy lines and a curved arrow on perforated white paper with holes along the edges",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_07_g1",
+    "exact_interval": {
+      "start_sec": 210,
+      "end_sec": 258,
+      "start_str": "03:30",
+      "end_str": "04:18"
+    },
+    "allowed_interval": {
+      "start_sec": 202,
+      "end_sec": 268,
+      "start_str": "03:22",
+      "end_str": "04:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 210,
+          "end_sec": 258,
+          "start_str": "03:30",
+          "end_str": "04:18"
+        },
+        "allowed": {
+          "start_sec": 202,
+          "end_sec": 268,
+          "start_str": "03:22",
+          "end_str": "04:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frames 03:45 and 04:00 show an overhead camera view of the lecturer's hands writing blue marker code, wavy lines, and curved arrows on tractor-feed fanfold white paper with sprocket holes.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q100",
+    "video_id": "en_07",
+    "query": "how stacking two or three loops handles quadratic or cubic computational workloads up to fixed polynomial powers",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 332,
+      "end_sec": 382,
+      "start_str": "05:32",
+      "end_str": "06:22"
+    },
+    "allowed_interval": {
+      "start_sec": 324,
+      "end_sec": 390,
+      "start_str": "05:24",
+      "end_str": "06:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 332,
+          "end_sec": 382,
+          "start_str": "05:32",
+          "end_str": "06:22"
+        },
+        "allowed": {
+          "start_sec": 324,
+          "end_sec": 390,
+          "start_str": "05:24",
+          "end_str": "06:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 05:32-06:22, speaker explains that an outer and inner loop running N times cope with an N-squared problem, a third loop handles a cubic 3D problem, and nested loops cover multidimensional polynomial problems up to a fixed depth.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q101",
+    "video_id": "en_07",
+    "query": "Ackermann's function most difficult program to compute recursion",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_07_g2",
+    "exact_interval": {
+      "start_sec": 402,
+      "end_sec": 445,
+      "start_str": "06:42",
+      "end_str": "07:25"
+    },
+    "allowed_interval": {
+      "start_sec": 392,
+      "end_sec": 454,
+      "start_str": "06:32",
+      "end_str": "07:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 402,
+          "end_sec": 445,
+          "start_str": "06:42",
+          "end_str": "07:25"
+        },
+        "allowed": {
+          "start_sec": 392,
+          "end_sec": 454,
+          "start_str": "06:32",
+          "end_str": "07:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 06:42-07:25, speaker introduces Ackermann's function from computability theory as a recursively self-calling problem beyond nested loops, showing the clip titled '<most difficult program to compute?>' in frame 07:00.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q102",
+    "video_id": "en_07",
+    "query": "older man wearing a white button-down shirt leaning toward a computer monitor inside a bright green rectangular border",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": "en_07_g2",
+    "exact_interval": {
+      "start_sec": 402,
+      "end_sec": 445,
+      "start_str": "06:42",
+      "end_str": "07:25"
+    },
+    "allowed_interval": {
+      "start_sec": 392,
+      "end_sec": 454,
+      "start_str": "06:32",
+      "end_str": "07:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 402,
+          "end_sec": 445,
+          "start_str": "06:42",
+          "end_str": "07:25"
+        },
+        "allowed": {
+          "start_sec": 392,
+          "end_sec": 454,
+          "start_str": "06:32",
+          "end_str": "07:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frame 07:00 cuts to a bright green-bordered inset clip showing the speaker in a white shirt leaning toward a desktop monitor running the Ackermann calculation.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q103",
+    "video_id": "en_07",
+    "query": "close-up of two hands holding up a vintage black book cover with green and white lettering",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 532,
+      "end_sec": 556,
+      "start_str": "08:52",
+      "end_str": "09:16"
+    },
+    "allowed_interval": {
+      "start_sec": 525,
+      "end_sec": 564,
+      "start_str": "08:45",
+      "end_str": "09:24"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 532,
+          "end_sec": 556,
+          "start_str": "08:52",
+          "end_str": "09:16"
+        },
+        "allowed": {
+          "start_sec": 525,
+          "end_sec": 564,
+          "start_str": "08:45",
+          "end_str": "09:24"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frame 09:00 shows a close-up of the speaker's hands holding up a worn black hardcover book with green and white title text.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q104",
+    "video_id": "en_07",
+    "query": "Where did John Backus and his IBM team unexpectedly need recursion even though early Fortran did not provide it to users?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 615,
+      "end_sec": 672,
+      "start_str": "10:15",
+      "end_str": "11:12"
+    },
+    "allowed_interval": {
+      "start_sec": 608,
+      "end_sec": 680,
+      "start_str": "10:08",
+      "end_str": "11:20"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 615,
+          "end_sec": 672,
+          "start_str": "10:15",
+          "end_str": "11:12"
+        },
+        "allowed": {
+          "start_sec": 608,
+          "end_sec": 680,
+          "start_str": "10:08",
+          "end_str": "11:20"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 10:15-11:12, speaker explains that compilers were where practical recursion hit home and that John Backus later wrote his IBM team ended up inventing recursion in all but name inside the Fortran compiler.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q105",
+    "video_id": "en_07",
+    "query": "why parsing deeply nested parenthesized math expressions in a language grammar pushes compilers toward recursive designs",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 672,
+      "end_sec": 728,
+      "start_str": "11:12",
+      "end_str": "12:08"
+    },
+    "allowed_interval": {
+      "start_sec": 664,
+      "end_sec": 735,
+      "start_str": "11:04",
+      "end_str": "12:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 672,
+          "end_sec": 728,
+          "start_str": "11:12",
+          "end_str": "12:08"
+        },
+        "allowed": {
+          "start_sec": 664,
+          "end_sec": 735,
+          "start_str": "11:04",
+          "end_str": "12:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 11:12-12:07, speaker explains that arithmetic syntax can involve brackets within brackets within brackets and multipliers outside, requiring robust handling of arbitrary nesting and motivating recursion in ALGOL by 1960.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q106",
+    "video_id": "en_07",
+    "query": "computerphile sean riley University of Nottingham extra bits ackermann",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 732,
+      "end_sec": 751,
+      "start_str": "12:12",
+      "end_str": "12:31"
+    },
+    "allowed_interval": {
+      "start_sec": 725,
+      "end_sec": 751,
+      "start_str": "12:05",
+      "end_str": "12:31"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 732,
+          "end_sec": 751,
+          "start_str": "12:12",
+          "end_str": "12:31"
+        },
+        "allowed": {
+          "start_sec": 725,
+          "end_sec": 751,
+          "start_str": "12:05",
+          "end_str": "12:31"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frames 12:15 and 12:30 show the green '</computerphile>' end screen with 'files by sean riley', 'The University of Nottingham', and preview cards '<extra bits>' and '<most difficult program? (ackermann)>', none of which are spoken.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q107",
+    "video_id": "en_07",
+    "query": "DO loop",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 12,
+      "end_sec": 34,
+      "start_str": "00:12",
+      "end_str": "00:34"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 46,
+      "start_str": "00:00",
+      "end_str": "00:46"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 12,
+          "end_sec": 34,
+          "start_str": "00:12",
+          "end_str": "00:34"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 46,
+          "start_str": "00:00",
+          "end_str": "00:46"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 125,
+          "end_sec": 258,
+          "start_str": "02:05",
+          "end_str": "04:18"
+        },
+        "allowed": {
+          "start_sec": 113,
+          "end_sec": 270,
+          "start_str": "01:53",
+          "end_str": "04:30"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 292,
+          "end_sec": 304,
+          "start_str": "04:52",
+          "end_str": "05:04"
+        },
+        "allowed": {
+          "start_sec": 280,
+          "end_sec": 316,
+          "start_str": "04:40",
+          "end_str": "05:16"
+        }
+      }
+    ],
+    "num_occurrences": 3,
+    "evidence": "Short keyword appears across 3 segment(s) (00:12-00:34, 02:05-04:18, 04:52-05:04): Fortran DO loop syntax and nested loops",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q108",
+    "video_id": "en_07",
+    "query": "ALGOL",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 12,
+      "end_sec": 24,
+      "start_str": "00:12",
+      "end_str": "00:24"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 36,
+      "start_str": "00:00",
+      "end_str": "00:36"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 12,
+          "end_sec": 24,
+          "start_str": "00:12",
+          "end_str": "00:24"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 36,
+          "start_str": "00:00",
+          "end_str": "00:36"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 532,
+          "end_sec": 556,
+          "start_str": "08:52",
+          "end_str": "09:16"
+        },
+        "allowed": {
+          "start_sec": 520,
+          "end_sec": 568,
+          "start_str": "08:40",
+          "end_str": "09:28"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 710,
+          "end_sec": 730,
+          "start_str": "11:50",
+          "end_str": "12:10"
+        },
+        "allowed": {
+          "start_sec": 698,
+          "end_sec": 742,
+          "start_str": "11:38",
+          "end_str": "12:22"
+        }
+      }
+    ],
+    "num_occurrences": 3,
+    "evidence": "Short keyword appears across 3 segment(s) (00:12-00:24, 08:52-09:16, 11:50-12:10): ALGOL 60 book and introducing recursion into programming languages",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q109",
+    "video_id": "en_07",
+    "query": "recursion",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 34,
+      "end_sec": 61,
+      "start_str": "00:34",
+      "end_str": "01:01"
+    },
+    "allowed_interval": {
+      "start_sec": 22,
+      "end_sec": 73,
+      "start_str": "00:22",
+      "end_str": "01:13"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 34,
+          "end_sec": 61,
+          "start_str": "00:34",
+          "end_str": "01:01"
+        },
+        "allowed": {
+          "start_sec": 22,
+          "end_sec": 73,
+          "start_str": "00:22",
+          "end_str": "01:13"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 425,
+          "end_sec": 751,
+          "start_str": "07:05",
+          "end_str": "12:31"
+        },
+        "allowed": {
+          "start_sec": 413,
+          "end_sec": 751,
+          "start_str": "06:53",
+          "end_str": "12:31"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (00:34-01:01, 07:05-12:31): Comparing recursion against iteration/loops",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q110",
+    "video_id": "en_07",
+    "query": "Ackermann",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 402,
+      "end_sec": 591,
+      "start_str": "06:42",
+      "end_str": "09:51"
+    },
+    "allowed_interval": {
+      "start_sec": 390,
+      "end_sec": 603,
+      "start_str": "06:30",
+      "end_str": "10:03"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 402,
+          "end_sec": 591,
+          "start_str": "06:42",
+          "end_str": "09:51"
+        },
+        "allowed": {
+          "start_sec": 390,
+          "end_sec": 603,
+          "start_str": "06:30",
+          "end_str": "10:03"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 624,
+          "end_sec": 636,
+          "start_str": "10:24",
+          "end_str": "10:36"
+        },
+        "allowed": {
+          "start_sec": 612,
+          "end_sec": 648,
+          "start_str": "10:12",
+          "end_str": "10:48"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 724,
+          "end_sec": 736,
+          "start_str": "12:04",
+          "end_str": "12:16"
+        },
+        "allowed": {
+          "start_sec": 712,
+          "end_sec": 748,
+          "start_str": "11:52",
+          "end_str": "12:28"
+        }
+      }
+    ],
+    "num_occurrences": 3,
+    "evidence": "Short keyword appears across 3 segment(s) (06:42-09:51, 10:24-10:36, 12:04-12:16): Ackermann's function requiring general recursion",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q111",
+    "video_id": "en_08",
+    "query": "What is an array used for in C programming, and how are its values stored in memory?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 15,
+      "end_sec": 48,
+      "start_str": "00:15",
+      "end_str": "00:48"
+    },
+    "allowed_interval": {
+      "start_sec": 8,
+      "end_sec": 56,
+      "start_str": "00:08",
+      "end_str": "00:56"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 15,
+          "end_sec": 48,
+          "start_str": "00:15",
+          "end_str": "00:48"
+        },
+        "allowed": {
+          "start_sec": 8,
+          "end_sec": 56,
+          "start_str": "00:08",
+          "end_str": "00:56"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 00:16-00:48, speaker explains arrays are a fundamental data structure holding values of the same data type at contiguous memory locations without needing separate variable names (slide shown at 00:30, 00:45).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q112",
+    "video_id": "en_08",
+    "query": "real-world wall of numbered mailboxes metaphor explaining equally sized slots accessed directly by number",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_08_g1",
+    "exact_interval": {
+      "start_sec": 52,
+      "end_sec": 130,
+      "start_str": "00:52",
+      "end_str": "02:10"
+    },
+    "allowed_interval": {
+      "start_sec": 45,
+      "end_sec": 138,
+      "start_str": "00:45",
+      "end_str": "02:18"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 52,
+          "end_sec": 130,
+          "start_str": "00:52",
+          "end_str": "02:10"
+        },
+        "allowed": {
+          "start_sec": 45,
+          "end_sec": 138,
+          "start_str": "00:45",
+          "end_str": "02:18"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 00:52-02:10, speaker compares an array to a bank of post office boxes divided into identically sized slots holding similar types of mail accessed directly by mailbox number (table at frames 01:00-02:00).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q113",
+    "video_id": "en_08",
+    "query": "presenter in a dark blue polo shirt on the left beside a two-column blue and light-blue striped comparison table filling in row by row on a white slide",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_08_g1",
+    "exact_interval": {
+      "start_sec": 52,
+      "end_sec": 130,
+      "start_str": "00:52",
+      "end_str": "02:10"
+    },
+    "allowed_interval": {
+      "start_sec": 45,
+      "end_sec": 138,
+      "start_str": "00:45",
+      "end_str": "02:18"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 52,
+          "end_sec": 130,
+          "start_str": "00:52",
+          "end_str": "02:10"
+        },
+        "allowed": {
+          "start_sec": 45,
+          "end_sec": 138,
+          "start_str": "00:45",
+          "end_str": "02:18"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frames 01:00, 01:15, 01:30, 01:45, and 02:00 show the presenter in a navy polo shirt on the left next to a two-column blue-header striped table progressively revealing five rows on a white background.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q114",
+    "video_id": "en_08",
+    "query": "C array indexing starts at 0 last element n-1",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 133,
+      "end_sec": 170,
+      "start_str": "02:13",
+      "end_str": "02:50"
+    },
+    "allowed_interval": {
+      "start_sec": 125,
+      "end_sec": 178,
+      "start_str": "02:05",
+      "end_str": "02:58"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 133,
+          "end_sec": 170,
+          "start_str": "02:13",
+          "end_str": "02:50"
+        },
+        "allowed": {
+          "start_sec": 125,
+          "end_sec": 178,
+          "start_str": "02:05",
+          "end_str": "02:58"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 02:13-02:50, speaker explains that C arrays are indexed starting from 0, so an array of n elements starts at index 0 and ends at index n-1 (slide at frames 02:15-02:45).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q115",
+    "video_id": "en_08",
+    "query": "type name[size] array declaration double menu_prices[8]",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "easy",
+    "variant_group": "en_08_g2",
+    "exact_interval": {
+      "start_sec": 206,
+      "end_sec": 282,
+      "start_str": "03:26",
+      "end_str": "04:42"
+    },
+    "allowed_interval": {
+      "start_sec": 198,
+      "end_sec": 288,
+      "start_str": "03:18",
+      "end_str": "04:48"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 206,
+          "end_sec": 282,
+          "start_str": "03:26",
+          "end_str": "04:42"
+        },
+        "allowed": {
+          "start_sec": 198,
+          "end_sec": 288,
+          "start_str": "03:18",
+          "end_str": "04:48"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 03:26-04:42, speaker breaks down C array declarations ('type name[size];' at frames 03:30-04:15) and shows examples int student_grades[40] and 'double menu_prices[8];' (frame 04:30).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q116",
+    "video_id": "en_08",
+    "query": "white slide highlighting three parts of a short code line in green, red, and blue inside square brackets above bullet points with matching colored words",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": "en_08_g2",
+    "exact_interval": {
+      "start_sec": 206,
+      "end_sec": 282,
+      "start_str": "03:26",
+      "end_str": "04:42"
+    },
+    "allowed_interval": {
+      "start_sec": 198,
+      "end_sec": 288,
+      "start_str": "03:18",
+      "end_str": "04:48"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 206,
+          "end_sec": 282,
+          "start_str": "03:26",
+          "end_str": "04:42"
+        },
+        "allowed": {
+          "start_sec": 198,
+          "end_sec": 288,
+          "start_str": "03:18",
+          "end_str": "04:48"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frames 03:30, 03:45, 04:00, 04:15, and 04:30 show color-coded declaration syntax on a white slide with green, red, and blue tokens matched to green, red, and blue words in the three bullet points below.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q117",
+    "video_id": "en_08",
+    "query": "compact curly-brace shorthand for filling an array with starting values at declaration time instead of assigning each slot separately",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 382,
+      "end_sec": 432,
+      "start_str": "06:22",
+      "end_str": "07:12"
+    },
+    "allowed_interval": {
+      "start_sec": 375,
+      "end_sec": 440,
+      "start_str": "06:15",
+      "end_str": "07:20"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 382,
+          "end_sec": 432,
+          "start_str": "06:22",
+          "end_str": "07:12"
+        },
+        "allowed": {
+          "start_sec": 375,
+          "end_sec": 440,
+          "start_str": "06:15",
+          "end_str": "07:20"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 06:22-07:12, speaker introduces instantiation syntax 'bool truthtable[3] = { false, true, true };' and shows it is equivalent to assigning indices 0, 1, and 2 individually (frames 06:30-07:00).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q118",
+    "video_id": "en_08",
+    "query": "When can you omit the size number inside the square brackets when declaring an array in C?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 462,
+      "end_sec": 492,
+      "start_str": "07:42",
+      "end_str": "08:12"
+    },
+    "allowed_interval": {
+      "start_sec": 455,
+      "end_sec": 500,
+      "start_str": "07:35",
+      "end_str": "08:20"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 462,
+          "end_sec": 492,
+          "start_str": "07:42",
+          "end_str": "08:12"
+        },
+        "allowed": {
+          "start_sec": 455,
+          "end_sec": 500,
+          "start_str": "07:35",
+          "end_str": "08:20"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 07:42-08:12, speaker shows 'bool truthtable[] = { false, true, true };' on a full-screen slide (frame 07:45), explaining the compiler infers size 3 automatically from the curly-brace list.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q119",
+    "video_id": "en_08",
+    "query": "multidimensional array bool battleship[10][10] 100-element abstraction",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 495,
+      "end_sec": 560,
+      "start_str": "08:15",
+      "end_str": "09:20"
+    },
+    "allowed_interval": {
+      "start_sec": 488,
+      "end_sec": 568,
+      "start_str": "08:08",
+      "end_str": "09:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 495,
+          "end_sec": 560,
+          "start_str": "08:15",
+          "end_str": "09:20"
+        },
+        "allowed": {
+          "start_sec": 488,
+          "end_sec": 568,
+          "start_str": "08:08",
+          "end_str": "09:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 08:15-09:20, speaker introduces 'bool battleship[10][10];' (frames 08:15-09:15), explaining that in memory it remains a 100-element 1D array while providing an easier 2D grid abstraction for games like Battleship and Tic-tac-toe.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q120",
+    "video_id": "en_08",
+    "query": "short three-line code block on a white slide where the bottom assignment line is crossed out with a horizontal red strikethrough",
+    "query_lang": "en",
+    "query_style": "visual_desc",
+    "target_modality": [
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 598,
+      "end_sec": 620,
+      "start_str": "09:58",
+      "end_str": "10:20"
+    },
+    "allowed_interval": {
+      "start_sec": 588,
+      "end_sec": 628,
+      "start_str": "09:48",
+      "end_str": "10:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 598,
+          "end_sec": 620,
+          "start_str": "09:58",
+          "end_str": "10:20"
+        },
+        "allowed": {
+          "start_sec": 588,
+          "end_sec": 628,
+          "start_str": "09:48",
+          "end_str": "10:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frame 10:15 shows a three-line monospace code snippet on the right side of a white slide with a bright red horizontal line striking through the bottom line.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q121",
+    "video_id": "en_08",
+    "query": "why C functions receive the actual underlying array rather than duplicating thousands of elements like ordinary variables",
+    "query_lang": "en",
+    "query_style": "paraphrase",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 650,
+      "end_sec": 745,
+      "start_str": "10:50",
+      "end_str": "12:25"
+    },
+    "allowed_interval": {
+      "start_sec": 642,
+      "end_sec": 752,
+      "start_str": "10:42",
+      "end_str": "12:32"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 650,
+          "end_sec": 745,
+          "start_str": "10:50",
+          "end_str": "12:25"
+        },
+        "allowed": {
+          "start_sec": 642,
+          "end_sec": 752,
+          "start_str": "10:42",
+          "end_str": "12:32"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 10:50-12:25, speaker contrasts passing most variables by value (local copy) with passing arrays by reference (receiving the actual array to avoid copying bulky arrays of 100 to 10,000 elements; slide at frames 11:30-12:15).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q122",
+    "video_id": "en_08",
+    "query": "In the set_array and set_int code tracing exercise, what number do array[0] and x get assigned inside the helper functions?",
+    "query_lang": "en",
+    "query_style": "question",
+    "target_modality": [
+      "ocr",
+      "speech"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 746,
+      "end_sec": 818,
+      "start_str": "12:26",
+      "end_str": "13:38"
+    },
+    "allowed_interval": {
+      "start_sec": 740,
+      "end_sec": 825,
+      "start_str": "12:20",
+      "end_str": "13:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 746,
+          "end_sec": 818,
+          "start_str": "12:26",
+          "end_str": "13:38"
+        },
+        "allowed": {
+          "start_sec": 740,
+          "end_sec": 825,
+          "start_str": "12:20",
+          "end_str": "13:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "At 12:26-13:38, speaker introduces the set_array and set_int exercise with a = 10 and b[4] = {0, 1, 2, 3}, while frames 12:30-13:30 display 'array[0] = 22;' and 'x = 22;' in the code (the value 22 is shown on screen only, not spoken).",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q123",
+    "video_id": "en_08",
+    "query": "10 22 printed output answer",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "ocr"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 818,
+      "end_sec": 838,
+      "start_str": "13:38",
+      "end_str": "13:58"
+    },
+    "allowed_interval": {
+      "start_sec": 810,
+      "end_sec": 842,
+      "start_str": "13:30",
+      "end_str": "14:02"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 818,
+          "end_sec": 838,
+          "start_str": "13:38",
+          "end_str": "13:58"
+        },
+        "allowed": {
+          "start_sec": 810,
+          "end_sec": 842,
+          "start_str": "13:30",
+          "end_str": "14:02"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Frame 13:45 reveals the centered monospace answer '10 22\\n' on the right side of the white slide while the speaker only says 'the answer you would have found is this' without reading 10 or 22 aloud.",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q124",
+    "video_id": "en_08",
+    "query": "zero-indexed",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 133,
+      "end_sec": 175,
+      "start_str": "02:13",
+      "end_str": "02:55"
+    },
+    "allowed_interval": {
+      "start_sec": 121,
+      "end_sec": 187,
+      "start_str": "02:01",
+      "end_str": "03:07"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 133,
+          "end_sec": 175,
+          "start_str": "02:13",
+          "end_str": "02:55"
+        },
+        "allowed": {
+          "start_sec": 121,
+          "end_sec": 187,
+          "start_str": "02:01",
+          "end_str": "03:07"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (02:13-02:55): Arrays in C start at index 0 up to size - 1",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q125",
+    "video_id": "en_08",
+    "query": "segmentation fault",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 170,
+      "end_sec": 203,
+      "start_str": "02:50",
+      "end_str": "03:23"
+    },
+    "allowed_interval": {
+      "start_sec": 158,
+      "end_sec": 215,
+      "start_str": "02:38",
+      "end_str": "03:35"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 170,
+          "end_sec": 203,
+          "start_str": "02:50",
+          "end_str": "03:23"
+        },
+        "allowed": {
+          "start_sec": 158,
+          "end_sec": 215,
+          "start_str": "02:38",
+          "end_str": "03:35"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 360,
+          "end_sec": 382,
+          "start_str": "06:00",
+          "end_str": "06:22"
+        },
+        "allowed": {
+          "start_sec": 348,
+          "end_sec": 394,
+          "start_str": "05:48",
+          "end_str": "06:34"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (02:50-03:23, 06:00-06:22): Out-of-bounds array access causing a segmentation fault",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q126",
+    "video_id": "en_08",
+    "query": "multidimensional",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 495,
+      "end_sec": 595,
+      "start_str": "08:15",
+      "end_str": "09:55"
+    },
+    "allowed_interval": {
+      "start_sec": 483,
+      "end_sec": 607,
+      "start_str": "08:03",
+      "end_str": "10:07"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 495,
+          "end_sec": 595,
+          "start_str": "08:15",
+          "end_str": "09:55"
+        },
+        "allowed": {
+          "start_sec": 483,
+          "end_sec": 607,
+          "start_str": "08:03",
+          "end_str": "10:07"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Short keyword appears across 1 segment(s) (08:15-09:55): Two-dimensional / multidimensional arrays like battleship and Tic-tac-toe",
+    "status": "ai_annotated"
+  },
+  {
+    "query_id": "en_q127",
+    "video_id": "en_08",
+    "query": "pass by reference",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "ocr"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 650,
+      "end_sec": 745,
+      "start_str": "10:50",
+      "end_str": "12:25"
+    },
+    "allowed_interval": {
+      "start_sec": 638,
+      "end_sec": 757,
+      "start_str": "10:38",
+      "end_str": "12:37"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 650,
+          "end_sec": 745,
+          "start_str": "10:50",
+          "end_str": "12:25"
+        },
+        "allowed": {
+          "start_sec": 638,
+          "end_sec": 757,
+          "start_str": "10:38",
+          "end_str": "12:37"
+        }
+      },
+      {
+        "exact": {
+          "start_sec": 815,
+          "end_sec": 842,
+          "start_str": "13:35",
+          "end_str": "14:02"
+        },
+        "allowed": {
+          "start_sec": 803,
+          "end_sec": 842,
+          "start_str": "13:23",
+          "end_str": "14:02"
+        }
+      }
+    ],
+    "num_occurrences": 2,
+    "evidence": "Short keyword appears across 2 segment(s) (10:50-12:25, 13:35-14:02): Arrays are passed by reference rather than by value in C",
+    "status": "ai_annotated"
+  }
+]

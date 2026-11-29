@@ -1,0 +1,6822 @@
+[
+  {
+    "query_id": "vcd_q0001",
+    "video_id": "vcd_001",
+    "query": "Innate Immunity",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 46,
+      "end_sec": 113,
+      "start_str": "00:46",
+      "end_str": "01:53"
+    },
+    "allowed_interval": {
+      "start_sec": 31,
+      "end_sec": 128,
+      "start_str": "00:31",
+      "end_str": "02:08"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 46,
+          "end_sec": 113,
+          "start_str": "00:46",
+          "end_str": "01:53"
+        },
+        "allowed": {
+          "start_sec": 31,
+          "end_sec": 128,
+          "start_str": "00:31",
+          "end_str": "02:08"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (PzunOgYHeyg): 'Innate Immunity'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0002",
+    "video_id": "vcd_001",
+    "query": "Inflammation",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 113,
+      "end_sec": 155,
+      "start_str": "01:53",
+      "end_str": "02:35"
+    },
+    "allowed_interval": {
+      "start_sec": 98,
+      "end_sec": 170,
+      "start_str": "01:38",
+      "end_str": "02:50"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 113,
+          "end_sec": 155,
+          "start_str": "01:53",
+          "end_str": "02:35"
+        },
+        "allowed": {
+          "start_sec": 98,
+          "end_sec": 170,
+          "start_str": "01:38",
+          "end_str": "02:50"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (PzunOgYHeyg): 'Inflammation'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0003",
+    "video_id": "vcd_001",
+    "query": "Types of Immune cells",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 155,
+      "end_sec": 260,
+      "start_str": "02:35",
+      "end_str": "04:20"
+    },
+    "allowed_interval": {
+      "start_sec": 140,
+      "end_sec": 275,
+      "start_str": "02:20",
+      "end_str": "04:35"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 155,
+          "end_sec": 260,
+          "start_str": "02:35",
+          "end_str": "04:20"
+        },
+        "allowed": {
+          "start_sec": 140,
+          "end_sec": 275,
+          "start_str": "02:20",
+          "end_str": "04:35"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (PzunOgYHeyg): 'Types of Immune cells'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0004",
+    "video_id": "vcd_001",
+    "query": "Adaptive Immunity",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 260,
+      "end_sec": 430,
+      "start_str": "04:20",
+      "end_str": "07:10"
+    },
+    "allowed_interval": {
+      "start_sec": 245,
+      "end_sec": 430,
+      "start_str": "04:05",
+      "end_str": "07:10"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 260,
+          "end_sec": 430,
+          "start_str": "04:20",
+          "end_str": "07:10"
+        },
+        "allowed": {
+          "start_sec": 245,
+          "end_sec": 430,
+          "start_str": "04:05",
+          "end_str": "07:10"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (PzunOgYHeyg): 'Adaptive Immunity'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0005",
+    "video_id": "vcd_002",
+    "query": "CORTISOL - NATURAL CORTICOSTEROID",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 76,
+      "end_sec": 107,
+      "start_str": "01:16",
+      "end_str": "01:47"
+    },
+    "allowed_interval": {
+      "start_sec": 61,
+      "end_sec": 122,
+      "start_str": "01:01",
+      "end_str": "02:02"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 76,
+          "end_sec": 107,
+          "start_str": "01:16",
+          "end_str": "01:47"
+        },
+        "allowed": {
+          "start_sec": 61,
+          "end_sec": 122,
+          "start_str": "01:01",
+          "end_str": "02:02"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'CORTISOL - NATURAL CORTICOSTEROID'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0006",
+    "video_id": "vcd_002",
+    "query": "Cortisol’s affect on the immune system",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 107,
+      "end_sec": 174,
+      "start_str": "01:47",
+      "end_str": "02:54"
+    },
+    "allowed_interval": {
+      "start_sec": 92,
+      "end_sec": 189,
+      "start_str": "01:32",
+      "end_str": "03:09"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 107,
+          "end_sec": 174,
+          "start_str": "01:47",
+          "end_str": "02:54"
+        },
+        "allowed": {
+          "start_sec": 92,
+          "end_sec": 189,
+          "start_str": "01:32",
+          "end_str": "03:09"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'Cortisol’s affect on the immune system'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0007",
+    "video_id": "vcd_002",
+    "query": "MEDICAL USE OF CORTICOSTEROIDS",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 174,
+      "end_sec": 249,
+      "start_str": "02:54",
+      "end_str": "04:09"
+    },
+    "allowed_interval": {
+      "start_sec": 159,
+      "end_sec": 264,
+      "start_str": "02:39",
+      "end_str": "04:24"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 174,
+          "end_sec": 249,
+          "start_str": "02:54",
+          "end_str": "04:09"
+        },
+        "allowed": {
+          "start_sec": 159,
+          "end_sec": 264,
+          "start_str": "02:39",
+          "end_str": "04:24"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'MEDICAL USE OF CORTICOSTEROIDS'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0008",
+    "video_id": "vcd_002",
+    "query": "Autoimmune diseases e.g. rheumatoid arthritis, lupus, IBD, Chron's, ulcerative colitis, plus organ transplant patients (04:28",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 249,
+      "end_sec": 287,
+      "start_str": "04:09",
+      "end_str": "04:47"
+    },
+    "allowed_interval": {
+      "start_sec": 234,
+      "end_sec": 302,
+      "start_str": "03:54",
+      "end_str": "05:02"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 249,
+          "end_sec": 287,
+          "start_str": "04:09",
+          "end_str": "04:47"
+        },
+        "allowed": {
+          "start_sec": 234,
+          "end_sec": 302,
+          "start_str": "03:54",
+          "end_str": "05:02"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): \"Autoimmune diseases e.g. rheumatoid arthritis, lupus, IBD, Chron's, ulcerative colitis, plus organ transplant patients (04:28\"",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0009",
+    "video_id": "vcd_002",
+    "query": "Patients on corticosteroids are considered immunosuppressed",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 287,
+      "end_sec": 341,
+      "start_str": "04:47",
+      "end_str": "05:41"
+    },
+    "allowed_interval": {
+      "start_sec": 272,
+      "end_sec": 356,
+      "start_str": "04:32",
+      "end_str": "05:56"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 287,
+          "end_sec": 341,
+          "start_str": "04:47",
+          "end_str": "05:41"
+        },
+        "allowed": {
+          "start_sec": 272,
+          "end_sec": 356,
+          "start_str": "04:32",
+          "end_str": "05:56"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'Patients on corticosteroids are considered immunosuppressed'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0010",
+    "video_id": "vcd_002",
+    "query": "ANABOLIC STEROIDS & IMMUNITY",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 341,
+      "end_sec": 414,
+      "start_str": "05:41",
+      "end_str": "06:54"
+    },
+    "allowed_interval": {
+      "start_sec": 326,
+      "end_sec": 429,
+      "start_str": "05:26",
+      "end_str": "07:09"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 341,
+          "end_sec": 414,
+          "start_str": "05:41",
+          "end_str": "06:54"
+        },
+        "allowed": {
+          "start_sec": 326,
+          "end_sec": 429,
+          "start_str": "05:26",
+          "end_str": "07:09"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'ANABOLIC STEROIDS & IMMUNITY'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0011",
+    "video_id": "vcd_002",
+    "query": "Animal studies: ADs at high doses are immunosuppressive, no conclusive human data",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 414,
+      "end_sec": 470,
+      "start_str": "06:54",
+      "end_str": "07:50"
+    },
+    "allowed_interval": {
+      "start_sec": 399,
+      "end_sec": 485,
+      "start_str": "06:39",
+      "end_str": "08:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 414,
+          "end_sec": 470,
+          "start_str": "06:54",
+          "end_str": "07:50"
+        },
+        "allowed": {
+          "start_sec": 399,
+          "end_sec": 485,
+          "start_str": "06:39",
+          "end_str": "08:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'Animal studies: ADs at high doses are immunosuppressive, no conclusive human data'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0012",
+    "video_id": "vcd_002",
+    "query": "Anecdotal evidence suggests men on steroids do not suffer from immunosuppression",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 470,
+      "end_sec": 496,
+      "start_str": "07:50",
+      "end_str": "08:16"
+    },
+    "allowed_interval": {
+      "start_sec": 455,
+      "end_sec": 511,
+      "start_str": "07:35",
+      "end_str": "08:31"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 470,
+          "end_sec": 496,
+          "start_str": "07:50",
+          "end_str": "08:16"
+        },
+        "allowed": {
+          "start_sec": 455,
+          "end_sec": 511,
+          "start_str": "07:35",
+          "end_str": "08:31"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'Anecdotal evidence suggests men on steroids do not suffer from immunosuppression'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0013",
+    "video_id": "vcd_002",
+    "query": "Be careful, consider affects of restrictive diet",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 496,
+      "end_sec": 617,
+      "start_str": "08:16",
+      "end_str": "10:17"
+    },
+    "allowed_interval": {
+      "start_sec": 481,
+      "end_sec": 632,
+      "start_str": "08:01",
+      "end_str": "10:32"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 496,
+          "end_sec": 617,
+          "start_str": "08:16",
+          "end_str": "10:17"
+        },
+        "allowed": {
+          "start_sec": 481,
+          "end_sec": 632,
+          "start_str": "08:01",
+          "end_str": "10:32"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'Be careful, consider affects of restrictive diet'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0014",
+    "video_id": "vcd_002",
+    "query": "Please be careful, stay healthy, get rest, & use an expert to come off steroids",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 617,
+      "end_sec": 696,
+      "start_str": "10:17",
+      "end_str": "11:36"
+    },
+    "allowed_interval": {
+      "start_sec": 602,
+      "end_sec": 696,
+      "start_str": "10:02",
+      "end_str": "11:36"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 617,
+          "end_sec": 696,
+          "start_str": "10:17",
+          "end_str": "11:36"
+        },
+        "allowed": {
+          "start_sec": 602,
+          "end_sec": 696,
+          "start_str": "10:02",
+          "end_str": "11:36"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (20stYiu723I): 'Please be careful, stay healthy, get rest, & use an expert to come off steroids'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0015",
+    "video_id": "vcd_003",
+    "query": "sample data",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 43,
+      "end_sec": 90,
+      "start_str": "00:43",
+      "end_str": "01:30"
+    },
+    "allowed_interval": {
+      "start_sec": 28,
+      "end_sec": 105,
+      "start_str": "00:28",
+      "end_str": "01:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 43,
+          "end_sec": 90,
+          "start_str": "00:43",
+          "end_str": "01:30"
+        },
+        "allowed": {
+          "start_sec": 28,
+          "end_sec": 105,
+          "start_str": "00:28",
+          "end_str": "01:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (Rii_6qkLNh8): 'sample data'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0016",
+    "video_id": "vcd_003",
+    "query": "new measure to show top 3",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 90,
+      "end_sec": 234,
+      "start_str": "01:30",
+      "end_str": "03:54"
+    },
+    "allowed_interval": {
+      "start_sec": 75,
+      "end_sec": 249,
+      "start_str": "01:15",
+      "end_str": "04:09"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 90,
+          "end_sec": 234,
+          "start_str": "01:30",
+          "end_str": "03:54"
+        },
+        "allowed": {
+          "start_sec": 75,
+          "end_sec": 249,
+          "start_str": "01:15",
+          "end_str": "04:09"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (Rii_6qkLNh8): 'new measure to show top 3'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0017",
+    "video_id": "vcd_003",
+    "query": "why total is incorrect",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 234,
+      "end_sec": 298,
+      "start_str": "03:54",
+      "end_str": "04:58"
+    },
+    "allowed_interval": {
+      "start_sec": 219,
+      "end_sec": 313,
+      "start_str": "03:39",
+      "end_str": "05:13"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 234,
+          "end_sec": 298,
+          "start_str": "03:54",
+          "end_str": "04:58"
+        },
+        "allowed": {
+          "start_sec": 219,
+          "end_sec": 313,
+          "start_str": "03:39",
+          "end_str": "05:13"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (Rii_6qkLNh8): 'why total is incorrect'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0018",
+    "video_id": "vcd_003",
+    "query": "correcting the total",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 298,
+      "end_sec": 601,
+      "start_str": "04:58",
+      "end_str": "10:01"
+    },
+    "allowed_interval": {
+      "start_sec": 283,
+      "end_sec": 601,
+      "start_str": "04:43",
+      "end_str": "10:01"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 298,
+          "end_sec": 601,
+          "start_str": "04:58",
+          "end_str": "10:01"
+        },
+        "allowed": {
+          "start_sec": 283,
+          "end_sec": 601,
+          "start_str": "04:43",
+          "end_str": "10:01"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (Rii_6qkLNh8): 'correcting the total'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0019",
+    "video_id": "vcd_004",
+    "query": "Cisco just don't care",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 0,
+      "end_sec": 32,
+      "start_str": "00:00",
+      "end_str": "00:32"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 47,
+      "start_str": "00:00",
+      "end_str": "00:47"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 0,
+          "end_sec": 32,
+          "start_str": "00:00",
+          "end_str": "00:32"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 47,
+          "start_str": "00:00",
+          "end_str": "00:47"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): \"Cisco just don't care\"",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0020",
+    "video_id": "vcd_004",
+    "query": "Cisco Myths",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 45,
+      "end_sec": 90,
+      "start_str": "00:45",
+      "end_str": "01:30"
+    },
+    "allowed_interval": {
+      "start_sec": 30,
+      "end_sec": 105,
+      "start_str": "00:30",
+      "end_str": "01:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 45,
+          "end_sec": 90,
+          "start_str": "00:45",
+          "end_str": "01:30"
+        },
+        "allowed": {
+          "start_sec": 30,
+          "end_sec": 105,
+          "start_str": "00:30",
+          "end_str": "01:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco Myths'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0021",
+    "video_id": "vcd_004",
+    "query": "Cisco 1000 vs 250 or 350 switches",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 101,
+      "end_sec": 129,
+      "start_str": "01:41",
+      "end_str": "02:09"
+    },
+    "allowed_interval": {
+      "start_sec": 86,
+      "end_sec": 144,
+      "start_str": "01:26",
+      "end_str": "02:24"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 101,
+          "end_sec": 129,
+          "start_str": "01:41",
+          "end_str": "02:09"
+        },
+        "allowed": {
+          "start_sec": 86,
+          "end_sec": 144,
+          "start_str": "01:26",
+          "end_str": "02:24"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco 1000 vs 250 or 350 switches'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0022",
+    "video_id": "vcd_004",
+    "query": "Cisco are not paying me",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 129,
+      "end_sec": 169,
+      "start_str": "02:09",
+      "end_str": "02:49"
+    },
+    "allowed_interval": {
+      "start_sec": 114,
+      "end_sec": 184,
+      "start_str": "01:54",
+      "end_str": "03:04"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 129,
+          "end_sec": 169,
+          "start_str": "02:09",
+          "end_str": "02:49"
+        },
+        "allowed": {
+          "start_sec": 114,
+          "end_sec": 184,
+          "start_str": "01:54",
+          "end_str": "03:04"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco are not paying me'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0023",
+    "video_id": "vcd_004",
+    "query": "My home network history SG-300",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 169,
+      "end_sec": 198,
+      "start_str": "02:49",
+      "end_str": "03:18"
+    },
+    "allowed_interval": {
+      "start_sec": 154,
+      "end_sec": 213,
+      "start_str": "02:34",
+      "end_str": "03:33"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 169,
+          "end_sec": 198,
+          "start_str": "02:49",
+          "end_str": "03:18"
+        },
+        "allowed": {
+          "start_sec": 154,
+          "end_sec": 213,
+          "start_str": "02:34",
+          "end_str": "03:33"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'My home network history SG-300'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0024",
+    "video_id": "vcd_004",
+    "query": "Cisco small business range of switches",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 198,
+      "end_sec": 233,
+      "start_str": "03:18",
+      "end_str": "03:53"
+    },
+    "allowed_interval": {
+      "start_sec": 183,
+      "end_sec": 248,
+      "start_str": "03:03",
+      "end_str": "04:08"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 198,
+          "end_sec": 233,
+          "start_str": "03:18",
+          "end_str": "03:53"
+        },
+        "allowed": {
+          "start_sec": 183,
+          "end_sec": 248,
+          "start_str": "03:03",
+          "end_str": "04:08"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco small business range of switches'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0025",
+    "video_id": "vcd_004",
+    "query": "Do you need a license",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 233,
+      "end_sec": 259,
+      "start_str": "03:53",
+      "end_str": "04:19"
+    },
+    "allowed_interval": {
+      "start_sec": 218,
+      "end_sec": 274,
+      "start_str": "03:38",
+      "end_str": "04:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 233,
+          "end_sec": 259,
+          "start_str": "03:53",
+          "end_str": "04:19"
+        },
+        "allowed": {
+          "start_sec": 218,
+          "end_sec": 274,
+          "start_str": "03:38",
+          "end_str": "04:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Do you need a license'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0026",
+    "video_id": "vcd_004",
+    "query": "Cisco Business Dashboard",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 259,
+      "end_sec": 301,
+      "start_str": "04:19",
+      "end_str": "05:01"
+    },
+    "allowed_interval": {
+      "start_sec": 244,
+      "end_sec": 316,
+      "start_str": "04:04",
+      "end_str": "05:16"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 259,
+          "end_sec": 301,
+          "start_str": "04:19",
+          "end_str": "05:01"
+        },
+        "allowed": {
+          "start_sec": 244,
+          "end_sec": 316,
+          "start_str": "04:04",
+          "end_str": "05:16"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco Business Dashboard'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0027",
+    "video_id": "vcd_004",
+    "query": "Cisco mobile phone app",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 301,
+      "end_sec": 348,
+      "start_str": "05:01",
+      "end_str": "05:48"
+    },
+    "allowed_interval": {
+      "start_sec": 286,
+      "end_sec": 363,
+      "start_str": "04:46",
+      "end_str": "06:03"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 301,
+          "end_sec": 348,
+          "start_str": "05:01",
+          "end_str": "05:48"
+        },
+        "allowed": {
+          "start_sec": 286,
+          "end_sec": 363,
+          "start_str": "04:46",
+          "end_str": "06:03"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco mobile phone app'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0028",
+    "video_id": "vcd_004",
+    "query": "Cisco shipped routers from Amazon",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 348,
+      "end_sec": 393,
+      "start_str": "05:48",
+      "end_str": "06:33"
+    },
+    "allowed_interval": {
+      "start_sec": 333,
+      "end_sec": 408,
+      "start_str": "05:33",
+      "end_str": "06:48"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 348,
+          "end_sec": 393,
+          "start_str": "05:48",
+          "end_str": "06:33"
+        },
+        "allowed": {
+          "start_sec": 333,
+          "end_sec": 408,
+          "start_str": "05:33",
+          "end_str": "06:48"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco shipped routers from Amazon'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0029",
+    "video_id": "vcd_004",
+    "query": "Put Cisco to the test",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 393,
+      "end_sec": 417,
+      "start_str": "06:33",
+      "end_str": "06:57"
+    },
+    "allowed_interval": {
+      "start_sec": 378,
+      "end_sec": 432,
+      "start_str": "06:18",
+      "end_str": "07:12"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 393,
+          "end_sec": 417,
+          "start_str": "06:33",
+          "end_str": "06:57"
+        },
+        "allowed": {
+          "start_sec": 378,
+          "end_sec": 432,
+          "start_str": "06:18",
+          "end_str": "07:12"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Put Cisco to the test'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0030",
+    "video_id": "vcd_004",
+    "query": "Unmanaged Cisco switches",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 417,
+      "end_sec": 452,
+      "start_str": "06:57",
+      "end_str": "07:32"
+    },
+    "allowed_interval": {
+      "start_sec": 402,
+      "end_sec": 467,
+      "start_str": "06:42",
+      "end_str": "07:47"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 417,
+          "end_sec": 452,
+          "start_str": "06:57",
+          "end_str": "07:32"
+        },
+        "allowed": {
+          "start_sec": 402,
+          "end_sec": 467,
+          "start_str": "06:42",
+          "end_str": "07:47"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Unmanaged Cisco switches'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0031",
+    "video_id": "vcd_004",
+    "query": "Checking pricing on Amazon",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 452,
+      "end_sec": 527,
+      "start_str": "07:32",
+      "end_str": "08:47"
+    },
+    "allowed_interval": {
+      "start_sec": 437,
+      "end_sec": 542,
+      "start_str": "07:17",
+      "end_str": "09:02"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 452,
+          "end_sec": 527,
+          "start_str": "07:32",
+          "end_str": "08:47"
+        },
+        "allowed": {
+          "start_sec": 437,
+          "end_sec": 542,
+          "start_str": "07:17",
+          "end_str": "09:02"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Checking pricing on Amazon'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0032",
+    "video_id": "vcd_004",
+    "query": "Cisco console connection",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 527,
+      "end_sec": 580,
+      "start_str": "08:47",
+      "end_str": "09:40"
+    },
+    "allowed_interval": {
+      "start_sec": 512,
+      "end_sec": 595,
+      "start_str": "08:32",
+      "end_str": "09:55"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 527,
+          "end_sec": 580,
+          "start_str": "08:47",
+          "end_str": "09:40"
+        },
+        "allowed": {
+          "start_sec": 512,
+          "end_sec": 595,
+          "start_str": "08:32",
+          "end_str": "09:55"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco console connection'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0033",
+    "video_id": "vcd_004",
+    "query": "Download putty",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 580,
+      "end_sec": 610,
+      "start_str": "09:40",
+      "end_str": "10:10"
+    },
+    "allowed_interval": {
+      "start_sec": 565,
+      "end_sec": 625,
+      "start_str": "09:25",
+      "end_str": "10:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 580,
+          "end_sec": 610,
+          "start_str": "09:40",
+          "end_str": "10:10"
+        },
+        "allowed": {
+          "start_sec": 565,
+          "end_sec": 625,
+          "start_str": "09:25",
+          "end_str": "10:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Download putty'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0034",
+    "video_id": "vcd_004",
+    "query": "Windows 10 serial Com ports",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 610,
+      "end_sec": 635,
+      "start_str": "10:10",
+      "end_str": "10:35"
+    },
+    "allowed_interval": {
+      "start_sec": 595,
+      "end_sec": 650,
+      "start_str": "09:55",
+      "end_str": "10:50"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 610,
+          "end_sec": 635,
+          "start_str": "10:10",
+          "end_str": "10:35"
+        },
+        "allowed": {
+          "start_sec": 595,
+          "end_sec": 650,
+          "start_str": "09:55",
+          "end_str": "10:50"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Windows 10 serial Com ports'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0035",
+    "video_id": "vcd_004",
+    "query": "Cisco 250 series CLI",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 635,
+      "end_sec": 681,
+      "start_str": "10:35",
+      "end_str": "11:21"
+    },
+    "allowed_interval": {
+      "start_sec": 620,
+      "end_sec": 696,
+      "start_str": "10:20",
+      "end_str": "11:36"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 635,
+          "end_sec": 681,
+          "start_str": "10:35",
+          "end_str": "11:21"
+        },
+        "allowed": {
+          "start_sec": 620,
+          "end_sec": 696,
+          "start_str": "10:20",
+          "end_str": "11:36"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco 250 series CLI'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0036",
+    "video_id": "vcd_004",
+    "query": "Fix backspace issue",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 681,
+      "end_sec": 735,
+      "start_str": "11:21",
+      "end_str": "12:15"
+    },
+    "allowed_interval": {
+      "start_sec": 666,
+      "end_sec": 750,
+      "start_str": "11:06",
+      "end_str": "12:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 681,
+          "end_sec": 735,
+          "start_str": "11:21",
+          "end_str": "12:15"
+        },
+        "allowed": {
+          "start_sec": 666,
+          "end_sec": 750,
+          "start_str": "11:06",
+          "end_str": "12:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Fix backspace issue'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0037",
+    "video_id": "vcd_004",
+    "query": "Connect to Cisco 1000 series switch",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 735,
+      "end_sec": 824,
+      "start_str": "12:15",
+      "end_str": "13:44"
+    },
+    "allowed_interval": {
+      "start_sec": 720,
+      "end_sec": 839,
+      "start_str": "12:00",
+      "end_str": "13:59"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 735,
+          "end_sec": 824,
+          "start_str": "12:15",
+          "end_str": "13:44"
+        },
+        "allowed": {
+          "start_sec": 720,
+          "end_sec": 839,
+          "start_str": "12:00",
+          "end_str": "13:59"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Connect to Cisco 1000 series switch'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0038",
+    "video_id": "vcd_004",
+    "query": "Cisco Web Interface",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 824,
+      "end_sec": 925,
+      "start_str": "13:44",
+      "end_str": "15:25"
+    },
+    "allowed_interval": {
+      "start_sec": 809,
+      "end_sec": 940,
+      "start_str": "13:29",
+      "end_str": "15:40"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 824,
+          "end_sec": 925,
+          "start_str": "13:44",
+          "end_str": "15:25"
+        },
+        "allowed": {
+          "start_sec": 809,
+          "end_sec": 940,
+          "start_str": "13:29",
+          "end_str": "15:40"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'Cisco Web Interface'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0039",
+    "video_id": "vcd_004",
+    "query": "What do you want to see in these videos",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 925,
+      "end_sec": 975,
+      "start_str": "15:25",
+      "end_str": "16:15"
+    },
+    "allowed_interval": {
+      "start_sec": 910,
+      "end_sec": 975,
+      "start_str": "15:10",
+      "end_str": "16:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 925,
+          "end_sec": 975,
+          "start_str": "15:25",
+          "end_str": "16:15"
+        },
+        "allowed": {
+          "start_sec": 910,
+          "end_sec": 975,
+          "start_str": "15:10",
+          "end_str": "16:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (hKPKvg6bctU): 'What do you want to see in these videos'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0040",
+    "video_id": "vcd_005",
+    "query": "App Introduction",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 67,
+      "end_sec": 156,
+      "start_str": "01:07",
+      "end_str": "02:36"
+    },
+    "allowed_interval": {
+      "start_sec": 52,
+      "end_sec": 171,
+      "start_str": "00:52",
+      "end_str": "02:51"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 67,
+          "end_sec": 156,
+          "start_str": "01:07",
+          "end_str": "02:36"
+        },
+        "allowed": {
+          "start_sec": 52,
+          "end_sec": 171,
+          "start_str": "00:52",
+          "end_str": "02:51"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'App Introduction'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0041",
+    "video_id": "vcd_005",
+    "query": "Installing Vue and Setting Up App",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 156,
+      "end_sec": 373,
+      "start_str": "02:36",
+      "end_str": "06:13"
+    },
+    "allowed_interval": {
+      "start_sec": 141,
+      "end_sec": 388,
+      "start_str": "02:21",
+      "end_str": "06:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 156,
+          "end_sec": 373,
+          "start_str": "02:36",
+          "end_str": "06:13"
+        },
+        "allowed": {
+          "start_sec": 141,
+          "end_sec": 388,
+          "start_str": "02:21",
+          "end_str": "06:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Installing Vue and Setting Up App'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0042",
+    "video_id": "vcd_005",
+    "query": "Setting Up App.vue",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 373,
+      "end_sec": 441,
+      "start_str": "06:13",
+      "end_str": "07:21"
+    },
+    "allowed_interval": {
+      "start_sec": 358,
+      "end_sec": 456,
+      "start_str": "05:58",
+      "end_str": "07:36"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 373,
+          "end_sec": 441,
+          "start_str": "06:13",
+          "end_str": "07:21"
+        },
+        "allowed": {
+          "start_sec": 358,
+          "end_sec": 456,
+          "start_str": "05:58",
+          "end_str": "07:36"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Setting Up App.vue'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0043",
+    "video_id": "vcd_005",
+    "query": "Setting Up Routes",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 441,
+      "end_sec": 575,
+      "start_str": "07:21",
+      "end_str": "09:35"
+    },
+    "allowed_interval": {
+      "start_sec": 426,
+      "end_sec": 590,
+      "start_str": "07:06",
+      "end_str": "09:50"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 441,
+          "end_sec": 575,
+          "start_str": "07:21",
+          "end_str": "09:35"
+        },
+        "allowed": {
+          "start_sec": 426,
+          "end_sec": 590,
+          "start_str": "07:06",
+          "end_str": "09:50"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Setting Up Routes'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0044",
+    "video_id": "vcd_005",
+    "query": "Loading Data in Home.vue",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 575,
+      "end_sec": 886,
+      "start_str": "09:35",
+      "end_str": "14:46"
+    },
+    "allowed_interval": {
+      "start_sec": 560,
+      "end_sec": 901,
+      "start_str": "09:20",
+      "end_str": "15:01"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 575,
+          "end_sec": 886,
+          "start_str": "09:35",
+          "end_str": "14:46"
+        },
+        "allowed": {
+          "start_sec": 560,
+          "end_sec": 901,
+          "start_str": "09:20",
+          "end_str": "15:01"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Loading Data in Home.vue'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0045",
+    "video_id": "vcd_005",
+    "query": "Updating Home.vue template/HTML",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 886,
+      "end_sec": 1100,
+      "start_str": "14:46",
+      "end_str": "18:20"
+    },
+    "allowed_interval": {
+      "start_sec": 871,
+      "end_sec": 1115,
+      "start_str": "14:31",
+      "end_str": "18:35"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 886,
+          "end_sec": 1100,
+          "start_str": "14:46",
+          "end_str": "18:20"
+        },
+        "allowed": {
+          "start_sec": 871,
+          "end_sec": 1115,
+          "start_str": "14:31",
+          "end_str": "18:35"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Updating Home.vue template/HTML'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0046",
+    "video_id": "vcd_005",
+    "query": "Filtering Data with Computed Property",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1100,
+      "end_sec": 1298,
+      "start_str": "18:20",
+      "end_str": "21:38"
+    },
+    "allowed_interval": {
+      "start_sec": 1085,
+      "end_sec": 1313,
+      "start_str": "18:05",
+      "end_str": "21:53"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1100,
+          "end_sec": 1298,
+          "start_str": "18:20",
+          "end_str": "21:38"
+        },
+        "allowed": {
+          "start_sec": 1085,
+          "end_sec": 1313,
+          "start_str": "18:05",
+          "end_str": "21:53"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Filtering Data with Computed Property'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0047",
+    "video_id": "vcd_005",
+    "query": "Adding In router-links",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1298,
+      "end_sec": 1399,
+      "start_str": "21:38",
+      "end_str": "23:19"
+    },
+    "allowed_interval": {
+      "start_sec": 1283,
+      "end_sec": 1414,
+      "start_str": "21:23",
+      "end_str": "23:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1298,
+          "end_sec": 1399,
+          "start_str": "21:38",
+          "end_str": "23:19"
+        },
+        "allowed": {
+          "start_sec": 1283,
+          "end_sec": 1414,
+          "start_str": "21:23",
+          "end_str": "23:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Adding In router-links'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0048",
+    "video_id": "vcd_005",
+    "query": "Loading Data in About.vue",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1399,
+      "end_sec": 1581,
+      "start_str": "23:19",
+      "end_str": "26:21"
+    },
+    "allowed_interval": {
+      "start_sec": 1384,
+      "end_sec": 1596,
+      "start_str": "23:04",
+      "end_str": "26:36"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1399,
+          "end_sec": 1581,
+          "start_str": "23:19",
+          "end_str": "26:21"
+        },
+        "allowed": {
+          "start_sec": 1384,
+          "end_sec": 1596,
+          "start_str": "23:04",
+          "end_str": "26:36"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Loading Data in About.vue'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0049",
+    "video_id": "vcd_005",
+    "query": "Updating template/HTML in About.vue",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1581,
+      "end_sec": 1800,
+      "start_str": "26:21",
+      "end_str": "30:00"
+    },
+    "allowed_interval": {
+      "start_sec": 1566,
+      "end_sec": 1815,
+      "start_str": "26:06",
+      "end_str": "30:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1581,
+          "end_sec": 1800,
+          "start_str": "26:21",
+          "end_str": "30:00"
+        },
+        "allowed": {
+          "start_sec": 1566,
+          "end_sec": 1815,
+          "start_str": "26:06",
+          "end_str": "30:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QJhqr7jqxVo): 'Updating template/HTML in About.vue'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0050",
+    "video_id": "vcd_006",
+    "query": "What is Azure Service Bus",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 81,
+      "end_sec": 206,
+      "start_str": "01:21",
+      "end_str": "03:26"
+    },
+    "allowed_interval": {
+      "start_sec": 66,
+      "end_sec": 221,
+      "start_str": "01:06",
+      "end_str": "03:41"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 81,
+          "end_sec": 206,
+          "start_str": "01:21",
+          "end_str": "03:26"
+        },
+        "allowed": {
+          "start_sec": 66,
+          "end_sec": 221,
+          "start_str": "01:06",
+          "end_str": "03:41"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'What is Azure Service Bus'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0051",
+    "video_id": "vcd_006",
+    "query": "Reviewing messaging services in Azure",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 206,
+      "end_sec": 463,
+      "start_str": "03:26",
+      "end_str": "07:43"
+    },
+    "allowed_interval": {
+      "start_sec": 191,
+      "end_sec": 478,
+      "start_str": "03:11",
+      "end_str": "07:58"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 206,
+          "end_sec": 463,
+          "start_str": "03:26",
+          "end_str": "07:43"
+        },
+        "allowed": {
+          "start_sec": 191,
+          "end_sec": 478,
+          "start_str": "03:11",
+          "end_str": "07:58"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'Reviewing messaging services in Azure'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0052",
+    "video_id": "vcd_006",
+    "query": "Mixing messaging services together",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 463,
+      "end_sec": 559,
+      "start_str": "07:43",
+      "end_str": "09:19"
+    },
+    "allowed_interval": {
+      "start_sec": 448,
+      "end_sec": 574,
+      "start_str": "07:28",
+      "end_str": "09:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 463,
+          "end_sec": 559,
+          "start_str": "07:43",
+          "end_str": "09:19"
+        },
+        "allowed": {
+          "start_sec": 448,
+          "end_sec": 574,
+          "start_str": "07:28",
+          "end_str": "09:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'Mixing messaging services together'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0053",
+    "video_id": "vcd_006",
+    "query": "AMQP support",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 559,
+      "end_sec": 748,
+      "start_str": "09:19",
+      "end_str": "12:28"
+    },
+    "allowed_interval": {
+      "start_sec": 544,
+      "end_sec": 763,
+      "start_str": "09:04",
+      "end_str": "12:43"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 559,
+          "end_sec": 748,
+          "start_str": "09:19",
+          "end_str": "12:28"
+        },
+        "allowed": {
+          "start_sec": 544,
+          "end_sec": 763,
+          "start_str": "09:04",
+          "end_str": "12:43"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'AMQP support'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0054",
+    "video_id": "vcd_006",
+    "query": "NET Standard support",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 748,
+      "end_sec": 1124,
+      "start_str": "12:28",
+      "end_str": "18:44"
+    },
+    "allowed_interval": {
+      "start_sec": 733,
+      "end_sec": 1139,
+      "start_str": "12:13",
+      "end_str": "18:59"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 748,
+          "end_sec": 1124,
+          "start_str": "12:28",
+          "end_str": "18:44"
+        },
+        "allowed": {
+          "start_sec": 733,
+          "end_sec": 1139,
+          "start_str": "12:13",
+          "end_str": "18:59"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'NET Standard support'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0055",
+    "video_id": "vcd_006",
+    "query": "Managing the QueueClient lifetime",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1124,
+      "end_sec": 1218,
+      "start_str": "18:44",
+      "end_str": "20:18"
+    },
+    "allowed_interval": {
+      "start_sec": 1109,
+      "end_sec": 1233,
+      "start_str": "18:29",
+      "end_str": "20:33"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1124,
+          "end_sec": 1218,
+          "start_str": "18:44",
+          "end_str": "20:18"
+        },
+        "allowed": {
+          "start_sec": 1109,
+          "end_sec": 1233,
+          "start_str": "18:29",
+          "end_str": "20:33"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'Managing the QueueClient lifetime'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0056",
+    "video_id": "vcd_006",
+    "query": "Service Bus Standard vs Premium",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1218,
+      "end_sec": 1486,
+      "start_str": "20:18",
+      "end_str": "24:46"
+    },
+    "allowed_interval": {
+      "start_sec": 1203,
+      "end_sec": 1501,
+      "start_str": "20:03",
+      "end_str": "25:01"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1218,
+          "end_sec": 1486,
+          "start_str": "20:18",
+          "end_str": "24:46"
+        },
+        "allowed": {
+          "start_sec": 1203,
+          "end_sec": 1501,
+          "start_str": "20:03",
+          "end_str": "25:01"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'Service Bus Standard vs Premium'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0057",
+    "video_id": "vcd_006",
+    "query": "Features and Integration",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1486,
+      "end_sec": 1904,
+      "start_str": "24:46",
+      "end_str": "31:44"
+    },
+    "allowed_interval": {
+      "start_sec": 1471,
+      "end_sec": 1919,
+      "start_str": "24:31",
+      "end_str": "31:59"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1486,
+          "end_sec": 1904,
+          "start_str": "24:46",
+          "end_str": "31:44"
+        },
+        "allowed": {
+          "start_sec": 1471,
+          "end_sec": 1919,
+          "start_str": "24:31",
+          "end_str": "31:59"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'Features and Integration'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0058",
+    "video_id": "vcd_006",
+    "query": "Samples Repo",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1904,
+      "end_sec": 2091,
+      "start_str": "31:44",
+      "end_str": "34:51"
+    },
+    "allowed_interval": {
+      "start_sec": 1889,
+      "end_sec": 2091,
+      "start_str": "31:29",
+      "end_str": "34:51"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1904,
+          "end_sec": 2091,
+          "start_str": "31:44",
+          "end_str": "34:51"
+        },
+        "allowed": {
+          "start_sec": 1889,
+          "end_sec": 2091,
+          "start_str": "31:29",
+          "end_str": "34:51"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (QvtQ8p7aJKo): 'Samples Repo'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0059",
+    "video_id": "vcd_007",
+    "query": "Preparing module (modifying it",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 146,
+      "end_sec": 224,
+      "start_str": "02:26",
+      "end_str": "03:44"
+    },
+    "allowed_interval": {
+      "start_sec": 131,
+      "end_sec": 239,
+      "start_str": "02:11",
+      "end_str": "03:59"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 146,
+          "end_sec": 224,
+          "start_str": "02:26",
+          "end_str": "03:44"
+        },
+        "allowed": {
+          "start_sec": 131,
+          "end_sec": 239,
+          "start_str": "02:11",
+          "end_str": "03:59"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EapP4BhlYb0): 'Preparing module (modifying it'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0060",
+    "video_id": "vcd_007",
+    "query": "Wiring",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 224,
+      "end_sec": 389,
+      "start_str": "03:44",
+      "end_str": "06:29"
+    },
+    "allowed_interval": {
+      "start_sec": 209,
+      "end_sec": 404,
+      "start_str": "03:29",
+      "end_str": "06:44"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 224,
+          "end_sec": 389,
+          "start_str": "03:44",
+          "end_str": "06:29"
+        },
+        "allowed": {
+          "start_sec": 209,
+          "end_sec": 404,
+          "start_str": "03:29",
+          "end_str": "06:44"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EapP4BhlYb0): 'Wiring'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0061",
+    "video_id": "vcd_007",
+    "query": "Code Explained",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 389,
+      "end_sec": 613,
+      "start_str": "06:29",
+      "end_str": "10:13"
+    },
+    "allowed_interval": {
+      "start_sec": 374,
+      "end_sec": 628,
+      "start_str": "06:14",
+      "end_str": "10:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 389,
+          "end_sec": 613,
+          "start_str": "06:29",
+          "end_str": "10:13"
+        },
+        "allowed": {
+          "start_sec": 374,
+          "end_sec": 628,
+          "start_str": "06:14",
+          "end_str": "10:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EapP4BhlYb0): 'Code Explained'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0062",
+    "video_id": "vcd_007",
+    "query": "Demonstration",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 613,
+      "end_sec": 881,
+      "start_str": "10:13",
+      "end_str": "14:41"
+    },
+    "allowed_interval": {
+      "start_sec": 598,
+      "end_sec": 881,
+      "start_str": "09:58",
+      "end_str": "14:41"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 613,
+          "end_sec": 881,
+          "start_str": "10:13",
+          "end_str": "14:41"
+        },
+        "allowed": {
+          "start_sec": 598,
+          "end_sec": 881,
+          "start_str": "09:58",
+          "end_str": "14:41"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EapP4BhlYb0): 'Demonstration'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0063",
+    "video_id": "vcd_008",
+    "query": "Azure Infrastructure",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 67,
+      "end_sec": 223,
+      "start_str": "01:07",
+      "end_str": "03:43"
+    },
+    "allowed_interval": {
+      "start_sec": 52,
+      "end_sec": 238,
+      "start_str": "00:52",
+      "end_str": "03:58"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 67,
+          "end_sec": 223,
+          "start_str": "01:07",
+          "end_str": "03:43"
+        },
+        "allowed": {
+          "start_sec": 52,
+          "end_sec": 238,
+          "start_str": "00:52",
+          "end_str": "03:58"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (YWrEl11dBvU): 'Azure Infrastructure'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0064",
+    "video_id": "vcd_008",
+    "query": "Azure Competitors",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 223,
+      "end_sec": 258,
+      "start_str": "03:43",
+      "end_str": "04:18"
+    },
+    "allowed_interval": {
+      "start_sec": 208,
+      "end_sec": 273,
+      "start_str": "03:28",
+      "end_str": "04:33"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 223,
+          "end_sec": 258,
+          "start_str": "03:43",
+          "end_str": "04:18"
+        },
+        "allowed": {
+          "start_sec": 208,
+          "end_sec": 273,
+          "start_str": "03:28",
+          "end_str": "04:33"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (YWrEl11dBvU): 'Azure Competitors'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0065",
+    "video_id": "vcd_008",
+    "query": "Azure Strengths and Weaknesses",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 258,
+      "end_sec": 372,
+      "start_str": "04:18",
+      "end_str": "06:12"
+    },
+    "allowed_interval": {
+      "start_sec": 243,
+      "end_sec": 387,
+      "start_str": "04:03",
+      "end_str": "06:27"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 258,
+          "end_sec": 372,
+          "start_str": "04:18",
+          "end_str": "06:12"
+        },
+        "allowed": {
+          "start_sec": 243,
+          "end_sec": 387,
+          "start_str": "04:03",
+          "end_str": "06:27"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (YWrEl11dBvU): 'Azure Strengths and Weaknesses'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0066",
+    "video_id": "vcd_008",
+    "query": "Azure Use Cases",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 372,
+      "end_sec": 459,
+      "start_str": "06:12",
+      "end_str": "07:39"
+    },
+    "allowed_interval": {
+      "start_sec": 357,
+      "end_sec": 474,
+      "start_str": "05:57",
+      "end_str": "07:54"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 372,
+          "end_sec": 459,
+          "start_str": "06:12",
+          "end_str": "07:39"
+        },
+        "allowed": {
+          "start_sec": 357,
+          "end_sec": 474,
+          "start_str": "05:57",
+          "end_str": "07:54"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (YWrEl11dBvU): 'Azure Use Cases'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0067",
+    "video_id": "vcd_008",
+    "query": "What’s Next",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 459,
+      "end_sec": 511,
+      "start_str": "07:39",
+      "end_str": "08:31"
+    },
+    "allowed_interval": {
+      "start_sec": 444,
+      "end_sec": 511,
+      "start_str": "07:24",
+      "end_str": "08:31"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 459,
+          "end_sec": 511,
+          "start_str": "07:39",
+          "end_str": "08:31"
+        },
+        "allowed": {
+          "start_sec": 444,
+          "end_sec": 511,
+          "start_str": "07:24",
+          "end_str": "08:31"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (YWrEl11dBvU): 'What’s Next'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0068",
+    "video_id": "vcd_009",
+    "query": "The Architecture of CockroachDB",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 90,
+      "end_sec": 157,
+      "start_str": "01:30",
+      "end_str": "02:37"
+    },
+    "allowed_interval": {
+      "start_sec": 75,
+      "end_sec": 172,
+      "start_str": "01:15",
+      "end_str": "02:52"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 90,
+          "end_sec": 157,
+          "start_str": "01:30",
+          "end_str": "02:37"
+        },
+        "allowed": {
+          "start_sec": 75,
+          "end_sec": 172,
+          "start_str": "01:15",
+          "end_str": "02:52"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (ivVFAd9erfo): 'The Architecture of CockroachDB'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0069",
+    "video_id": "vcd_009",
+    "query": "Fine-grained control of data placement",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 157,
+      "end_sec": 205,
+      "start_str": "02:37",
+      "end_str": "03:25"
+    },
+    "allowed_interval": {
+      "start_sec": 142,
+      "end_sec": 220,
+      "start_str": "02:22",
+      "end_str": "03:40"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 157,
+          "end_sec": 205,
+          "start_str": "02:37",
+          "end_str": "03:25"
+        },
+        "allowed": {
+          "start_sec": 142,
+          "end_sec": 220,
+          "start_str": "02:22",
+          "end_str": "03:40"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (ivVFAd9erfo): 'Fine-grained control of data placement'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0070",
+    "video_id": "vcd_009",
+    "query": "How data is distributed",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 205,
+      "end_sec": 226,
+      "start_str": "03:25",
+      "end_str": "03:46"
+    },
+    "allowed_interval": {
+      "start_sec": 190,
+      "end_sec": 241,
+      "start_str": "03:10",
+      "end_str": "04:01"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 205,
+          "end_sec": 226,
+          "start_str": "03:25",
+          "end_str": "03:46"
+        },
+        "allowed": {
+          "start_sec": 190,
+          "end_sec": 241,
+          "start_str": "03:10",
+          "end_str": "04:01"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (ivVFAd9erfo): 'How data is distributed'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0071",
+    "video_id": "vcd_009",
+    "query": "How to ensure compliance with GDPR",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 226,
+      "end_sec": 265,
+      "start_str": "03:46",
+      "end_str": "04:25"
+    },
+    "allowed_interval": {
+      "start_sec": 211,
+      "end_sec": 280,
+      "start_str": "03:31",
+      "end_str": "04:40"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 226,
+          "end_sec": 265,
+          "start_str": "03:46",
+          "end_str": "04:25"
+        },
+        "allowed": {
+          "start_sec": 211,
+          "end_sec": 280,
+          "start_str": "03:31",
+          "end_str": "04:40"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (ivVFAd9erfo): 'How to ensure compliance with GDPR'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0072",
+    "video_id": "vcd_009",
+    "query": "How does CockroachDB ensure consistent & fast geo-distributed transactions",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 265,
+      "end_sec": 648,
+      "start_str": "04:25",
+      "end_str": "10:48"
+    },
+    "allowed_interval": {
+      "start_sec": 250,
+      "end_sec": 648,
+      "start_str": "04:10",
+      "end_str": "10:48"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 265,
+          "end_sec": 648,
+          "start_str": "04:25",
+          "end_str": "10:48"
+        },
+        "allowed": {
+          "start_sec": 250,
+          "end_sec": 648,
+          "start_str": "04:10",
+          "end_str": "10:48"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (ivVFAd9erfo): 'How does CockroachDB ensure consistent & fast geo-distributed transactions'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0073",
+    "video_id": "vcd_010",
+    "query": "Machine learning engineers make systems think exactly like humans",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 313,
+      "end_sec": 445,
+      "start_str": "05:13",
+      "end_str": "07:25"
+    },
+    "allowed_interval": {
+      "start_sec": 298,
+      "end_sec": 460,
+      "start_str": "04:58",
+      "end_str": "07:40"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 313,
+          "end_sec": 445,
+          "start_str": "05:13",
+          "end_str": "07:25"
+        },
+        "allowed": {
+          "start_sec": 298,
+          "end_sec": 460,
+          "start_str": "04:58",
+          "end_str": "07:40"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bJ2-ux5SQ1s): 'Machine learning engineers make systems think exactly like humans'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0074",
+    "video_id": "vcd_010",
+    "query": "Only Skilled Data Scientists can learn machine learning",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 445,
+      "end_sec": 619,
+      "start_str": "07:25",
+      "end_str": "10:19"
+    },
+    "allowed_interval": {
+      "start_sec": 430,
+      "end_sec": 634,
+      "start_str": "07:10",
+      "end_str": "10:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 445,
+          "end_sec": 619,
+          "start_str": "07:25",
+          "end_str": "10:19"
+        },
+        "allowed": {
+          "start_sec": 430,
+          "end_sec": 634,
+          "start_str": "07:10",
+          "end_str": "10:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bJ2-ux5SQ1s): 'Only Skilled Data Scientists can learn machine learning'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0075",
+    "video_id": "vcd_010",
+    "query": "Machine Learning and Artificial Intelligence are the same things",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 619,
+      "end_sec": 712,
+      "start_str": "10:19",
+      "end_str": "11:52"
+    },
+    "allowed_interval": {
+      "start_sec": 604,
+      "end_sec": 727,
+      "start_str": "10:04",
+      "end_str": "12:07"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 619,
+          "end_sec": 712,
+          "start_str": "10:19",
+          "end_str": "11:52"
+        },
+        "allowed": {
+          "start_sec": 604,
+          "end_sec": 727,
+          "start_str": "10:04",
+          "end_str": "12:07"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bJ2-ux5SQ1s): 'Machine Learning and Artificial Intelligence are the same things'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0076",
+    "video_id": "vcd_010",
+    "query": "Machine Learning skills requires some data science background",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 712,
+      "end_sec": 864,
+      "start_str": "11:52",
+      "end_str": "14:24"
+    },
+    "allowed_interval": {
+      "start_sec": 697,
+      "end_sec": 879,
+      "start_str": "11:37",
+      "end_str": "14:39"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 712,
+          "end_sec": 864,
+          "start_str": "11:52",
+          "end_str": "14:24"
+        },
+        "allowed": {
+          "start_sec": 697,
+          "end_sec": 879,
+          "start_str": "11:37",
+          "end_str": "14:39"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bJ2-ux5SQ1s): 'Machine Learning skills requires some data science background'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0077",
+    "video_id": "vcd_010",
+    "query": "Artificial Intelligence engineers just develop the system once, it keeps learning by itself then",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 864,
+      "end_sec": 1156,
+      "start_str": "14:24",
+      "end_str": "19:16"
+    },
+    "allowed_interval": {
+      "start_sec": 849,
+      "end_sec": 1171,
+      "start_str": "14:09",
+      "end_str": "19:31"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 864,
+          "end_sec": 1156,
+          "start_str": "14:24",
+          "end_str": "19:16"
+        },
+        "allowed": {
+          "start_sec": 849,
+          "end_sec": 1171,
+          "start_str": "14:09",
+          "end_str": "19:31"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bJ2-ux5SQ1s): 'Artificial Intelligence engineers just develop the system once, it keeps learning by itself then'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0078",
+    "video_id": "vcd_010",
+    "query": "Which resources are recommended to become a data scientist",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1652,
+      "end_sec": 1904,
+      "start_str": "27:32",
+      "end_str": "31:44"
+    },
+    "allowed_interval": {
+      "start_sec": 1637,
+      "end_sec": 1904,
+      "start_str": "27:17",
+      "end_str": "31:44"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1652,
+          "end_sec": 1904,
+          "start_str": "27:32",
+          "end_str": "31:44"
+        },
+        "allowed": {
+          "start_sec": 1637,
+          "end_sec": 1904,
+          "start_str": "27:17",
+          "end_str": "31:44"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bJ2-ux5SQ1s): 'Which resources are recommended to become a data scientist'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0079",
+    "video_id": "vcd_011",
+    "query": "Background",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 23,
+      "end_sec": 68,
+      "start_str": "00:23",
+      "end_str": "01:08"
+    },
+    "allowed_interval": {
+      "start_sec": 8,
+      "end_sec": 83,
+      "start_str": "00:08",
+      "end_str": "01:23"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 23,
+          "end_sec": 68,
+          "start_str": "00:23",
+          "end_str": "01:08"
+        },
+        "allowed": {
+          "start_sec": 8,
+          "end_sec": 83,
+          "start_str": "00:08",
+          "end_str": "01:23"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Background'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0080",
+    "video_id": "vcd_011",
+    "query": "What is it? • \"Swiss-Army Knife for 3D Meshes",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 68,
+      "end_sec": 146,
+      "start_str": "01:08",
+      "end_str": "02:26"
+    },
+    "allowed_interval": {
+      "start_sec": 53,
+      "end_sec": 161,
+      "start_str": "00:53",
+      "end_str": "02:41"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 68,
+          "end_sec": 146,
+          "start_str": "01:08",
+          "end_str": "02:26"
+        },
+        "allowed": {
+          "start_sec": 53,
+          "end_sec": 161,
+          "start_str": "00:53",
+          "end_str": "02:41"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'What is it? • \"Swiss-Army Knife for 3D Meshes'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0081",
+    "video_id": "vcd_011",
+    "query": "Not a Real Product",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 146,
+      "end_sec": 260,
+      "start_str": "02:26",
+      "end_str": "04:20"
+    },
+    "allowed_interval": {
+      "start_sec": 131,
+      "end_sec": 275,
+      "start_str": "02:11",
+      "end_str": "04:35"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 146,
+          "end_sec": 260,
+          "start_str": "02:26",
+          "end_str": "04:20"
+        },
+        "allowed": {
+          "start_sec": 131,
+          "end_sec": 275,
+          "start_str": "02:11",
+          "end_str": "04:35"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Not a Real Product'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0082",
+    "video_id": "vcd_011",
+    "query": "Users defined product...and supported it",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 260,
+      "end_sec": 326,
+      "start_str": "04:20",
+      "end_str": "05:26"
+    },
+    "allowed_interval": {
+      "start_sec": 245,
+      "end_sec": 341,
+      "start_str": "04:05",
+      "end_str": "05:41"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 260,
+          "end_sec": 326,
+          "start_str": "04:20",
+          "end_str": "05:26"
+        },
+        "allowed": {
+          "start_sec": 245,
+          "end_sec": 341,
+          "start_str": "04:05",
+          "end_str": "05:41"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Users defined product...and supported it'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0083",
+    "video_id": "vcd_011",
+    "query": "Meshmixer Dentistry",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 326,
+      "end_sec": 405,
+      "start_str": "05:26",
+      "end_str": "06:45"
+    },
+    "allowed_interval": {
+      "start_sec": 311,
+      "end_sec": 420,
+      "start_str": "05:11",
+      "end_str": "07:00"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 326,
+          "end_sec": 405,
+          "start_str": "05:26",
+          "end_str": "06:45"
+        },
+        "allowed": {
+          "start_sec": 311,
+          "end_sec": 420,
+          "start_str": "05:11",
+          "end_str": "07:00"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Meshmixer Dentistry'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0084",
+    "video_id": "vcd_011",
+    "query": "Hype Curve",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 405,
+      "end_sec": 503,
+      "start_str": "06:45",
+      "end_str": "08:23"
+    },
+    "allowed_interval": {
+      "start_sec": 390,
+      "end_sec": 518,
+      "start_str": "06:30",
+      "end_str": "08:38"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 405,
+          "end_sec": 503,
+          "start_str": "06:45",
+          "end_str": "08:23"
+        },
+        "allowed": {
+          "start_sec": 390,
+          "end_sec": 518,
+          "start_str": "06:30",
+          "end_str": "08:38"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Hype Curve'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0085",
+    "video_id": "vcd_011",
+    "query": "Neurosurgery Practice",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 503,
+      "end_sec": 683,
+      "start_str": "08:23",
+      "end_str": "11:23"
+    },
+    "allowed_interval": {
+      "start_sec": 488,
+      "end_sec": 698,
+      "start_str": "08:08",
+      "end_str": "11:38"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 503,
+          "end_sec": 683,
+          "start_str": "08:23",
+          "end_str": "11:23"
+        },
+        "allowed": {
+          "start_sec": 488,
+          "end_sec": 698,
+          "start_str": "08:08",
+          "end_str": "11:38"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Neurosurgery Practice'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0086",
+    "video_id": "vcd_011",
+    "query": "Vascular Phantom",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 683,
+      "end_sec": 852,
+      "start_str": "11:23",
+      "end_str": "14:12"
+    },
+    "allowed_interval": {
+      "start_sec": 668,
+      "end_sec": 867,
+      "start_str": "11:08",
+      "end_str": "14:27"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 683,
+          "end_sec": 852,
+          "start_str": "11:23",
+          "end_str": "14:12"
+        },
+        "allowed": {
+          "start_sec": 668,
+          "end_sec": 867,
+          "start_str": "11:08",
+          "end_str": "14:27"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Vascular Phantom'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0087",
+    "video_id": "vcd_011",
+    "query": "Making Legs",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 852,
+      "end_sec": 1199,
+      "start_str": "14:12",
+      "end_str": "19:59"
+    },
+    "allowed_interval": {
+      "start_sec": 837,
+      "end_sec": 1214,
+      "start_str": "13:57",
+      "end_str": "20:14"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 852,
+          "end_sec": 1199,
+          "start_str": "14:12",
+          "end_str": "19:59"
+        },
+        "allowed": {
+          "start_sec": 837,
+          "end_sec": 1214,
+          "start_str": "13:57",
+          "end_str": "20:14"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Making Legs'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0088",
+    "video_id": "vcd_011",
+    "query": "Nia Technologies",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1199,
+      "end_sec": 1330,
+      "start_str": "19:59",
+      "end_str": "22:10"
+    },
+    "allowed_interval": {
+      "start_sec": 1184,
+      "end_sec": 1345,
+      "start_str": "19:44",
+      "end_str": "22:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1199,
+          "end_sec": 1330,
+          "start_str": "19:59",
+          "end_str": "22:10"
+        },
+        "allowed": {
+          "start_sec": 1184,
+          "end_sec": 1345,
+          "start_str": "19:44",
+          "end_str": "22:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Nia Technologies'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0089",
+    "video_id": "vcd_011",
+    "query": "How does these projects happen",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1330,
+      "end_sec": 1351,
+      "start_str": "22:10",
+      "end_str": "22:31"
+    },
+    "allowed_interval": {
+      "start_sec": 1315,
+      "end_sec": 1366,
+      "start_str": "21:55",
+      "end_str": "22:46"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1330,
+          "end_sec": 1351,
+          "start_str": "22:10",
+          "end_str": "22:31"
+        },
+        "allowed": {
+          "start_sec": 1315,
+          "end_sec": 1366,
+          "start_str": "21:55",
+          "end_str": "22:46"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'How does these projects happen'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0090",
+    "video_id": "vcd_011",
+    "query": "Workflows",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1351,
+      "end_sec": 1499,
+      "start_str": "22:31",
+      "end_str": "24:59"
+    },
+    "allowed_interval": {
+      "start_sec": 1336,
+      "end_sec": 1514,
+      "start_str": "22:16",
+      "end_str": "25:14"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1351,
+          "end_sec": 1499,
+          "start_str": "22:31",
+          "end_str": "24:59"
+        },
+        "allowed": {
+          "start_sec": 1336,
+          "end_sec": 1514,
+          "start_str": "22:16",
+          "end_str": "25:14"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Workflows'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0091",
+    "video_id": "vcd_011",
+    "query": "How does this happen",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1499,
+      "end_sec": 1544,
+      "start_str": "24:59",
+      "end_str": "25:44"
+    },
+    "allowed_interval": {
+      "start_sec": 1484,
+      "end_sec": 1559,
+      "start_str": "24:44",
+      "end_str": "25:59"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1499,
+          "end_sec": 1544,
+          "start_str": "24:59",
+          "end_str": "25:44"
+        },
+        "allowed": {
+          "start_sec": 1484,
+          "end_sec": 1559,
+          "start_str": "24:44",
+          "end_str": "25:59"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'How does this happen'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0092",
+    "video_id": "vcd_011",
+    "query": "Plugins",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1544,
+      "end_sec": 1652,
+      "start_str": "25:44",
+      "end_str": "27:32"
+    },
+    "allowed_interval": {
+      "start_sec": 1529,
+      "end_sec": 1667,
+      "start_str": "25:29",
+      "end_str": "27:47"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1544,
+          "end_sec": 1652,
+          "start_str": "25:44",
+          "end_str": "27:32"
+        },
+        "allowed": {
+          "start_sec": 1529,
+          "end_sec": 1667,
+          "start_str": "25:29",
+          "end_str": "27:47"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Plugins'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0093",
+    "video_id": "vcd_011",
+    "query": "What we need",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1652,
+      "end_sec": 1718,
+      "start_str": "27:32",
+      "end_str": "28:38"
+    },
+    "allowed_interval": {
+      "start_sec": 1637,
+      "end_sec": 1733,
+      "start_str": "27:17",
+      "end_str": "28:53"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1652,
+          "end_sec": 1718,
+          "start_str": "27:32",
+          "end_str": "28:38"
+        },
+        "allowed": {
+          "start_sec": 1637,
+          "end_sec": 1733,
+          "start_str": "27:17",
+          "end_str": "28:53"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'What we need'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0094",
+    "video_id": "vcd_011",
+    "query": "3D design tool",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1718,
+      "end_sec": 2111,
+      "start_str": "28:38",
+      "end_str": "35:11"
+    },
+    "allowed_interval": {
+      "start_sec": 1703,
+      "end_sec": 2126,
+      "start_str": "28:23",
+      "end_str": "35:26"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1718,
+          "end_sec": 2111,
+          "start_str": "28:38",
+          "end_str": "35:11"
+        },
+        "allowed": {
+          "start_sec": 1703,
+          "end_sec": 2126,
+          "start_str": "28:23",
+          "end_str": "35:26"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): '3D design tool'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0095",
+    "video_id": "vcd_011",
+    "query": "Modern Game Engine",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 2111,
+      "end_sec": 2291,
+      "start_str": "35:11",
+      "end_str": "38:11"
+    },
+    "allowed_interval": {
+      "start_sec": 2096,
+      "end_sec": 2291,
+      "start_str": "34:56",
+      "end_str": "38:11"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 2111,
+          "end_sec": 2291,
+          "start_str": "35:11",
+          "end_str": "38:11"
+        },
+        "allowed": {
+          "start_sec": 2096,
+          "end_sec": 2291,
+          "start_str": "34:56",
+          "end_str": "38:11"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (jbJ3cevh5u4): 'Modern Game Engine'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0096",
+    "video_id": "vcd_012",
+    "query": "Introduction & Overview",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1,
+      "end_sec": 120,
+      "start_str": "00:01",
+      "end_str": "02:00"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 135,
+      "start_str": "00:00",
+      "end_str": "02:15"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1,
+          "end_sec": 120,
+          "start_str": "00:01",
+          "end_str": "02:00"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 135,
+          "start_str": "00:00",
+          "end_str": "02:15"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (vA_fNv4ZCz4): 'Introduction & Overview'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0097",
+    "video_id": "vcd_012",
+    "query": "Testing substance A",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 120,
+      "end_sec": 310,
+      "start_str": "02:00",
+      "end_str": "05:10"
+    },
+    "allowed_interval": {
+      "start_sec": 105,
+      "end_sec": 325,
+      "start_str": "01:45",
+      "end_str": "05:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 120,
+          "end_sec": 310,
+          "start_str": "02:00",
+          "end_str": "05:10"
+        },
+        "allowed": {
+          "start_sec": 105,
+          "end_sec": 325,
+          "start_str": "01:45",
+          "end_str": "05:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (vA_fNv4ZCz4): 'Testing substance A'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0098",
+    "video_id": "vcd_012",
+    "query": "Testing substance B",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 310,
+      "end_sec": 390,
+      "start_str": "05:10",
+      "end_str": "06:30"
+    },
+    "allowed_interval": {
+      "start_sec": 295,
+      "end_sec": 405,
+      "start_str": "04:55",
+      "end_str": "06:45"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 310,
+          "end_sec": 390,
+          "start_str": "05:10",
+          "end_str": "06:30"
+        },
+        "allowed": {
+          "start_sec": 295,
+          "end_sec": 405,
+          "start_str": "04:55",
+          "end_str": "06:45"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (vA_fNv4ZCz4): 'Testing substance B'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0099",
+    "video_id": "vcd_012",
+    "query": "23 Testing substance C",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 390,
+      "end_sec": 624,
+      "start_str": "06:30",
+      "end_str": "10:24"
+    },
+    "allowed_interval": {
+      "start_sec": 375,
+      "end_sec": 639,
+      "start_str": "06:15",
+      "end_str": "10:39"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 390,
+          "end_sec": 624,
+          "start_str": "06:30",
+          "end_str": "10:24"
+        },
+        "allowed": {
+          "start_sec": 375,
+          "end_sec": 639,
+          "start_str": "06:15",
+          "end_str": "10:39"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (vA_fNv4ZCz4): '23 Testing substance C'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0100",
+    "video_id": "vcd_012",
+    "query": "One last look at all three substances",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 624,
+      "end_sec": 672,
+      "start_str": "10:24",
+      "end_str": "11:12"
+    },
+    "allowed_interval": {
+      "start_sec": 609,
+      "end_sec": 672,
+      "start_str": "10:09",
+      "end_str": "11:12"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 624,
+          "end_sec": 672,
+          "start_str": "10:24",
+          "end_str": "11:12"
+        },
+        "allowed": {
+          "start_sec": 609,
+          "end_sec": 672,
+          "start_str": "10:09",
+          "end_str": "11:12"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (vA_fNv4ZCz4): 'One last look at all three substances'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0101",
+    "video_id": "vcd_013",
+    "query": "Topic List",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 0,
+      "end_sec": 36,
+      "start_str": "00:00",
+      "end_str": "00:36"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 51,
+      "start_str": "00:00",
+      "end_str": "00:51"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 0,
+          "end_sec": 36,
+          "start_str": "00:00",
+          "end_str": "00:36"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 51,
+          "start_str": "00:00",
+          "end_str": "00:51"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'Topic List'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0102",
+    "video_id": "vcd_013",
+    "query": "The Basic Setup",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 36,
+      "end_sec": 162,
+      "start_str": "00:36",
+      "end_str": "02:42"
+    },
+    "allowed_interval": {
+      "start_sec": 21,
+      "end_sec": 177,
+      "start_str": "00:21",
+      "end_str": "02:57"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 36,
+          "end_sec": 162,
+          "start_str": "00:36",
+          "end_str": "02:42"
+        },
+        "allowed": {
+          "start_sec": 21,
+          "end_sec": 177,
+          "start_str": "00:21",
+          "end_str": "02:57"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'The Basic Setup'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0103",
+    "video_id": "vcd_013",
+    "query": "Creating Groups and Aggregates",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 162,
+      "end_sec": 370,
+      "start_str": "02:42",
+      "end_str": "06:10"
+    },
+    "allowed_interval": {
+      "start_sec": 147,
+      "end_sec": 385,
+      "start_str": "02:27",
+      "end_str": "06:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 162,
+          "end_sec": 370,
+          "start_str": "02:42",
+          "end_str": "06:10"
+        },
+        "allowed": {
+          "start_sec": 147,
+          "end_sec": 385,
+          "start_str": "02:27",
+          "end_str": "06:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'Creating Groups and Aggregates'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0104",
+    "video_id": "vcd_013",
+    "query": "Applying Criteria to Rows",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 370,
+      "end_sec": 495,
+      "start_str": "06:10",
+      "end_str": "08:15"
+    },
+    "allowed_interval": {
+      "start_sec": 355,
+      "end_sec": 510,
+      "start_str": "05:55",
+      "end_str": "08:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 370,
+          "end_sec": 495,
+          "start_str": "06:10",
+          "end_str": "08:15"
+        },
+        "allowed": {
+          "start_sec": 355,
+          "end_sec": 510,
+          "start_str": "05:55",
+          "end_str": "08:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'Applying Criteria to Rows'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0105",
+    "video_id": "vcd_013",
+    "query": "Aggregation Functions in the Where Clause",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 495,
+      "end_sec": 555,
+      "start_str": "08:15",
+      "end_str": "09:15"
+    },
+    "allowed_interval": {
+      "start_sec": 480,
+      "end_sec": 570,
+      "start_str": "08:00",
+      "end_str": "09:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 495,
+          "end_sec": 555,
+          "start_str": "08:15",
+          "end_str": "09:15"
+        },
+        "allowed": {
+          "start_sec": 480,
+          "end_sec": 570,
+          "start_str": "08:00",
+          "end_str": "09:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'Aggregation Functions in the Where Clause'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0106",
+    "video_id": "vcd_013",
+    "query": "Criteria in the Having Clause",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 555,
+      "end_sec": 632,
+      "start_str": "09:15",
+      "end_str": "10:32"
+    },
+    "allowed_interval": {
+      "start_sec": 540,
+      "end_sec": 647,
+      "start_str": "09:00",
+      "end_str": "10:47"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 555,
+          "end_sec": 632,
+          "start_str": "09:15",
+          "end_str": "10:32"
+        },
+        "allowed": {
+          "start_sec": 540,
+          "end_sec": 647,
+          "start_str": "09:00",
+          "end_str": "10:47"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'Criteria in the Having Clause'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0107",
+    "video_id": "vcd_013",
+    "query": "Remembering the Keyword Order",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 632,
+      "end_sec": 712,
+      "start_str": "10:32",
+      "end_str": "11:52"
+    },
+    "allowed_interval": {
+      "start_sec": 617,
+      "end_sec": 727,
+      "start_str": "10:17",
+      "end_str": "12:07"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 632,
+          "end_sec": 712,
+          "start_str": "10:32",
+          "end_str": "11:52"
+        },
+        "allowed": {
+          "start_sec": 617,
+          "end_sec": 727,
+          "start_str": "10:17",
+          "end_str": "12:07"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'Remembering the Keyword Order'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0108",
+    "video_id": "vcd_013",
+    "query": "Multiple Criteria in the Having Clause",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 712,
+      "end_sec": 784,
+      "start_str": "11:52",
+      "end_str": "13:04"
+    },
+    "allowed_interval": {
+      "start_sec": 697,
+      "end_sec": 799,
+      "start_str": "11:37",
+      "end_str": "13:19"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 712,
+          "end_sec": 784,
+          "start_str": "11:52",
+          "end_str": "13:04"
+        },
+        "allowed": {
+          "start_sec": 697,
+          "end_sec": 799,
+          "start_str": "11:37",
+          "end_str": "13:19"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'Multiple Criteria in the Having Clause'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0109",
+    "video_id": "vcd_013",
+    "query": "Controlling Multiple Criteria",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 784,
+      "end_sec": 939,
+      "start_str": "13:04",
+      "end_str": "15:39"
+    },
+    "allowed_interval": {
+      "start_sec": 769,
+      "end_sec": 954,
+      "start_str": "12:49",
+      "end_str": "15:54"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 784,
+          "end_sec": 939,
+          "start_str": "13:04",
+          "end_str": "15:39"
+        },
+        "allowed": {
+          "start_sec": 769,
+          "end_sec": 954,
+          "start_str": "12:49",
+          "end_str": "15:54"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): 'Controlling Multiple Criteria'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0110",
+    "video_id": "vcd_013",
+    "query": "What's Next",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 939,
+      "end_sec": 968,
+      "start_str": "15:39",
+      "end_str": "16:08"
+    },
+    "allowed_interval": {
+      "start_sec": 924,
+      "end_sec": 968,
+      "start_str": "15:24",
+      "end_str": "16:08"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 939,
+          "end_sec": 968,
+          "start_str": "15:39",
+          "end_str": "16:08"
+        },
+        "allowed": {
+          "start_sec": 924,
+          "end_sec": 968,
+          "start_str": "15:24",
+          "end_str": "16:08"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (bylKRUHmA_I): \"What's Next\"",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0111",
+    "video_id": "vcd_014",
+    "query": "Bones of the Knee",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 65,
+      "end_sec": 195,
+      "start_str": "01:05",
+      "end_str": "03:15"
+    },
+    "allowed_interval": {
+      "start_sec": 50,
+      "end_sec": 210,
+      "start_str": "00:50",
+      "end_str": "03:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 65,
+          "end_sec": 195,
+          "start_str": "01:05",
+          "end_str": "03:15"
+        },
+        "allowed": {
+          "start_sec": 50,
+          "end_sec": 210,
+          "start_str": "00:50",
+          "end_str": "03:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'Bones of the Knee'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0112",
+    "video_id": "vcd_014",
+    "query": "Important Bony Landmarks",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 195,
+      "end_sec": 355,
+      "start_str": "03:15",
+      "end_str": "05:55"
+    },
+    "allowed_interval": {
+      "start_sec": 180,
+      "end_sec": 370,
+      "start_str": "03:00",
+      "end_str": "06:10"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 195,
+          "end_sec": 355,
+          "start_str": "03:15",
+          "end_str": "05:55"
+        },
+        "allowed": {
+          "start_sec": 180,
+          "end_sec": 370,
+          "start_str": "03:00",
+          "end_str": "06:10"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'Important Bony Landmarks'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0113",
+    "video_id": "vcd_014",
+    "query": "Joint Classification",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 355,
+      "end_sec": 411,
+      "start_str": "05:55",
+      "end_str": "06:51"
+    },
+    "allowed_interval": {
+      "start_sec": 340,
+      "end_sec": 426,
+      "start_str": "05:40",
+      "end_str": "07:06"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 355,
+          "end_sec": 411,
+          "start_str": "05:55",
+          "end_str": "06:51"
+        },
+        "allowed": {
+          "start_sec": 340,
+          "end_sec": 426,
+          "start_str": "05:40",
+          "end_str": "07:06"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'Joint Classification'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0114",
+    "video_id": "vcd_014",
+    "query": "Stability of the Knee",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 411,
+      "end_sec": 478,
+      "start_str": "06:51",
+      "end_str": "07:58"
+    },
+    "allowed_interval": {
+      "start_sec": 396,
+      "end_sec": 493,
+      "start_str": "06:36",
+      "end_str": "08:13"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 411,
+          "end_sec": 478,
+          "start_str": "06:51",
+          "end_str": "07:58"
+        },
+        "allowed": {
+          "start_sec": 396,
+          "end_sec": 493,
+          "start_str": "06:36",
+          "end_str": "08:13"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'Stability of the Knee'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0115",
+    "video_id": "vcd_014",
+    "query": "Meniscus",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 478,
+      "end_sec": 577,
+      "start_str": "07:58",
+      "end_str": "09:37"
+    },
+    "allowed_interval": {
+      "start_sec": 463,
+      "end_sec": 592,
+      "start_str": "07:43",
+      "end_str": "09:52"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 478,
+          "end_sec": 577,
+          "start_str": "07:58",
+          "end_str": "09:37"
+        },
+        "allowed": {
+          "start_sec": 463,
+          "end_sec": 592,
+          "start_str": "07:43",
+          "end_str": "09:52"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'Meniscus'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0116",
+    "video_id": "vcd_014",
+    "query": "Meniscus Tears",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 577,
+      "end_sec": 613,
+      "start_str": "09:37",
+      "end_str": "10:13"
+    },
+    "allowed_interval": {
+      "start_sec": 562,
+      "end_sec": 628,
+      "start_str": "09:22",
+      "end_str": "10:28"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 577,
+          "end_sec": 613,
+          "start_str": "09:37",
+          "end_str": "10:13"
+        },
+        "allowed": {
+          "start_sec": 562,
+          "end_sec": 628,
+          "start_str": "09:22",
+          "end_str": "10:28"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'Meniscus Tears'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0117",
+    "video_id": "vcd_014",
+    "query": "ACL",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 613,
+      "end_sec": 635,
+      "start_str": "10:13",
+      "end_str": "10:35"
+    },
+    "allowed_interval": {
+      "start_sec": 598,
+      "end_sec": 650,
+      "start_str": "09:58",
+      "end_str": "10:50"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 613,
+          "end_sec": 635,
+          "start_str": "10:13",
+          "end_str": "10:35"
+        },
+        "allowed": {
+          "start_sec": 598,
+          "end_sec": 650,
+          "start_str": "09:58",
+          "end_str": "10:50"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'ACL'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0118",
+    "video_id": "vcd_014",
+    "query": "ACL injuries",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 635,
+      "end_sec": 731,
+      "start_str": "10:35",
+      "end_str": "12:11"
+    },
+    "allowed_interval": {
+      "start_sec": 620,
+      "end_sec": 746,
+      "start_str": "10:20",
+      "end_str": "12:26"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 635,
+          "end_sec": 731,
+          "start_str": "10:35",
+          "end_str": "12:11"
+        },
+        "allowed": {
+          "start_sec": 620,
+          "end_sec": 746,
+          "start_str": "10:20",
+          "end_str": "12:26"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'ACL injuries'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0119",
+    "video_id": "vcd_014",
+    "query": "PCL/ LCL",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 731,
+      "end_sec": 770,
+      "start_str": "12:11",
+      "end_str": "12:50"
+    },
+    "allowed_interval": {
+      "start_sec": 716,
+      "end_sec": 785,
+      "start_str": "11:56",
+      "end_str": "13:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 731,
+          "end_sec": 770,
+          "start_str": "12:11",
+          "end_str": "12:50"
+        },
+        "allowed": {
+          "start_sec": 716,
+          "end_sec": 785,
+          "start_str": "11:56",
+          "end_str": "13:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'PCL/ LCL'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0120",
+    "video_id": "vcd_014",
+    "query": "MCL",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 770,
+      "end_sec": 785,
+      "start_str": "12:50",
+      "end_str": "13:05"
+    },
+    "allowed_interval": {
+      "start_sec": 755,
+      "end_sec": 800,
+      "start_str": "12:35",
+      "end_str": "13:20"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 770,
+          "end_sec": 785,
+          "start_str": "12:50",
+          "end_str": "13:05"
+        },
+        "allowed": {
+          "start_sec": 755,
+          "end_sec": 800,
+          "start_str": "12:35",
+          "end_str": "13:20"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'MCL'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0121",
+    "video_id": "vcd_014",
+    "query": "Female Knee Issues",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 785,
+      "end_sec": 857,
+      "start_str": "13:05",
+      "end_str": "14:17"
+    },
+    "allowed_interval": {
+      "start_sec": 770,
+      "end_sec": 872,
+      "start_str": "12:50",
+      "end_str": "14:32"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 785,
+          "end_sec": 857,
+          "start_str": "13:05",
+          "end_str": "14:17"
+        },
+        "allowed": {
+          "start_sec": 770,
+          "end_sec": 872,
+          "start_str": "12:50",
+          "end_str": "14:32"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'Female Knee Issues'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0122",
+    "video_id": "vcd_014",
+    "query": "Where to Head Next",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 857,
+      "end_sec": 899,
+      "start_str": "14:17",
+      "end_str": "14:59"
+    },
+    "allowed_interval": {
+      "start_sec": 842,
+      "end_sec": 899,
+      "start_str": "14:02",
+      "end_str": "14:59"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 857,
+          "end_sec": 899,
+          "start_str": "14:17",
+          "end_str": "14:59"
+        },
+        "allowed": {
+          "start_sec": 842,
+          "end_sec": 899,
+          "start_str": "14:02",
+          "end_str": "14:59"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (8HgNh2dVYco): 'Where to Head Next'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0123",
+    "video_id": "vcd_015",
+    "query": "Meet the panelists",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 0,
+      "end_sec": 154,
+      "start_str": "00:00",
+      "end_str": "02:34"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 169,
+      "start_str": "00:00",
+      "end_str": "02:49"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 0,
+          "end_sec": 154,
+          "start_str": "00:00",
+          "end_str": "02:34"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 169,
+          "start_str": "00:00",
+          "end_str": "02:49"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (RL-VrrK2FkU): 'Meet the panelists'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0124",
+    "video_id": "vcd_015",
+    "query": "Why TinyML",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 154,
+      "end_sec": 550,
+      "start_str": "02:34",
+      "end_str": "09:10"
+    },
+    "allowed_interval": {
+      "start_sec": 139,
+      "end_sec": 565,
+      "start_str": "02:19",
+      "end_str": "09:25"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 154,
+          "end_sec": 550,
+          "start_str": "02:34",
+          "end_str": "09:10"
+        },
+        "allowed": {
+          "start_sec": 139,
+          "end_sec": 565,
+          "start_str": "02:19",
+          "end_str": "09:25"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (RL-VrrK2FkU): 'Why TinyML'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0125",
+    "video_id": "vcd_015",
+    "query": "Machine Learning (ML) on Low Power IoT Devices",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 550,
+      "end_sec": 771,
+      "start_str": "09:10",
+      "end_str": "12:51"
+    },
+    "allowed_interval": {
+      "start_sec": 535,
+      "end_sec": 786,
+      "start_str": "08:55",
+      "end_str": "13:06"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 550,
+          "end_sec": 771,
+          "start_str": "09:10",
+          "end_str": "12:51"
+        },
+        "allowed": {
+          "start_sec": 535,
+          "end_sec": 786,
+          "start_str": "08:55",
+          "end_str": "13:06"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (RL-VrrK2FkU): 'Machine Learning (ML) on Low Power IoT Devices'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0126",
+    "video_id": "vcd_015",
+    "query": "Driving Innovation with TinyML",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 771,
+      "end_sec": 999,
+      "start_str": "12:51",
+      "end_str": "16:39"
+    },
+    "allowed_interval": {
+      "start_sec": 756,
+      "end_sec": 1014,
+      "start_str": "12:36",
+      "end_str": "16:54"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 771,
+          "end_sec": 999,
+          "start_str": "12:51",
+          "end_str": "16:39"
+        },
+        "allowed": {
+          "start_sec": 756,
+          "end_sec": 1014,
+          "start_str": "12:36",
+          "end_str": "16:54"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (RL-VrrK2FkU): 'Driving Innovation with TinyML'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0127",
+    "video_id": "vcd_016",
+    "query": "What do Services Look Like in Action",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 0,
+      "end_sec": 145,
+      "start_str": "00:00",
+      "end_str": "02:25"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 160,
+      "start_str": "00:00",
+      "end_str": "02:40"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 0,
+          "end_sec": 145,
+          "start_str": "00:00",
+          "end_str": "02:25"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 160,
+          "start_str": "00:00",
+          "end_str": "02:40"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EyLoF_pEtgc): 'What do Services Look Like in Action'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0128",
+    "video_id": "vcd_016",
+    "query": "Managing Services in Linux",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 145,
+      "end_sec": 435,
+      "start_str": "02:25",
+      "end_str": "07:15"
+    },
+    "allowed_interval": {
+      "start_sec": 130,
+      "end_sec": 450,
+      "start_str": "02:10",
+      "end_str": "07:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 145,
+          "end_sec": 435,
+          "start_str": "02:25",
+          "end_str": "07:15"
+        },
+        "allowed": {
+          "start_sec": 130,
+          "end_sec": 450,
+          "start_str": "02:10",
+          "end_str": "07:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EyLoF_pEtgc): 'Managing Services in Linux'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0129",
+    "video_id": "vcd_016",
+    "query": "Managing Services in Windows",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 435,
+      "end_sec": 650,
+      "start_str": "07:15",
+      "end_str": "10:50"
+    },
+    "allowed_interval": {
+      "start_sec": 420,
+      "end_sec": 665,
+      "start_str": "07:00",
+      "end_str": "11:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 435,
+          "end_sec": 650,
+          "start_str": "07:15",
+          "end_str": "10:50"
+        },
+        "allowed": {
+          "start_sec": 420,
+          "end_sec": 665,
+          "start_str": "07:00",
+          "end_str": "11:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EyLoF_pEtgc): 'Managing Services in Windows'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0130",
+    "video_id": "vcd_016",
+    "query": "Configuring Services in Linux",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 650,
+      "end_sec": 938,
+      "start_str": "10:50",
+      "end_str": "15:38"
+    },
+    "allowed_interval": {
+      "start_sec": 635,
+      "end_sec": 953,
+      "start_str": "10:35",
+      "end_str": "15:53"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 650,
+          "end_sec": 938,
+          "start_str": "10:50",
+          "end_str": "15:38"
+        },
+        "allowed": {
+          "start_sec": 635,
+          "end_sec": 953,
+          "start_str": "10:35",
+          "end_str": "15:53"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EyLoF_pEtgc): 'Configuring Services in Linux'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0131",
+    "video_id": "vcd_016",
+    "query": "Configuring Services in Windows",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 938,
+      "end_sec": 1219,
+      "start_str": "15:38",
+      "end_str": "20:19"
+    },
+    "allowed_interval": {
+      "start_sec": 923,
+      "end_sec": 1234,
+      "start_str": "15:23",
+      "end_str": "20:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 938,
+          "end_sec": 1219,
+          "start_str": "15:38",
+          "end_str": "20:19"
+        },
+        "allowed": {
+          "start_sec": 923,
+          "end_sec": 1234,
+          "start_str": "15:23",
+          "end_str": "20:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EyLoF_pEtgc): 'Configuring Services in Windows'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0132",
+    "video_id": "vcd_016",
+    "query": "Configuring DNS with Dnsmasq",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1219,
+      "end_sec": 1585,
+      "start_str": "20:19",
+      "end_str": "26:25"
+    },
+    "allowed_interval": {
+      "start_sec": 1204,
+      "end_sec": 1600,
+      "start_str": "20:04",
+      "end_str": "26:40"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1219,
+          "end_sec": 1585,
+          "start_str": "20:19",
+          "end_str": "26:25"
+        },
+        "allowed": {
+          "start_sec": 1204,
+          "end_sec": 1600,
+          "start_str": "20:04",
+          "end_str": "26:40"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EyLoF_pEtgc): 'Configuring DNS with Dnsmasq'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0133",
+    "video_id": "vcd_017",
+    "query": "Working 1.a.i",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 91,
+      "end_sec": 280,
+      "start_str": "01:31",
+      "end_str": "04:40"
+    },
+    "allowed_interval": {
+      "start_sec": 76,
+      "end_sec": 295,
+      "start_str": "01:16",
+      "end_str": "04:55"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 91,
+          "end_sec": 280,
+          "start_str": "01:31",
+          "end_str": "04:40"
+        },
+        "allowed": {
+          "start_sec": 76,
+          "end_sec": 295,
+          "start_str": "01:16",
+          "end_str": "04:55"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (nS3757oyers): 'Working 1.a.i'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0134",
+    "video_id": "vcd_017",
+    "query": "a.ii",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 280,
+      "end_sec": 520,
+      "start_str": "04:40",
+      "end_str": "08:40"
+    },
+    "allowed_interval": {
+      "start_sec": 265,
+      "end_sec": 535,
+      "start_str": "04:25",
+      "end_str": "08:55"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 280,
+          "end_sec": 520,
+          "start_str": "04:40",
+          "end_str": "08:40"
+        },
+        "allowed": {
+          "start_sec": 265,
+          "end_sec": 535,
+          "start_str": "04:25",
+          "end_str": "08:55"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (nS3757oyers): 'a.ii'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0135",
+    "video_id": "vcd_017",
+    "query": "a.iii",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 520,
+      "end_sec": 541,
+      "start_str": "08:40",
+      "end_str": "09:01"
+    },
+    "allowed_interval": {
+      "start_sec": 505,
+      "end_sec": 556,
+      "start_str": "08:25",
+      "end_str": "09:16"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 520,
+          "end_sec": 541,
+          "start_str": "08:40",
+          "end_str": "09:01"
+        },
+        "allowed": {
+          "start_sec": 505,
+          "end_sec": 556,
+          "start_str": "08:25",
+          "end_str": "09:16"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (nS3757oyers): 'a.iii'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0136",
+    "video_id": "vcd_017",
+    "query": "b.ii",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 673,
+      "end_sec": 831,
+      "start_str": "11:13",
+      "end_str": "13:51"
+    },
+    "allowed_interval": {
+      "start_sec": 658,
+      "end_sec": 846,
+      "start_str": "10:58",
+      "end_str": "14:06"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 673,
+          "end_sec": 831,
+          "start_str": "11:13",
+          "end_str": "13:51"
+        },
+        "allowed": {
+          "start_sec": 658,
+          "end_sec": 846,
+          "start_str": "10:58",
+          "end_str": "14:06"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (nS3757oyers): 'b.ii'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0137",
+    "video_id": "vcd_017",
+    "query": "c.ii",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 875,
+      "end_sec": 1006,
+      "start_str": "14:35",
+      "end_str": "16:46"
+    },
+    "allowed_interval": {
+      "start_sec": 860,
+      "end_sec": 1021,
+      "start_str": "14:20",
+      "end_str": "17:01"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 875,
+          "end_sec": 1006,
+          "start_str": "14:35",
+          "end_str": "16:46"
+        },
+        "allowed": {
+          "start_sec": 860,
+          "end_sec": 1021,
+          "start_str": "14:20",
+          "end_str": "17:01"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (nS3757oyers): 'c.ii'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0138",
+    "video_id": "vcd_017",
+    "query": "c.iii",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1006,
+      "end_sec": 1081,
+      "start_str": "16:46",
+      "end_str": "18:01"
+    },
+    "allowed_interval": {
+      "start_sec": 991,
+      "end_sec": 1096,
+      "start_str": "16:31",
+      "end_str": "18:16"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1006,
+          "end_sec": 1081,
+          "start_str": "16:46",
+          "end_str": "18:01"
+        },
+        "allowed": {
+          "start_sec": 991,
+          "end_sec": 1096,
+          "start_str": "16:31",
+          "end_str": "18:16"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (nS3757oyers): 'c.iii'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0139",
+    "video_id": "vcd_018",
+    "query": "Look at your data",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "hard",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 48,
+      "end_sec": 71,
+      "start_str": "00:48",
+      "end_str": "01:11"
+    },
+    "allowed_interval": {
+      "start_sec": 33,
+      "end_sec": 86,
+      "start_str": "00:33",
+      "end_str": "01:26"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 48,
+          "end_sec": 71,
+          "start_str": "00:48",
+          "end_str": "01:11"
+        },
+        "allowed": {
+          "start_sec": 33,
+          "end_sec": 86,
+          "start_str": "00:33",
+          "end_str": "01:26"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (N-7rt9QP-W0): 'Look at your data'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0140",
+    "video_id": "vcd_018",
+    "query": "Why should you look at your data",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 71,
+      "end_sec": 216,
+      "start_str": "01:11",
+      "end_str": "03:36"
+    },
+    "allowed_interval": {
+      "start_sec": 56,
+      "end_sec": 231,
+      "start_str": "00:56",
+      "end_str": "03:51"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 71,
+          "end_sec": 216,
+          "start_str": "01:11",
+          "end_str": "03:36"
+        },
+        "allowed": {
+          "start_sec": 56,
+          "end_sec": 231,
+          "start_str": "00:56",
+          "end_str": "03:51"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (N-7rt9QP-W0): 'Why should you look at your data'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0141",
+    "video_id": "vcd_018",
+    "query": "Principles of profession statistical graphics",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 216,
+      "end_sec": 344,
+      "start_str": "03:36",
+      "end_str": "05:44"
+    },
+    "allowed_interval": {
+      "start_sec": 201,
+      "end_sec": 359,
+      "start_str": "03:21",
+      "end_str": "05:59"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 216,
+          "end_sec": 344,
+          "start_str": "03:36",
+          "end_str": "05:44"
+        },
+        "allowed": {
+          "start_sec": 201,
+          "end_sec": 359,
+          "start_str": "03:21",
+          "end_str": "05:59"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (N-7rt9QP-W0): 'Principles of profession statistical graphics'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0142",
+    "video_id": "vcd_018",
+    "query": "Stock market return graphic",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 344,
+      "end_sec": 528,
+      "start_str": "05:44",
+      "end_str": "08:48"
+    },
+    "allowed_interval": {
+      "start_sec": 329,
+      "end_sec": 528,
+      "start_str": "05:29",
+      "end_str": "08:48"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 344,
+          "end_sec": 528,
+          "start_str": "05:44",
+          "end_str": "08:48"
+        },
+        "allowed": {
+          "start_sec": 329,
+          "end_sec": 528,
+          "start_str": "05:29",
+          "end_str": "08:48"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (N-7rt9QP-W0): 'Stock market return graphic'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0143",
+    "video_id": "vcd_019",
+    "query": "Introduction & Outline",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 0,
+      "end_sec": 37,
+      "start_str": "00:00",
+      "end_str": "00:37"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 52,
+      "start_str": "00:00",
+      "end_str": "00:52"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 0,
+          "end_sec": 37,
+          "start_str": "00:00",
+          "end_str": "00:37"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 52,
+          "start_str": "00:00",
+          "end_str": "00:52"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EO7ujgxFAEw): 'Introduction & Outline'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0144",
+    "video_id": "vcd_019",
+    "query": "Radiography & Linear Attenuation Coefficient",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 37,
+      "end_sec": 80,
+      "start_str": "00:37",
+      "end_str": "01:20"
+    },
+    "allowed_interval": {
+      "start_sec": 22,
+      "end_sec": 95,
+      "start_str": "00:22",
+      "end_str": "01:35"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 37,
+          "end_sec": 80,
+          "start_str": "00:37",
+          "end_str": "01:20"
+        },
+        "allowed": {
+          "start_sec": 22,
+          "end_sec": 95,
+          "start_str": "00:22",
+          "end_str": "01:35"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EO7ujgxFAEw): 'Radiography & Linear Attenuation Coefficient'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0145",
+    "video_id": "vcd_019",
+    "query": "Beer's Law (Projection Imaging",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 80,
+      "end_sec": 135,
+      "start_str": "01:20",
+      "end_str": "02:15"
+    },
+    "allowed_interval": {
+      "start_sec": 65,
+      "end_sec": 150,
+      "start_str": "01:05",
+      "end_str": "02:30"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 80,
+          "end_sec": 135,
+          "start_str": "01:20",
+          "end_str": "02:15"
+        },
+        "allowed": {
+          "start_sec": 65,
+          "end_sec": 150,
+          "start_str": "01:05",
+          "end_str": "02:30"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EO7ujgxFAEw): \"Beer's Law (Projection Imaging\"",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0146",
+    "video_id": "vcd_019",
+    "query": "Problems with Conventional Radiography",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "medium",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 135,
+      "end_sec": 176,
+      "start_str": "02:15",
+      "end_str": "02:56"
+    },
+    "allowed_interval": {
+      "start_sec": 120,
+      "end_sec": 191,
+      "start_str": "02:00",
+      "end_str": "03:11"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 135,
+          "end_sec": 176,
+          "start_str": "02:15",
+          "end_str": "02:56"
+        },
+        "allowed": {
+          "start_sec": 120,
+          "end_sec": 191,
+          "start_str": "02:00",
+          "end_str": "03:11"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EO7ujgxFAEw): 'Problems with Conventional Radiography'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0147",
+    "video_id": "vcd_019",
+    "query": "Source-Detector Geometries / CT Scan Generation",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 176,
+      "end_sec": 318,
+      "start_str": "02:56",
+      "end_str": "05:18"
+    },
+    "allowed_interval": {
+      "start_sec": 161,
+      "end_sec": 333,
+      "start_str": "02:41",
+      "end_str": "05:33"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 176,
+          "end_sec": 318,
+          "start_str": "02:56",
+          "end_str": "05:18"
+        },
+        "allowed": {
+          "start_sec": 161,
+          "end_sec": 333,
+          "start_str": "02:41",
+          "end_str": "05:33"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EO7ujgxFAEw): 'Source-Detector Geometries / CT Scan Generation'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0148",
+    "video_id": "vcd_019",
+    "query": "Line Integral",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 318,
+      "end_sec": 527,
+      "start_str": "05:18",
+      "end_str": "08:47"
+    },
+    "allowed_interval": {
+      "start_sec": 303,
+      "end_sec": 542,
+      "start_str": "05:03",
+      "end_str": "09:02"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 318,
+          "end_sec": 527,
+          "start_str": "05:18",
+          "end_str": "08:47"
+        },
+        "allowed": {
+          "start_sec": 303,
+          "end_sec": 542,
+          "start_str": "05:03",
+          "end_str": "09:02"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EO7ujgxFAEw): 'Line Integral'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0149",
+    "video_id": "vcd_019",
+    "query": "CT Numbers",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 527,
+      "end_sec": 614,
+      "start_str": "08:47",
+      "end_str": "10:14"
+    },
+    "allowed_interval": {
+      "start_sec": 512,
+      "end_sec": 629,
+      "start_str": "08:32",
+      "end_str": "10:29"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 527,
+          "end_sec": 614,
+          "start_str": "08:47",
+          "end_str": "10:14"
+        },
+        "allowed": {
+          "start_sec": 512,
+          "end_sec": 629,
+          "start_str": "08:32",
+          "end_str": "10:29"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (EO7ujgxFAEw): 'CT Numbers'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0150",
+    "video_id": "vcd_020",
+    "query": "Working Directly with your LoCoBot",
+    "query_lang": "en",
+    "query_style": "keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 9,
+      "end_sec": 110,
+      "start_str": "00:09",
+      "end_str": "01:50"
+    },
+    "allowed_interval": {
+      "start_sec": 0,
+      "end_sec": 125,
+      "start_str": "00:00",
+      "end_str": "02:05"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 9,
+          "end_sec": 110,
+          "start_str": "00:09",
+          "end_str": "01:50"
+        },
+        "allowed": {
+          "start_sec": 0,
+          "end_sec": 125,
+          "start_str": "00:00",
+          "end_str": "02:05"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (zD4yg0cwiq4): 'Working Directly with your LoCoBot'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0151",
+    "video_id": "vcd_020",
+    "query": "Minimal Networking Setup",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 110,
+      "end_sec": 259,
+      "start_str": "01:50",
+      "end_str": "04:19"
+    },
+    "allowed_interval": {
+      "start_sec": 95,
+      "end_sec": 274,
+      "start_str": "01:35",
+      "end_str": "04:34"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 110,
+          "end_sec": 259,
+          "start_str": "01:50",
+          "end_str": "04:19"
+        },
+        "allowed": {
+          "start_sec": 95,
+          "end_sec": 274,
+          "start_str": "01:35",
+          "end_str": "04:34"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (zD4yg0cwiq4): 'Minimal Networking Setup'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0152",
+    "video_id": "vcd_020",
+    "query": "Minimal Networking Demo",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 259,
+      "end_sec": 655,
+      "start_str": "04:19",
+      "end_str": "10:55"
+    },
+    "allowed_interval": {
+      "start_sec": 244,
+      "end_sec": 670,
+      "start_str": "04:04",
+      "end_str": "11:10"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 259,
+          "end_sec": 655,
+          "start_str": "04:19",
+          "end_str": "10:55"
+        },
+        "allowed": {
+          "start_sec": 244,
+          "end_sec": 670,
+          "start_str": "04:04",
+          "end_str": "11:10"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (zD4yg0cwiq4): 'Minimal Networking Demo'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0153",
+    "video_id": "vcd_020",
+    "query": "Medium Networking Setup",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 655,
+      "end_sec": 803,
+      "start_str": "10:55",
+      "end_str": "13:23"
+    },
+    "allowed_interval": {
+      "start_sec": 640,
+      "end_sec": 818,
+      "start_str": "10:40",
+      "end_str": "13:38"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 655,
+          "end_sec": 803,
+          "start_str": "10:55",
+          "end_str": "13:23"
+        },
+        "allowed": {
+          "start_sec": 640,
+          "end_sec": 818,
+          "start_str": "10:40",
+          "end_str": "13:38"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (zD4yg0cwiq4): 'Medium Networking Setup'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0154",
+    "video_id": "vcd_020",
+    "query": "Maximum Networking Setup",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1421,
+      "end_sec": 1511,
+      "start_str": "23:41",
+      "end_str": "25:11"
+    },
+    "allowed_interval": {
+      "start_sec": 1406,
+      "end_sec": 1526,
+      "start_str": "23:26",
+      "end_str": "25:26"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1421,
+          "end_sec": 1511,
+          "start_str": "23:41",
+          "end_str": "25:11"
+        },
+        "allowed": {
+          "start_sec": 1406,
+          "end_sec": 1526,
+          "start_str": "23:26",
+          "end_str": "25:26"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (zD4yg0cwiq4): 'Maximum Networking Setup'",
+    "status": "creator_chapter"
+  },
+  {
+    "query_id": "vcd_q0155",
+    "video_id": "vcd_020",
+    "query": "Maximum Networking Demo",
+    "query_lang": "en",
+    "query_style": "short_keyword",
+    "target_modality": [
+      "speech",
+      "visual"
+    ],
+    "difficulty": "easy",
+    "variant_group": null,
+    "exact_interval": {
+      "start_sec": 1511,
+      "end_sec": 1848,
+      "start_str": "25:11",
+      "end_str": "30:48"
+    },
+    "allowed_interval": {
+      "start_sec": 1496,
+      "end_sec": 1863,
+      "start_str": "24:56",
+      "end_str": "31:03"
+    },
+    "all_intervals": [
+      {
+        "exact": {
+          "start_sec": 1511,
+          "end_sec": 1848,
+          "start_str": "25:11",
+          "end_str": "30:48"
+        },
+        "allowed": {
+          "start_sec": 1496,
+          "end_sec": 1863,
+          "start_str": "24:56",
+          "end_str": "31:03"
+        }
+      }
+    ],
+    "num_occurrences": 1,
+    "evidence": "Creator-annotated YouTube chapter in VidChapters-7M (zD4yg0cwiq4): 'Maximum Networking Demo'",
+    "status": "creator_chapter"
+  }
+]
