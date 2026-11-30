@@ -761,6 +761,7 @@ def run_single_query_v1(
     save_stage2_trace: bool = True,
     cutter_version: str = "v2",
     route_screen_thr: float = 0.80,
+    stage2_unit: str = "mini",
 ) -> tuple[dict[str, Any], dict[str, Any] | None]:
     t0 = time.perf_counter()
     qtext = query["query"]
@@ -922,7 +923,13 @@ def run_single_query_v1(
         _sdir = str(Path(__file__).resolve().parent)
         if _sdir not in sys.path:
             sys.path.insert(0, _sdir)
-        from cutter_v2 import DEFAULT_W8A16_PB_SPEC, cut_span_v2_live
+        from cutter_v2 import (
+            DEFAULT_C2F_SPEC,
+            DEFAULT_W8A16_PB_SPEC,
+            cut_span_v2_live,
+            refine_left_edge_c2f,
+            select_c2f_left_line_idxs,
+        )
 
     # Tinh san bien ngu nghia toan video tu EmbeddingGemma-2 (0ms them GPU!) de cutter_v2 dung truc tiep
     mini_emb = embs["mini_emb"]
@@ -939,6 +946,22 @@ def run_single_query_v1(
         }
         for k, c in enumerate(mini)
     ]
+    global_line: list[dict[str, Any]] | None = None
+    if stage2_unit in ("line", "c2f") and lines:
+        line_emb = embs["line_emb"]
+        l_adj = [1.0]
+        if len(line_emb) > 1:
+            ldots = np.sum(line_emb[1:] * line_emb[:-1], axis=1)
+            l_adj.extend(round(float(x), 4) for x in ldots)
+        global_line = [
+            {
+                "s": round(float(ln["start"]), 2),
+                "e": round(float(ln["end"]), 2),
+                "qsim": round(float(line_sims[k]), 4),
+                "asim": l_adj[k],
+            }
+            for k, ln in enumerate(lines)
+        ]
 
     is_broad = len(qtext.strip().split()) <= 3
     moments: list[dict[str, Any]] = []
@@ -991,24 +1014,52 @@ def run_single_query_v1(
             )
             cut_mode = "visual"
             steps_for_cache = vsteps
+            c2f_left_steps: list[dict[str, Any]] | None = None
+            v2_cut_coarse: list[float] | None = None
         else:
-            local_cids = [
-                mc["clip_id"] for mc in mini
-                if mc["end"] >= win_l and mc["start"] <= win_r
-            ]
-            # Chấm từng bước mini-clip (3-line, stride 2) trong cửa sổ cục bộ
             s_items = []
             steps = []
-            for lcid in local_cids:
-                mc = mini[lcid]
-                f_ref = frames[mc["mid_frame_idx"]]
-                s_items.append((STAGE2_STEP_INSTR, qtext, f_ref["path"], f"[{mc['start']:.1f}s-{mc['end']:.1f}s] {mc['text']}"))
-                steps.append({
-                    "start": float(mc["start"]),
-                    "end": float(mc["end"]),
-                    "change": float(f_ref.get("change", 0.0)),
-                    "is_core": (lcid == cid),
-                })
+            c2f_left_steps = None
+            v2_cut_coarse = None
+            if stage2_unit == "line" and lines:
+                core_s = int(c["line_start"])
+                core_e = int(c["line_end"])
+                local_lidxs = [
+                    li for li, ln in enumerate(lines)
+                    if (float(ln["end"]) >= win_l and float(ln["start"]) <= win_r) or (core_s <= li < core_e)
+                ]
+                # Chấm từng dòng phụ đề rời rạc (1-line, không overlap) để tránh overlap score-bleeding & bật pause-aware
+                for li in local_lidxs:
+                    ln = lines[li]
+                    ls = float(ln["start"])
+                    le = float(ln["end"])
+                    mid = 0.5 * (ls + le)
+                    f_ref = min(frames, key=lambda f: abs(float(f["t"]) - mid))
+                    f_in = [f for f in frames if ls - 0.5 <= float(f["t"]) <= le + 0.5]
+                    vis_chg = max((float(f.get("change", 0.0)) for f in f_in), default=float(f_ref.get("change", 0.0)))
+                    s_items.append((STAGE2_STEP_INSTR, qtext, f_ref["path"], f"[{ls:.1f}s-{le:.1f}s] {ln['text']}"))
+                    steps.append({
+                        "start": ls,
+                        "end": le,
+                        "change": vis_chg,
+                        "is_core": (core_s <= li < core_e),
+                    })
+            else:
+                local_cids = [
+                    mc["clip_id"] for mc in mini
+                    if mc["end"] >= win_l and mc["start"] <= win_r
+                ]
+                # Chấm từng bước mini-clip (3-line, stride 2) trong cửa sổ cục bộ
+                for lcid in local_cids:
+                    mc = mini[lcid]
+                    f_ref = frames[mc["mid_frame_idx"]]
+                    s_items.append((STAGE2_STEP_INSTR, qtext, f_ref["path"], f"[{mc['start']:.1f}s-{mc['end']:.1f}s] {mc['text']}"))
+                    steps.append({
+                        "start": float(mc["start"]),
+                        "end": float(mc["end"]),
+                        "change": float(f_ref.get("change", 0.0)),
+                        "is_core": (lcid == cid),
+                    })
             s_scores = stack.reranker.score_batch(s_items, batch_size=12) if s_items else []
             for st, sc_val in zip(steps, s_scores):
                 st["score"] = float(sc_val)
@@ -1018,6 +1069,33 @@ def run_single_query_v1(
                 if cutter_version == "v2"
                 else (cs_v1, ce_v1)
             )
+            # Coarse-to-Fine Left-Boundary Refinement: chỉ chấm thêm ~4.5 dòng 1-line ngay mép trái (+0.25s/câu)
+            if stage2_unit == "c2f" and cutter_version == "v2" and lines:
+                v2_cut_coarse = [round(max(0.0, min(dur - 1.0, cs)), 3), round(max(cs + 1.0, min(dur, ce)), 3)]
+                left_lidxs = select_c2f_left_line_idxs(
+                    lines, cs, anchor_t, max_trim_l=float(DEFAULT_C2F_SPEC["max_trim_l"])
+                )
+                if left_lidxs:
+                    c2f_items = []
+                    c2f_left_steps = []
+                    for li in left_lidxs:
+                        ln = lines[li]
+                        ls = float(ln["start"])
+                        le = float(ln["end"])
+                        mid = 0.5 * (ls + le)
+                        f_ref = min(frames, key=lambda f: abs(float(f["t"]) - mid))
+                        nxt_s = float(lines[li + 1]["start"]) if li + 1 < len(lines) else le
+                        c2f_items.append((STAGE2_STEP_INSTR, qtext, f_ref["path"], f"[{ls:.1f}s-{le:.1f}s] {ln['text']}"))
+                        c2f_left_steps.append({
+                            "line_idx": li,
+                            "start": ls,
+                            "end": le,
+                            "next_start": nxt_s,
+                        })
+                    c2f_scores = stack.reranker.score_batch(c2f_items, batch_size=12)
+                    for st, sc_val in zip(c2f_left_steps, c2f_scores):
+                        st["score"] = float(sc_val)
+                    cs = refine_left_edge_c2f(cs, ce, anchor_t, c2f_left_steps, c2f_spec=DEFAULT_C2F_SPEC)
             cut_mode = "paragraph"
             steps_for_cache = steps
 
@@ -1042,7 +1120,7 @@ def run_single_query_v1(
                 "sc": float(s1_sc) + w_s2 * s2_top2,
             })
         if save_stage2_trace:
-            stage2_trace_entries.append({
+            tr_ent = {
                 "rank_idx": rank_idx,
                 "clip_id": cid,
                 "stage1_score": round(float(s1_sc), 5),
@@ -1053,7 +1131,12 @@ def run_single_query_v1(
                 "v1_cut": [cs_v1, ce_v1],
                 "v2_cut": [cs, ce],
                 "steps": steps_for_cache,
-            })
+            }
+            if v2_cut_coarse is not None:
+                tr_ent["v2_cut_coarse"] = v2_cut_coarse
+            if c2f_left_steps is not None:
+                tr_ent["c2f_left_steps"] = c2f_left_steps
+            stage2_trace_entries.append(tr_ent)
 
     # Stage-2 Top-4 Reranking cho v2.0 (ket hop bang chung multi-step Stage-2 voi Stage-1)
     jump_sec_final = jump_sec
@@ -1107,9 +1190,12 @@ def run_single_query_v1(
             "p_speech": round(p_speech, 4),
             "p_screen": round(p_screen, 4),
             "jump_seconds": jump_sec,
+            "stage2_unit": stage2_unit,
             "stage2_candidates": stage2_trace_entries,
             "global_mini": global_mini,
         }
+        if global_line is not None:
+            trace_row["global_line"] = global_line
     return pred_row, trace_row
 
 
@@ -1265,6 +1351,7 @@ def main() -> None:
     parser.add_argument("--line-style", choices=["natural", "short"], default="natural", help="Cach gom dong ASR: natural (~6-8s giong v1.0.0) hoac short (~4s)")
     parser.add_argument("--linear-mode", choices=["w8a16", "reranker_w8a16", "w8a8"], default="w8a16", help="Che do tinh toan INT8: w8a16 (tranh loi outlier Qwen3-VL, giu nguyen 7.90GB VRAM) hoac w8a8")
     parser.add_argument("--cutter", choices=["v1", "v2"], default="v2", help="Chọn bộ cắt Stage-2: v1 (heuristic gốc) hoặc v2 (Pedagogical DP)")
+    parser.add_argument("--stage2-unit", choices=["mini", "line", "c2f"], default="mini", help="Đơn vị bước Stage-2 paragraph: mini (3-line, giữ mốc 60.2%), line (1-line thuần), hoặc c2f (Coarse-to-Fine: 3-line + ~4.5 dòng 1-line mép trái, khuyên dùng cho v2.0)")
     parser.add_argument("--route-screen-thr", type=float, default=0.80, help="Ngưỡng hiệu chuẩn Kev-4B rẽ nhánh SCREEN (mặc định 0.80)")
     parser.add_argument("--cache-dir", type=Path, default=None, help="Thư mục cache ASR/frames/embeddings")
     parser.add_argument("--shared-frames-dir", type=Path, default=None, help="Thu muc frames dung chung (de khong phai giai ma lai MP4)")
@@ -1436,7 +1523,7 @@ def main() -> None:
                 except Exception as e2:
                     print(f"[ASR WARN] Pre-pass fallback loi ({e2}), se xu ly tung video.")
 
-    print(f"[INIT] Sẽ chạy {len(all_videos)} video, {len(all_queries)} câu hỏi (asr_mode={args.asr_mode}, linear_mode={args.linear_mode}, cutter={args.cutter}).")
+    print(f"[INIT] Sẽ chạy {len(all_videos)} video, {len(all_queries)} câu hỏi (asr_mode={args.asr_mode}, linear_mode={args.linear_mode}, cutter={args.cutter}, stage2_unit={args.stage2_unit}).")
     print(f"[INIT] Đang nạp UnifiedInt8Stack từ {int8_dir} lên {args.device} ...")
     stack = UnifiedInt8Stack(int8_dir=int8_dir, device=args.device)
 
@@ -1490,6 +1577,7 @@ def main() -> None:
                     save_stage2_trace=True,
                     cutter_version=args.cutter,
                     route_screen_thr=args.route_screen_thr,
+                    stage2_unit=args.stage2_unit,
                 )
                 fp_pred.write(json.dumps(pred_row, ensure_ascii=False) + "\n")
                 fp_pred.flush()
@@ -1511,6 +1599,7 @@ def main() -> None:
     summary["line_style"] = args.line_style
     summary["linear_mode"] = args.linear_mode
     summary["cutter"] = args.cutter
+    summary["stage2_unit"] = args.stage2_unit
     summary["route_screen_thr"] = args.route_screen_thr
     summary["n_videos"] = len(all_videos)
 

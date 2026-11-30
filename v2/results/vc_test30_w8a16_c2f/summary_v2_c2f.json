@@ -1,0 +1,88 @@
+{
+  "source_preds": "/content/drive/MyDrive/video_deepsearch_work/runs/vc_test30_w8a16/predictions_v2_archc_w8a16.jsonl",
+  "c2f_spec_zero_shot": {
+    "tau_abs": 0.3,
+    "pause_boost": 0.25,
+    "pause_gap_sec": 1.5,
+    "max_trim_l": 25.0,
+    "min_dur": 8.0
+  },
+  "top_k_refined": 4,
+  "avg_left_lines_scored_rank1": 3.54,
+  "before": {
+    "n": 241,
+    "exact_jump_pct": 70.54,
+    "exact_jump_cnt": 170,
+    "accepted_jump_pct": 82.99,
+    "accepted_jump_cnt": 200,
+    "r1_iou03_pct": 62.24,
+    "r1_iou05_pct": 38.17,
+    "r1_iou05_cnt": 92,
+    "r1_iou07_pct": 22.82,
+    "r8_iou05_pct": 56.85,
+    "seek_hit1_pct": 62.66,
+    "seek_hit8_pct": 93.36,
+    "miou_top1_pct": 42.9,
+    "mtgs8_pct": 28.22,
+    "median_latency_s": 9.289,
+    "variant_pairs_n": 0,
+    "variant_both_hit_pct": null,
+    "by_style": {
+      "keyword": {
+        "n": 153,
+        "exact_jump_pct": 69.93,
+        "r1_iou05_pct": 38.56,
+        "seek_hit1_pct": 65.36
+      },
+      "short_keyword": {
+        "n": 88,
+        "exact_jump_pct": 71.59,
+        "r1_iou05_pct": 37.5,
+        "seek_hit1_pct": 57.95
+      }
+    }
+  },
+  "after_c2f": {
+    "n": 241,
+    "exact_jump_pct": 70.54,
+    "exact_jump_cnt": 170,
+    "accepted_jump_pct": 82.99,
+    "accepted_jump_cnt": 200,
+    "r1_iou03_pct": 60.58,
+    "r1_iou05_pct": 41.08,
+    "r1_iou05_cnt": 99,
+    "r1_iou07_pct": 24.07,
+    "r8_iou05_pct": 56.85,
+    "seek_hit1_pct": 74.27,
+    "seek_hit8_pct": 95.85,
+    "miou_top1_pct": 42.93,
+    "mtgs8_pct": 28.61,
+    "median_latency_s": 9.289,
+    "variant_pairs_n": 0,
+    "variant_both_hit_pct": null,
+    "by_style": {
+      "keyword": {
+        "n": 153,
+        "exact_jump_pct": 69.93,
+        "r1_iou05_pct": 42.48,
+        "seek_hit1_pct": 73.2
+      },
+      "short_keyword": {
+        "n": 88,
+        "exact_jump_pct": 71.59,
+        "r1_iou05_pct": 38.64,
+        "seek_hit1_pct": 76.14
+      }
+    }
+  },
+  "mcnemar_seek_hit1": {
+    "wins": 29,
+    "losses": 1,
+    "p_value": 5.774199962615967e-08
+  },
+  "mcnemar_r1_iou05": {
+    "wins": 8,
+    "losses": 1,
+    "p_value": 0.0390625
+  }
+}

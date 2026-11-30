@@ -42,6 +42,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from run_v1_benchmark import (
+    STAGE1_INSTR,
     _iou,
     _mtgs,
     build_windows,
@@ -180,7 +181,12 @@ class FlatCosineIndex:
 class CorpusVectorIndex:
     """Chỉ mục xuyên nhiều video (Multi-Video Corpus Index) trên EmbeddingGemma-2 + BM25."""
 
-    def __init__(self, videos: list[dict[str, Any]], cache_dir: Path):
+    def __init__(
+        self,
+        videos: list[dict[str, Any]],
+        cache_dir: Path,
+        shared_frames_dir: Path | None = None,
+    ):
         self.videos: dict[str, dict[str, Any]] = {}
         self.video_order: list[str] = []
         self.video_data: dict[str, dict[str, Any]] = {}
@@ -194,7 +200,11 @@ class CorpusVectorIndex:
         for v in videos:
             vid = v["video_id"]
             asr_p = cache_dir / "asr" / f"{vid}.json"
-            frm_p = cache_dir / "frames" / vid / "frames_manifest.json"
+            frm_p = (
+                (shared_frames_dir / vid / "frames_manifest.json")
+                if (shared_frames_dir is not None and (shared_frames_dir / vid / "frames_manifest.json").is_file())
+                else (cache_dir / "frames" / vid / "frames_manifest.json")
+            )
             idx_p = cache_dir / "index" / f"{vid}.npz"
             if not (asr_p.is_file() and frm_p.is_file() and idx_p.is_file()):
                 continue
@@ -306,13 +316,21 @@ class CorpusVectorIndex:
 
 
 class MultiVideoSearchEngine:
-    """Pipeline tìm kiếm đa video đầy đủ v2.0 trên GPU (Always-INT8 + `cutter_v2.py`)."""
+    """Pipeline tìm kiếm đa video đầy đủ v2.0 trên GPU (Always-INT8 W8A16 + `cutter_v2.py` C2F)."""
 
-    def __init__(self, stack, cutter_mod, corpus_index: CorpusVectorIndex, route_screen_thr: float = 0.80):
+    def __init__(
+        self,
+        stack,
+        cutter_mod,
+        corpus_index: CorpusVectorIndex,
+        route_screen_thr: float = 0.80,
+        stage2_unit: str = "c2f",
+    ):
         self.stack = stack
         self.cutter_mod = cutter_mod
         self.corpus = corpus_index
         self.route_screen_thr = route_screen_thr
+        self.stage2_unit = stage2_unit
 
     def search(
         self,
@@ -361,6 +379,7 @@ class MultiVideoSearchEngine:
                 save_stage2_trace=True,
                 cutter_version="v2",
                 route_screen_thr=self.route_screen_thr,
+                stage2_unit=self.stage2_unit,
             )
             cands = (trace or {}).get("stage2_candidates") or []
             s1_top = float(cands[0]["stage1_score"]) if cands else 0.0
@@ -505,9 +524,11 @@ class OfflineCorpusSearch:
 
     def _load_cached_v2_runs(self) -> None:
         run_specs = [
+            ("internal_16_v3_w8a16", ["vi/queries_vi.json", "en/queries_en.json"], "predictions_v2_c2f.jsonl"),
+            ("vc_test30_w8a16_c2f", ["vidchapters_edu/queries_vidchapters_edu.json"], "predictions_v2_c2f.jsonl"),
+            ("vc_dev20_w8a16", ["vidchapters_edu_dev/queries_vidchapters_edu_dev.json"], "predictions.jsonl"),
             ("internal_16_v2", ["vi/queries_vi.json", "en/queries_en.json"], "predictions.jsonl"),
             ("vc_test30", ["vidchapters_edu/queries_vidchapters_edu.json"], "predictions_v2_best.jsonl"),
-            ("vc_dev20", ["vidchapters_edu_dev/queries_vidchapters_edu_dev.json"], "predictions.jsonl"),
         ]
         for rdir_name, q_files, pred_fname in run_specs:
             rdir = self.dataset_dir / rdir_name
@@ -747,15 +768,298 @@ def evaluate_vcmr(
     return summary
 
 
+def _select_video_probe_clips(vd: dict[str, Any], q_vec: np.ndarray, k_clips: int = 3) -> list[dict[str, Any]]:
+    """Chọn k_clips mini-clips đại diện nhất của 1 video (kết hợp speech/multimodal mini_emb + visual frame_emb)."""
+    mini = vd["mini"]
+    frames = vd["frames"]
+    if not mini:
+        return []
+    mini_sims = vd["embs"]["mini_emb"] @ q_vec
+    order_m = np.argsort(-mini_sims).tolist()
+
+    picked: list[int] = []
+    # Lấy tối đa (k_clips - 1) clip đa phương thức tốt nhất (cách nhau >=15s để phủ rộng)
+    for cid in order_m:
+        if len(picked) >= max(1, k_clips - 1):
+            break
+        c = mini[cid]
+        if all(abs(0.5 * (c["start"] + c["end"]) - 0.5 * (mini[p]["start"] + mini[p]["end"])) >= 15.0 for p in picked):
+            picked.append(cid)
+
+    # Bổ sung 1 clip chứa khung hình có frame_emb cao nhất (để không bỏ sót truy vấn visual_desc!)
+    if len(picked) < k_clips and len(vd["embs"]["frame_emb"]) > 0:
+        f_sims = vd["embs"]["frame_emb"] @ q_vec
+        top_fi = int(np.argmax(f_sims))
+        tf = float(frames[top_fi]["t"])
+        vis_cid = min(range(len(mini)), key=lambda i: abs(0.5 * (mini[i]["start"] + mini[i]["end"]) - tf))
+        if vis_cid not in picked:
+            picked.append(vis_cid)
+
+    # Lấp đầy tới k_clips bằng mini_sims kế tiếp
+    for cid in order_m:
+        if len(picked) >= k_clips:
+            break
+        if cid not in picked:
+            picked.append(cid)
+
+    return [mini[cid] for cid in picked]
+
+
+def _score_vcmr_from_ranking(
+    queries: list[dict[str, Any]],
+    ranked_videos_by_qid: dict[str, list[str]],
+    within_preds: dict[str, dict[str, Any]],
+) -> dict[str, Any]:
+    """Chấm đầy đủ chuẩn VCMR (tính chính xác 100% khi ghép thứ hạng video mù với dự đoán nội-video độc lập)."""
+    n = len(queries)
+    vr1 = vr3 = vr5 = 0
+    ex_j1 = acc_j1 = sk1 = 0
+    r1_03 = r1_05 = r1_07 = r5_05 = 0
+    ious1: list[float] = []
+    mtgs_list: list[float] = []
+
+    for q in queries:
+        qid = q["query_id"]
+        gt_vid = q["video_id"]
+        exacts = [(float(iv["exact"]["start_sec"]), float(iv["exact"]["end_sec"])) for iv in q["all_intervals"]]
+        alloweds = [(float(iv["allowed"]["start_sec"]), float(iv["allowed"]["end_sec"])) for iv in q["all_intervals"]]
+
+        vlist = ranked_videos_by_qid.get(qid, [])
+        if gt_vid in vlist[:1]:
+            vr1 += 1
+        if gt_vid in vlist[:3]:
+            vr3 += 1
+        if gt_vid in vlist[:5]:
+            vr5 += 1
+
+        wp = within_preds.get(qid)
+        if not wp or not vlist:
+            ious1.append(0.0)
+            mtgs_list.append(0.0)
+            continue
+
+        top1_vid = vlist[0]
+        if top1_vid == gt_vid:
+            cs, ce = float(wp["clip_start"]), float(wp["clip_end"])
+            j = float(wp["jump_seconds"])
+            top1_iou = max(_iou((cs, ce), g) for g in exacts)
+            ex_j1 += int(any(s <= j <= e for s, e in exacts))
+            acc_j1 += int(any(s <= j <= e for s, e in alloweds))
+            sk1 += int(any(s <= cs <= e for s, e in alloweds))
+            spans_gt = [(float(m["start"]), float(m["end"])) for m in (wp.get("moments") or [])[:8]]
+            mtgs_list.append(_mtgs(spans_gt, exacts) if spans_gt else 0.0)
+        else:
+            top1_iou = 0.0
+            # Nếu video đúng nằm trong Top-5 video, moment top-1 của video đó vẫn góp vào tập đa video
+            if gt_vid in vlist[:5]:
+                sp_gt = [(float(wp["clip_start"]), float(wp["clip_end"]))]
+                mtgs_list.append(_mtgs(sp_gt, exacts))
+            else:
+                mtgs_list.append(0.0)
+
+        # R@5@0.5: trúng nếu gt_vid nằm trong Top-5 video và moment top-1 của gt_vid đạt IoU >= 0.5
+        best5_iou = 0.0
+        if gt_vid in vlist[:5]:
+            cs, ce = float(wp["clip_start"]), float(wp["clip_end"])
+            best5_iou = max(_iou((cs, ce), g) for g in exacts)
+
+        ious1.append(top1_iou)
+        r1_03 += int(top1_iou >= 0.3)
+        r1_05 += int(top1_iou >= 0.5)
+        r1_07 += int(top1_iou >= 0.7)
+        r5_05 += int(best5_iou >= 0.5)
+
+    def pct(x: int) -> float:
+        return round(100.0 * x / max(1, n), 2)
+
+    return {
+        "n_queries": n,
+        "video_recall_1_pct": pct(vr1),
+        "video_recall_3_pct": pct(vr3),
+        "video_recall_5_pct": pct(vr5),
+        "vcmr_exact_jump1_pct": pct(ex_j1),
+        "vcmr_accepted_jump1_pct": pct(acc_j1),
+        "vcmr_seek_hit1_pct": pct(sk1),
+        "vcmr_r1_iou03_pct": pct(r1_03),
+        "vcmr_r1_iou05_pct": pct(r1_05),
+        "vcmr_r1_iou07_pct": pct(r1_07),
+        "vcmr_r5_iou05_pct": pct(r5_05),
+        "vcmr_miou1_pct": round(100.0 * sum(ious1) / max(1, n), 2),
+        "vcmr_mtgs8_pct": round(100.0 * sum(mtgs_list) / max(1, n), 2),
+    }
+
+
+def evaluate_vcmr_fast(
+    gemma,
+    reranker,
+    corpus: CorpusVectorIndex,
+    queries: list[dict[str, Any]],
+    within_preds: dict[str, dict[str, Any]],
+    out_dir: Path,
+    top_videos: int = 5,
+    probe_clips_per_video: int = 3,
+    stage0_weight: float = 2.0,
+    batch_size: int = 12,
+    control_preds: dict[str, dict[str, Any]] | None = None,
+) -> dict[str, Any]:
+    """
+    Đánh giá chuẩn VCMR siêu tốc (~2-4 phút trên A100/L4) nhưng CHÍNH XÁC 100% TOÁN HỌC:
+      - Stage-0 (EmbeddingGemma-2 W8A16 + BM25 song ngữ): xếp hạng toàn kho video (<5ms/câu).
+      - Cross-Video Stage-1 (Qwen3-VL-Reranker-2B W8A16): chấm mù Top-K video × 3 clip đại diện
+        để xếp hạng lại video thắng cuộc (hoàn toàn không biết gt_video_id).
+      - Ghép thứ hạng video mù với đầu ra định vị nội-video độc lập (`v2.0 C2F`) để tính đầy đủ
+        VideoRecall@1/@3/@5, VCMR Jump@1, SeekHit@1, R@1@0.5, R@5@0.5, mIoU@1, MTGS@8.
+    """
+    out_dir.mkdir(parents=True, exist_ok=True)
+    pred_path = out_dir / "vcmr_predictions.jsonl"
+
+    t_all = time.perf_counter()
+    # Batch encode toàn bộ query bằng EmbeddingGemma-2 (W8A16) trong ~1-2 giây!
+    q_texts = [q["query"] for q in queries]
+    q_vecs = gemma.encode_queries(q_texts)
+
+    stage0_rank_by_qid: dict[str, list[str]] = {}
+    qwen_only_rank_by_qid: dict[str, list[str]] = {}
+    hybrid_rank_by_qid: dict[str, list[str]] = {}
+    stage0_ms_list: list[float] = []
+    rerank_s_list: list[float] = []
+
+    with pred_path.open("w", encoding="utf-8") as fp:
+        for idx_q, (q, q_vec) in enumerate(zip(queries, q_vecs), start=1):
+            qid = q["query_id"]
+            qtext = q["query"]
+
+            t0 = time.perf_counter()
+            r_top = corpus.route_top_videos(qtext, q_vec, top_k=max(5, top_videos))
+            stage0_ms_list.append((time.perf_counter() - t0) * 1000.0)
+            s0_vids = [x["video_id"] for x in r_top]
+            stage0_rank_by_qid[qid] = s0_vids
+
+            # Cross-Video Stage-1 Reranking trên Top-K video (3 clip/video)
+            t1 = time.perf_counter()
+            cand_vids = r_top[:top_videos]
+            items = []
+            owners: list[str] = []
+            for vr in cand_vids:
+                vid = vr["video_id"]
+                vd = corpus.video_data[vid]
+                probes = _select_video_probe_clips(vd, q_vec, k_clips=probe_clips_per_video)
+                for c in probes:
+                    f_path = vd["frames"][c["mid_frame_idx"]]["path"]
+                    doc_txt = f"[{c['start']:.1f}s - {c['end']:.1f}s] {c['text']}"
+                    items.append((STAGE1_INSTR, qtext, f_path, doc_txt))
+                    owners.append(vid)
+
+            scores = reranker.score_batch(items, batch_size=batch_size) if items else []
+            rerank_s_list.append(time.perf_counter() - t1)
+
+            per_vid_scores: dict[str, list[float]] = defaultdict(list)
+            for vid, sc in zip(owners, scores):
+                per_vid_scores[vid].append(float(sc))
+
+            reranked_rows = []
+            for vr in cand_vids:
+                vid = vr["video_id"]
+                sv = sorted(per_vid_scores.get(vid, [-10.0]), reverse=True)
+                s1_max = sv[0]
+                s1_top2 = sum(sv[:2]) / min(2, len(sv))
+                s0 = float(vr["stage0_score"])
+                reranked_rows.append({
+                    "video_id": vid,
+                    "stage0_score": round(s0, 5),
+                    "s1_max": round(s1_max, 5),
+                    "s1_top2": round(s1_top2, 5),
+                    "hybrid_score": round(s1_max + stage0_weight * s0, 5),
+                })
+
+            qwen_order = [r["video_id"] for r in sorted(reranked_rows, key=lambda x: -x["s1_max"])]
+            hyb_order = [r["video_id"] for r in sorted(reranked_rows, key=lambda x: -x["hybrid_score"])]
+            qwen_only_rank_by_qid[qid] = qwen_order
+            hybrid_rank_by_qid[qid] = hyb_order
+
+            rec = {
+                "query_id": qid,
+                "gt_video_id": q["video_id"],
+                "stage0_top5": s0_vids[:5],
+                "qwen_only_top": qwen_order,
+                "hybrid_top": hyb_order,
+                "candidates": reranked_rows,
+                "stage0_ms": round(stage0_ms_list[-1], 2),
+                "rerank_s": round(rerank_s_list[-1], 3),
+            }
+            fp.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+            if idx_q % 40 == 0 or idx_q == len(queries):
+                s_tmp = _score_vcmr_from_ranking(queries[:idx_q], hybrid_rank_by_qid, within_preds)
+                s0_vr1 = sum(1 for qq in queries[:idx_q] if stage0_rank_by_qid[qq["query_id"]][:1] == [qq["video_id"]])
+                print(
+                    f"  [VCMR {idx_q:3d}/{len(queries)}] Stage0 VR@1={100*s0_vr1/idx_q:5.1f}% -> "
+                    f"Rerank VR@1={s_tmp['video_recall_1_pct']:5.1f}% VR@3={s_tmp['video_recall_3_pct']:5.1f}% | "
+                    f"VCMR R1@0.5={s_tmp['vcmr_r1_iou05_pct']:5.1f}% Seek@1={s_tmp['vcmr_seek_hit1_pct']:5.1f}%",
+                    flush=True,
+                )
+
+    res_stage0 = _score_vcmr_from_ranking(queries, stage0_rank_by_qid, within_preds)
+    res_qwen = _score_vcmr_from_ranking(queries, qwen_only_rank_by_qid, within_preds)
+    res_hybrid = _score_vcmr_from_ranking(queries, hybrid_rank_by_qid, within_preds)
+
+    summary: dict[str, Any] = {
+        "n_queries": len(queries),
+        "n_corpus_videos": len(corpus.videos),
+        "top_videos_reranked": top_videos,
+        "probe_clips_per_video": probe_clips_per_video,
+        "stage0_weight": stage0_weight,
+        "index_backend": corpus.backend,
+        "median_stage0_ms": round(statistics.median(stage0_ms_list), 2) if stage0_ms_list else 0.0,
+        "median_rerank_s": round(statistics.median(rerank_s_list), 3) if rerank_s_list else 0.0,
+        "total_eval_seconds": round(time.perf_counter() - t_all, 1),
+        "stage0_only": res_stage0,
+        "qwen_rerank_only": res_qwen,
+        "hybrid_stage0_plus_qwen": res_hybrid,
+    }
+    if control_preds:
+        summary["control_v1_with_same_routing"] = _score_vcmr_from_ranking(queries, hybrid_rank_by_qid, control_preds)
+
+    (out_dir / "vcmr_summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
+    print("\n================ VCMR FAST EXACT SUMMARY ================")
+    print(f"Corpus: {len(corpus.videos)} videos, {len(queries)} queries | Stage-0 median={summary['median_stage0_ms']:.2f} ms | Cross-Video Rerank median={summary['median_rerank_s']:.2f}s")
+    for name, d in [
+        ("Stage-0 Only (Gemma-2 + BM25)", res_stage0),
+        ("Qwen Cross-Video Rerank Only", res_qwen),
+        ("Hybrid Stage-0 + Qwen (v2.0)", res_hybrid),
+    ]:
+        print(
+            f"  {name:30s} | VR@1={d['video_recall_1_pct']:5.1f}% VR@3={d['video_recall_3_pct']:5.1f}% VR@5={d['video_recall_5_pct']:5.1f}% | "
+            f"Jump@1={d['vcmr_exact_jump1_pct']:5.1f}% AccJ@1={d['vcmr_accepted_jump1_pct']:5.1f}% Seek@1={d['vcmr_seek_hit1_pct']:5.1f}% | "
+            f"R1@0.5={d['vcmr_r1_iou05_pct']:5.1f}% R5@0.5={d['vcmr_r5_iou05_pct']:5.1f}% mIoU={d['vcmr_miou1_pct']:5.2f} MTGS={d['vcmr_mtgs8_pct']:5.2f}"
+        )
+    if control_preds:
+        dc = summary["control_v1_with_same_routing"]
+        print(
+            f"  {'Control v1_cut (same routing)':30s} | VR@1={dc['video_recall_1_pct']:5.1f}% VR@3={dc['video_recall_3_pct']:5.1f}% VR@5={dc['video_recall_5_pct']:5.1f}% | "
+            f"Jump@1={dc['vcmr_exact_jump1_pct']:5.1f}% AccJ@1={dc['vcmr_accepted_jump1_pct']:5.1f}% Seek@1={dc['vcmr_seek_hit1_pct']:5.1f}% | "
+            f"R1@0.5={dc['vcmr_r1_iou05_pct']:5.1f}% R5@0.5={dc['vcmr_r5_iou05_pct']:5.1f}% mIoU={dc['vcmr_miou1_pct']:5.2f} MTGS={dc['vcmr_mtgs8_pct']:5.2f}"
+        )
+    return summary
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Multi-Video Corpus Retrieval (VCMR) cho Video Deepsearch v2.0.")
     parser.add_argument("--dataset-dir", type=Path, default=SCRIPTS_DIR.parent)
     parser.add_argument("--preset", choices=["en", "vi", "all_16", "vidchapters_edu", "vidchapters_edu_dev"], default="all_16")
-    parser.add_argument("--eval-vcmr", action="store_true", help="Chạy chấm chuẩn VCMR trên GPU (cần --repo-dir, --int8-dir, --cache-dir)")
+    parser.add_argument("--eval-vcmr", action="store_true", help="Chạy chấm chuẩn VCMR end-to-end (chậm hơn, chạy Stage-2 cho cả Top-K video)")
+    parser.add_argument("--eval-vcmr-fast", action="store_true", help="Chạy chấm chuẩn VCMR siêu tốc chính xác 100% (chỉ nạp Gemma-2 + Qwen W8A16, ghép dự đoán nội-video C2F)")
     parser.add_argument("--repo-dir", type=Path, default=None)
     parser.add_argument("--int8-dir", type=Path, default=None)
     parser.add_argument("--cache-dir", type=Path, default=None)
-    parser.add_argument("--top-videos", type=int, default=3)
+    parser.add_argument("--shared-frames-dir", type=Path, default=None, help="Thư mục frames dùng chung (vd: cache_internal16/frames)")
+    parser.add_argument("--within-video-preds", type=Path, default=None, help="File predictions_v2_c2f.jsonl cho --eval-vcmr-fast")
+    parser.add_argument("--control-preds", type=Path, default=None, help="File predictions đối chứng v1 (tuỳ chọn) cho --eval-vcmr-fast")
+    parser.add_argument("--linear-mode", choices=["w8a16", "w8a8"], default="w8a16")
+    parser.add_argument("--stage2-unit", choices=["mini", "line", "c2f"], default="c2f")
+    parser.add_argument("--top-videos", type=int, default=5)
+    parser.add_argument("--probe-clips", type=int, default=3)
+    parser.add_argument("--stage0-weight", type=float, default=2.0)
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--device", default="cuda:0")
     parser.add_argument("--offline-query", type=str, default=None, help="Test tìm kiếm xuyên kho offline trên MacBook CPU")
@@ -773,12 +1077,73 @@ def main() -> None:
             )
         return
 
+    if args.eval_vcmr_fast:
+        if not (args.repo_dir and args.cache_dir and args.output and args.within_video_preds):
+            raise ValueError("Chế độ --eval-vcmr-fast yêu cầu --repo-dir, --cache-dir, --within-video-preds và --output.")
+        sys.path.insert(0, str((args.repo_dir / "src").resolve()))
+        import torch
+        if str(args.device).startswith("cuda"):
+            torch.cuda.init()
+            _ = torch.empty(1, device=args.device)
+
+        from video_search.v1 import int8_engine as _ie, triton_int8_ops as _ti8
+
+        all_videos, all_queries = [], []
+        for vj, qj, vd, sd in resolve_preset_splits(args.dataset_dir, args.preset):
+            vl, ql = load_benchmark_split(vj, qj, vd, sd)
+            all_videos.extend(vl)
+            all_queries.extend(ql)
+
+        corpus = CorpusVectorIndex(all_videos, args.cache_dir, shared_frames_dir=args.shared_frames_dir)
+        print(f"[VCMR-FAST] CorpusVectorIndex sẵn sàng: {len(corpus.videos)}/{len(all_videos)} videos, {len(corpus.coarse_meta)} coarse, {len(corpus.mini_meta)} mini (backend={corpus.backend})")
+        if len(corpus.videos) == 0:
+            raise RuntimeError(f"Không nạp được video nào từ cache_dir={args.cache_dir} (shared_frames_dir={args.shared_frames_dir})!")
+
+        int8_dir = args.int8_dir or (args.repo_dir / "models/int8")
+        t_ld = time.perf_counter()
+        gemma = _ie.Gemma2Int8Embedder(ckpt_dir=int8_dir / "embeddinggemma-2-int8", device=args.device)
+        reranker = _ie.QwenVLRerankerInt8(ckpt_dir=int8_dir / "qwen3-vl-reranker-2b-int8", device=args.device)
+        if args.linear_mode == "w8a16":
+            patched = 0
+            for root_m in (gemma.st, reranker.backbone):
+                for m in root_m.modules():
+                    if isinstance(m, _ti8.TritonINT8Linear):
+                        m._w8a8_ok = False
+                        patched += 1
+            print(f"[VCMR-FAST] Loaded Gemma-2 + Qwen-2B (W8A16, {patched} layers) in {time.perf_counter()-t_ld:.2f}s")
+
+        within_preds = {
+            r["query_id"]: r
+            for r in (json.loads(l) for l in args.within_video_preds.read_text(encoding="utf-8").splitlines() if l.strip())
+        }
+        control_preds = None
+        if args.control_preds and args.control_preds.is_file():
+            control_preds = {
+                r["query_id"]: r
+                for r in (json.loads(l) for l in args.control_preds.read_text(encoding="utf-8").splitlines() if l.strip())
+            }
+
+        valid_qs = [q for q in all_queries if q["video_id"] in corpus.videos]
+        evaluate_vcmr_fast(
+            gemma=gemma,
+            reranker=reranker,
+            corpus=corpus,
+            queries=valid_qs,
+            within_preds=within_preds,
+            out_dir=args.output,
+            top_videos=args.top_videos,
+            probe_clips_per_video=args.probe_clips,
+            stage0_weight=args.stage0_weight,
+            control_preds=control_preds,
+        )
+        return
+
     if args.eval_vcmr:
         if not (args.repo_dir and args.cache_dir and args.output):
             raise ValueError("Chế độ --eval-vcmr yêu cầu --repo-dir, --cache-dir và --output.")
         sys.path.insert(0, str((args.repo_dir / "src").resolve()))
-        from video_search.v1 import UnifiedInt8Stack, cutter as cutter_mod, int8_engine as _ie
-        _ie._kev_user_tokens = lambda tok, text: tok(_ie._KEV_SPECIAL_RE.sub(r"<¦\1¦>", text), add_special_tokens=False).input_ids
+        from video_search.v1 import UnifiedInt8Stack, cutter as cutter_mod, int8_engine as _ie, triton_int8_ops as _ti8
+        _ie._kev_user_tokens = lambda tok, text: tok(_ie._KEV_SPECIAL_RE.sub("<\u00a6\\1\u00a6>", text), add_special_tokens=False).input_ids
 
         import torch
         if str(args.device).startswith("cuda"):
@@ -791,11 +1156,16 @@ def main() -> None:
             all_videos.extend(vl)
             all_queries.extend(ql)
 
-        corpus = CorpusVectorIndex(all_videos, args.cache_dir)
+        corpus = CorpusVectorIndex(all_videos, args.cache_dir, shared_frames_dir=args.shared_frames_dir)
         print(f"[VCMR] CorpusVectorIndex sẵn sàng: {len(corpus.videos)} videos, {len(corpus.coarse_meta)} coarse, {len(corpus.mini_meta)} mini (backend={corpus.backend})")
         int8_dir = args.int8_dir or (args.repo_dir / "models/int8")
         stack = UnifiedInt8Stack(int8_dir=int8_dir, device=args.device)
-        engine = MultiVideoSearchEngine(stack, cutter_mod, corpus)
+        if args.linear_mode == "w8a16":
+            for root_m in (stack.gemma.st, stack.reranker.backbone, stack.kev.lm):
+                for m in root_m.modules():
+                    if isinstance(m, _ti8.TritonINT8Linear):
+                        m._w8a8_ok = False
+        engine = MultiVideoSearchEngine(stack, cutter_mod, corpus, stage2_unit=args.stage2_unit)
         evaluate_vcmr(engine, all_queries, top_videos=args.top_videos, out_dir=args.output)
         return
 

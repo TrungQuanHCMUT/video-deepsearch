@@ -513,3 +513,82 @@ def cut_span_v2_live(
     }
     cs, ce, _, _ = cut_candidate_v2(tr, ent, mode=mode, model_spec=spec)
     return cs, ce
+
+
+# Cấu hình Coarse-to-Fine Left-Boundary Refinement (chấm thêm ~4.5 dòng 1-line ngay mép trái để triệt tiêu overlap score-bleeding)
+DEFAULT_C2F_SPEC: dict[str, Any] = {
+    "tau_abs": 0.30,
+    "pause_boost": 0.25,
+    "pause_gap_sec": 1.5,
+    "max_trim_l": 25.0,
+    "min_dur": 8.0,
+}
+
+
+def select_c2f_left_line_idxs(
+    lines: list[dict[str, Any]],
+    clip_start: float,
+    anchor_t: float,
+    max_trim_l: float = 25.0,
+) -> list[int]:
+    """Chọn đúng các dòng 1-line nằm trong vùng bất định mép trái `[clip_start, min(anchor_t, clip_start + max_trim_l)]`."""
+    upper = min(float(anchor_t) + 0.5, float(clip_start) + float(max_trim_l) + 6.0)
+    return [
+        li
+        for li, ln in enumerate(lines)
+        if float(ln["end"]) > float(clip_start) + 0.5 and float(ln["start"]) <= upper
+    ]
+
+
+def refine_left_edge_c2f(
+    clip_start: float,
+    clip_end: float,
+    anchor_t: float,
+    left_line_steps: list[dict[str, Any]],
+    c2f_spec: dict[str, Any] | None = None,
+) -> float:
+    """Coarse-to-Fine Left-Boundary Refinement: tỉa dòng mở đầu bị overlap score-bleeding dựa trên điểm 1-line và pause gap."""
+    if not left_line_steps:
+        return round(float(clip_start), 3)
+
+    cfg = c2f_spec or DEFAULT_C2F_SPEC
+    tau_abs = float(cfg.get("tau_abs", 0.30))
+    pause_boost = float(cfg.get("pause_boost", 0.25))
+    pause_gap = float(cfg.get("pause_gap_sec", 1.5))
+    max_trim_l = float(cfg.get("max_trim_l", 25.0))
+    min_dur = float(cfg.get("min_dur", 8.0))
+
+    cs = float(clip_start)
+    ce = float(clip_end)
+    upper = min(float(anchor_t) + 0.5, cs + max_trim_l + 6.0)
+    new_cs = cs
+    n = len(left_line_steps)
+
+    for k, st in enumerate(left_line_steps):
+        st_s = float(st["start"])
+        st_e = float(st["end"])
+        if st_e <= cs + 0.5:
+            continue
+        if st_s > upper or (st_s - cs) > max_trim_l:
+            break
+
+        if k + 1 < n:
+            nxt_s = float(left_line_steps[k + 1]["start"])
+        elif st.get("next_start") is not None:
+            nxt_s = float(st["next_start"])
+        else:
+            nxt_s = st_e
+
+        gap_after = max(0.0, nxt_s - st_e)
+        eff_tau = tau_abs + (pause_boost if gap_after > pause_gap else 0.0)
+        if float(st["score"]) < eff_tau:
+            if nxt_s <= float(anchor_t) + 1.0 and (ce - nxt_s) >= min_dur:
+                new_cs = max(new_cs, nxt_s)
+            else:
+                break
+        else:
+            if st_s > new_cs and st_s <= float(anchor_t) + 0.5 and (ce - st_s) >= min_dur:
+                new_cs = st_s
+            break
+
+    return round(max(0.0, min(ce - 1.0, new_cs)), 3)

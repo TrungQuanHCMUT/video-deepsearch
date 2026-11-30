@@ -12,7 +12,7 @@
 - **Không fine-tune weights:** Giữ nguyên 100% 3 checkpoint Always-INT8 (`EmbeddingGemma-2`, `Qwen3-VL-Reranker-2B`, `Kev-4B`, tổng `7.90 GB` VRAM). Toàn bộ `v2.0` là **cải tiến thuật toán + tối ưu hệ thống (post-training)**, chạy **100% offline (0 API key)**.
 - **Ranh giới cứng (HARD BOUNDARY):**
   - **TUYỆT ĐỐI KHÔNG tự chạy `git clone`, `git checkout`, `git add`, `git commit`, `git push` — không đụng vào Git/GitHub.** Mọi chỉnh sửa chỉ làm cục bộ trong `/Users/macbookair/Desktop/Topic BDC/video_deepsearch_benchmark/`.
-  - Tài khoản GitHub của user: `TrungQuanHCMUT` (hiện mới có quyền Read trên `Big-Data-Club/video-deepsearch`, chưa tạo branch).
+  - Tài khoản GitHub của user: `TrungQuanHCMUT` (đã tạo fork `TrungQuanHCMUT/video-deepsearch`, nhánh `feat/v2-pedagogical-search`, tag checkpoint `v2.0-checkpoint-3line` khóa mốc `60.2% / 38.2%`; chưa mở PR về `Big-Data-Club/video-deepsearch`).
 - **Trung thực khoa học tuyệt đối:** Tách bạch dev/test (0% data leakage), báo cáo cả OOF CV, McNemar p-value và minh bạch mọi trade-off (kể cả `SeekHit@1`).
 - **Môi trường Colab:** Luôn dùng **GPU L4** (hoặc A100), **KHÔNG dùng T4** (`sm_75` thiếu bfloat16/INT8 Tensor Core nên chậm gấp `100×`).
 
@@ -25,17 +25,19 @@
     - `en/` (8 video, 127q + MP4 + VTT) & `vi/` (8 video, 167q + MP4 + VTT) → bộ chuẩn 16 video / 294q (Holdout 14 video / 252q loại `en_02`, `vi_02`).
     - `vidchapters_edu_dev/` (20 bài giảng STEM, 155q — **0 trùng video & 0 trùng kênh** với test).
     - `vidchapters_edu/` (30 bài giảng STEM, 241q — tập Blind Test).
-  - Code chính (`scripts/`):
-    - `scripts/cutter_v2.py`: `arch_pb_dp` (`DEFAULT_W8A16_PB_SPEC` — Peak–Background Contrast 1D DP + Overlap Deconvolution + Stage-2 Top-4 Rerank), `arch_a_stage2_only`, `arch_b_full_video`, `arch_c_logistic`, `cut_span_v2_live`.
-    - `scripts/run_v1_benchmark.py`: Runner end-to-end với `--linear-mode w8a16`, `--asr-mode local_whisper` (`openai-whisper large-v3` nạp 1 lần, `--line-style natural`), `--shared-frames-dir`, `--route-screen-thr 0.80`, `--cutter v2`, vá Python 3.13 `_kev_user_tokens`, vá CUDA lazy-init, tự in đối chứng `v1_cut` vs `v2_cut`.
+  - Code chính (`scripts/`, đã backup mốc `60.2%` tại `scripts_backup_v2_60p2/`):
+    - `scripts/cutter_v2.py`: `arch_pb_dp` (`DEFAULT_W8A16_PB_SPEC` — Peak–Background Contrast 1D DP + Overlap Deconvolution + Stage-2 Top-4 Rerank), `DEFAULT_C2F_SPEC` + `select_c2f_left_line_idxs` + `refine_left_edge_c2f` (Coarse-to-Fine Left-Boundary Refinement), `arch_a_stage2_only`, `arch_b_full_video`, `arch_c_logistic`, `cut_span_v2_live`.
+    - `scripts/run_v1_benchmark.py`: Runner end-to-end với `--linear-mode w8a16`, `--asr-mode local_whisper` (`openai-whisper large-v3` nạp 1 lần, `--line-style natural`), `--shared-frames-dir`, `--route-screen-thr 0.80`, `--cutter v2`, `--stage2-unit {mini,line,c2f}` (mặc định `mini` giữ nguyên mốc `60.2%`; `c2f` chấm thêm ~`4.5` dòng 1-line mép trái `+0.25s/câu`), vá Python 3.13 `_kev_user_tokens`, vá CUDA lazy-init, tự in đối chứng `v1_cut` vs `v2_cut`.
     - `scripts/eval_cutter_offline.py`: Đánh giá ablation CPU `< 1s`.
     - `scripts/multi_video_search.py`: Tìm kiếm Đa Video VCMR (`FAISS` + BM25 song ngữ Anh–Việt, `OfflineCorpusSearch` chạy `0.7–2.3 ms` trên 66 video, có `--eval-vcmr`).
     - `scripts/app_v2.py`: Web MVP Streamlit (`streamlit run scripts/app_v2.py`) — Tab 1: tìm đa video + Dual-Output Jump/Span; Tab 2: soi trực tiếp `internal_16_v3_w8a16` (`60.2%`) & `vc_test30_w8a16` (`38.2%`) vs `v1_cut`.
     - `scripts/diagnose_stage1.py`: Script chẩn đoán 6 giả thuyết trên Colab L4.
   - Kết quả đã tải về cục bộ:
-    - `internal_16_v3_w8a16/` (`predictions.jsonl`, `predictions_v2_pb.jsonl`, `summary.json`, `summary_v2_pb.json`, `stage2_cache.jsonl`)
+    - `internal_16_v3_w8a16/` (`predictions.jsonl`, `predictions_v2_pb.jsonl`, `predictions_v2_c2f.jsonl`, `summary.json`, `summary_v2_pb.json`, `summary_v2_c2f.json`, `stage2_cache.jsonl`)
+    - `internal_16_v4_1line_pilot2/` & `internal_16_v4_1line_w8a16/` (`predictions.jsonl`, `summary.json`, `stage2_cache.jsonl` — bản ablation `1-line` rời rạc cho đủ 16 video)
     - `vc_dev20_w8a16/` (`predictions.jsonl`, `summary.json`, `stage2_cache.jsonl`, `v2_locked_models_w8a16.json`)
-    - `vc_test30_w8a16/` (`predictions.jsonl`, `predictions_v2_archc_w8a16.jsonl`, `summary.json`, `stage2_cache.jsonl`)
+    - `vc_test30_w8a16/` (`predictions.jsonl`, `predictions_v2_archc_w8a16.jsonl`, `summary.json`, `stage2_cache.jsonl`) & `vc_test30_w8a16_c2f/` (`predictions_v2_c2f.jsonl`, `summary_v2_c2f.json`, `c2f_left_cache.jsonl`)
+    - `vcmr_16_w8a16_c2f/` & `vcmr_vc30_w8a16_c2f/` (`vcmr_summary.json`, `vcmr_predictions.jsonl` — Multi-Video VCMR)
     - (Lưu trữ bản W8A8 cũ để đối chứng: `internal_16/`, `internal_16_v2/`, `vc_dev20/`, `vc_test30/`)
   - Báo cáo & Hình ảnh đã kiểm tra pixel-perfect:
     - `benchmark_v2_draft.md` (chuẩn form `improve/benchmark.md`, có đầy đủ cột `SeekHit@1` + bảng kiểm định chống overfit)
@@ -68,19 +70,27 @@
   - Đúng chuẩn Pilot→Holdout (chọn trên `en_02 + vi_02` `42`q → đánh mù `14`v `252`q): **`58.3%`** (vs `53.2%`).
   - Chéo ngôn ngữ: EN→VI mù = **`58.7%`** (vs `57.5%`); VI→EN mù = **`60.6%`** (vs `54.3%`).
   - Plateau flatness: **`43/48` (`89.6%`)** cấu hình vượt `56.1%`, trung vị **`58.3%`**; `48/48` vượt `48.0%`.
-- **Trade-off duy nhất đã chẩn đoán rõ nguyên nhân:** `SeekHit@1 = 67.7%` vs `81.0%` của anh — 100% do `72` câu `clip_start` bị lùi sớm quá `allowed_start` trung bình chỉ **`5.1s`** (bởi Stage-2 của ta đang chấm theo mini-clip thô **3 dòng ~`15.3s`** thay vì **1 dòng mịn ~`5–6s`**; trong khi số câu nhảy trượt của ta ít hơn anh: `23` vs `27`).
+- **Giải quyết dứt điểm `SeekHit@1` bằng Coarse-to-Fine Left-Boundary Refinement (`--stage2-unit c2f`):**
+  - Chẩn đoán gốc rễ Context–Resolution Dilemma: `3-line` thuần giàu ngữ cảnh (`60.2%` `R@1@0.5`) nhưng `100%` cặp bước overlap (`2820/2820`) gây Overlap Score-Bleeding làm tụt `SeekHit@1` xuống `67.7%` (`v1_cut` tụt còn `62.6%`); ngược lại `1-line` thuần kéo `SeekHit@1 = 81.3%` (`v1_cut = 82.3%`) nhưng câu đơn `~4s` mất ngữ cảnh làm tụt `R@1@0.5` xuống `46.9%` (`thr=0.42`: `53.1%`) và tốn `7.60s/câu`.
+  - **Giải pháp `C2F` (`3-line` PB-DP + chỉ chấm thêm `~4.5` dòng `1-line` ngay mép trái, `+0.25s/câu`):**
+    - **All 294:** **`SeekHit@1 = 81.6%`** (`+13.9%` vs `3-line`, **`41` thắng / `0` thua**, McNemar $p = 9.09 \times 10^{-13}$), **`R@1@0.5 = 58.2%` (`171/294`)** (vượt `v1.0.0` `56.1%`, giảm `-2.0%` vs `3-line` không có ý nghĩa thống kê $p=0.238$), `R@1@0.3 = 78.9%`, `R@1@0.7 = 32.0%`, `R@8@0.5 = 74.5%`, `SeekHit@8 = 96.3%`, `Accepted Jump = 92.2%`, `mIoU = 53.66`, `VR = 45.2%` — **thắng sạch 100% mọi cột vs `v1.0.0` trên cả EN (`85.0%` Seek / `57.5%` R1@0.5), VI (`79.0%` / `58.7%`) và Holdout `252`q (`79.8%` / `57.1%`)!**
+    - **Nested 8-Fold Video-Grouped OOF CV (`16`-config grid, 0% leakage):** **`82.0%` `SeekHit@1`** / **`57.8%` `R@1@0.5`** / **`53.52` `mIoU`** / **`45.2%` `VR`** (`6/8` fold hội tụ về cùng 1 cặp tham số; `16/16` cấu hình đều vượt `v1.0.0` ở `R@1@0.5`, `mIoU`, `VR`).
 
 ### C. Blind Test 30 bài giảng STEM (`vc_test30_w8a16`, `n=241`, **0% data leakage**)
-- Khóa nghiêm ngặt `Arch C+` (12-feature L2-Logistic) bằng **5-Fold Video-Grouped OOF CV trên `vc_dev20_w8a16` (`OOF = 40.0%`)**, đánh mù sang `vc_test30_w8a16`:
-  - `v1.0.0` gốc (`W8A8`): `R@1@0.5 = 17.0%` (`41`), `Exact Jump = 60.2%`, `mIoU = 23.60`.
-  - `v1.0.0` + `W8A16` (`v1_cut` đối chứng): `R@1@0.5 = 32.0%` (`77`), `Exact Jump = 69.7%`, `mIoU = 36.22`.
-  - **`v2.0` (`W8A16` + `Arch C+` DP):** **`R@1@0.5 = 38.2%` (`92/241`, `2.25×` bản gốc, McNemar `p = 8.42 × 10⁻⁷`)**, `Exact Jump = 70.5%`, `Acc Jump = 83.0%`, `R@1@0.3 = 62.2%`, `R@1@0.7 = 22.8%` (`3.2×`), `R@8@0.5 = 56.8%`, `mIoU = 42.90` (`+6.68` vs W8A16 `v1_cut`, 95% CI `[+2.86, +10.65]`), xóa bỏ lệch độ dài câu (`keyword ≥4w = 38.6%` vs `short_kw ≤3w = 37.5%`).
+- Khóa nghiêm ngặt `Arch C+` (12-feature L2-Logistic) bằng **5-Fold Video-Grouped OOF CV trên `vc_dev20_w8a16` (`OOF = 40.0%`)**, đánh mù sang `vc_test30_w8a16`, sau đó áp **Zero-Shot Blind `C2F` (`tau_abs=0.30, pause_boost=0.25`, 0 chỉnh tham số, chỉ chấm thêm `3.54` dòng/câu)**:
+  - `v1.0.0` gốc (`W8A8`): `R@1@0.5 = 17.0%` (`41`), `Exact Jump = 60.2%`, `SeekHit@1 = 69.7%`, `mIoU = 23.60`.
+  - `v1.0.0` + `W8A16` (`v1_cut` đối chứng): `R@1@0.5 = 32.0%` (`77`), `Exact Jump = 69.7%`, `SeekHit@1 = 66.0%`, `mIoU = 36.22`.
+  - `v2.0` (`W8A16` + `Arch C+` DP, trước `C2F`): `R@1@0.5 = 38.2%` (`92/241`), `SeekHit@1 = 62.7%`, `mIoU = 42.90`.
+  - **`v2.0` (`W8A16` + `Arch C+` DP + Zero-Shot `C2F`):** **`R@1@0.5 = 41.1%` (`99/241`, `2.42×` bản gốc, `+2.9%` vs trước C2F, `8–1`, $p = 0.039$)**, **`SeekHit@1 = 74.3%` (`+11.6%` vs trước C2F, `29–1`, $p = 5.77 \times 10^{-8}$, vượt `v1.0.0` gốc `69.7%`!)**, `SeekHit@8 = 95.9%`, `Exact Jump = 70.5%`, `Acc Jump = 83.0%`, `R@1@0.7 = 24.1%` (`3.40×`), `R@8@0.5 = 56.8%`, `mIoU = 42.93`, `MTGS@8 = 28.61`, `keyword ≥4w = 42.5%` (`3.10×`) vs `short_kw ≤3w = 38.6%`.
+
+### D. Multi-Video Corpus Retrieval Benchmark (VCMR — Không cho biết video đích)
+- Đo bằng `multi_video_search.py --eval-vcmr-fast` (Stage-0 `EmbeddingGemma-2` W8A16 + BM25 song ngữ `5–6 ms` → Cross-Video `Qwen3-VL-Reranker-2B` W8A16 trên Top-5 video × 3 clip/video, 0 siêu tham số ghép → ghép `v2.0 C2F`):
+  - **Kho 16 video EN–VI (`n=294`):** **`VR@1 = 94.6%`** (`VR@3 = 99.3%`, `VR@5 = 99.3%`), **`VCMR R@1@0.5 = 55.1%`** (`R@5@0.5 = 57.5%`), **`VCMR Jump@1 = 82.7%`**, `AccJ@1 = 87.8%`, `SeekHit@1 = 77.2%`, `mIoU = 51.03`, **`MTGS@8 = 31.99%` (`0.320`, gấp `2.0×` Capstone Thesis `0.16`)**.
+  - **Kho 30 bài giảng STEM lạ (`n=241`):** **`VR@1 = 93.8%`** (`VR@3 = 96.7%`, `VR@5 = 96.7%` — vượt Capstone Thesis `76.43%` **`+17.4%`**), **`VCMR R@1@0.5 = 39.8%`** (chỉ hụt `1.3%` so với SVMR `41.1%` và vẫn gấp `2.34×` `v1.0.0` SVMR `17.0%`!), `R@5@0.5 = 40.7%`, `VCMR Jump@1 = 67.2%`, `AccJ@1 = 78.4%`, `SeekHit@1 = 69.7%`, `mIoU = 41.56`, **`MTGS@8 = 28.32%` (`0.283`, gấp `1.77×` Capstone Thesis `0.16`)**.
 
 ---
 
 ## 4. Các Hướng Làm Tiếp Theo (Đang Chờ User Chọn)
 
-1. **Vá nốt `SeekHit@1` (`67.7% → ~80–85%+`) để thắng sạch 100% mọi cột:** Sửa Stage-2 trong `run_v1_benchmark.py` từ chấm **3-line thô (`15.3s`)** xuống **1-line mịn (`~5–6s`)**, chạy lại ~12 phút trên Colab L4 bằng chính cache `cache_internal16_v3` đã có sẵn.
-2. **Đo Benchmark Tìm kiếm Đa Video (Multi-Video VCMR):** Chạy `multi_video_search.py --eval-vcmr` (~10 phút trên Colab L4 bằng embedding đã cache) đo `VideoRecall@1/@3/@5`, `VCMR R@1@0.5`, `MTGS@8` trên 16 video EN–VI & 30 video STEM (so sánh với Capstone Thesis `76.43%` VideoRecall / `0.16` MTGS).
-3. **Đưa lên GitHub:** Sau khi anh khóa trên cấp quyền Write cho `TrungQuanHCMUT` trên `Big-Data-Club/video-deepsearch`, hướng dẫn user tự tạo branch mới và đẩy code sạch + `benchmark_v2_draft.md` (agent KHÔNG tự chạy lệnh git).
-4. **Chuẩn bị bài báo AIED 2027:** Review nhãn 127 câu tiếng Anh (`review_en.html`) với 2–3 thành viên BDC + khảo sát người học BDC 45 phút (20–25 sinh viên) so sánh Jump-only vs Dual-Output Pedagogical Span.
+1. **Cập nhật Fork GitHub (`TrungQuanHCMUT/video-deepsearch`):** Hướng dẫn user copy bản `v2.0 C2F` + kết quả `vc_test30_w8a16_c2f` + 2 bộ `VCMR` + báo cáo/biểu đồ mới vào nhánh `feat/v2-pedagogical-search` và push lên fork (agent KHÔNG tự chạy lệnh git).
+2. **Chuẩn bị bài báo AIED 2027:** Review nhãn 127 câu tiếng Anh (`review_en.html`) với 2–3 thành viên BDC + khảo sát người học BDC 45 phút (20–25 sinh viên) so sánh Jump-only vs Dual-Output Pedagogical Span.

@@ -1,0 +1,94 @@
+{
+  "n": 294,
+  "exact_jump_pct": 86.39,
+  "exact_jump_cnt": 254,
+  "accepted_jump_pct": 92.18,
+  "accepted_jump_cnt": 271,
+  "r1_iou03_pct": 78.91,
+  "r1_iou05_pct": 58.16,
+  "r1_iou05_cnt": 171,
+  "r1_iou07_pct": 31.97,
+  "r8_iou05_pct": 74.49,
+  "seek_hit1_pct": 81.63,
+  "seek_hit8_pct": 96.26,
+  "miou_top1_pct": 53.66,
+  "mtgs8_pct": 31.51,
+  "median_latency_s": 4.594,
+  "variant_pairs_n": 31,
+  "variant_both_hit_pct": 45.16,
+  "by_style": {
+    "keyword": {
+      "n": 66,
+      "exact_jump_pct": 84.85,
+      "r1_iou05_pct": 54.55,
+      "seek_hit1_pct": 75.76
+    },
+    "paraphrase": {
+      "n": 51,
+      "exact_jump_pct": 92.16,
+      "r1_iou05_pct": 56.86,
+      "seek_hit1_pct": 82.35
+    },
+    "question": {
+      "n": 63,
+      "exact_jump_pct": 87.3,
+      "r1_iou05_pct": 69.84,
+      "seek_hit1_pct": 79.37
+    },
+    "short_keyword": {
+      "n": 67,
+      "exact_jump_pct": 92.54,
+      "r1_iou05_pct": 50.75,
+      "seek_hit1_pct": 97.01
+    },
+    "visual_desc": {
+      "n": 47,
+      "exact_jump_pct": 72.34,
+      "r1_iou05_pct": 59.57,
+      "seek_hit1_pct": 70.21
+    }
+  },
+  "c2f_spec": {
+    "tau_abs": 0.3,
+    "pause_boost": 0.25,
+    "pause_gap_sec": 1.5,
+    "max_trim_l": 25.0,
+    "min_dur": 8.0
+  },
+  "pb_spec": {
+    "dp": {
+      "temp": 1.0,
+      "cap_peak": 1.4,
+      "pk_drop": 0.95,
+      "pk_temp": 0.65,
+      "w_abs": 0.4,
+      "w_pk": 0.35,
+      "w_gem": 0.15,
+      "asim_pen": 0.2,
+      "smooth_c": 0.65,
+      "thr": 0.48,
+      "onset_bias": 0.06,
+      "left_dist_pen": 0.1,
+      "right_dist_pen": 0.05,
+      "vis_thr": 0.12,
+      "vis_pen": 0.16,
+      "gap_pen": 0.08,
+      "slack": 6.0,
+      "max_span": 240.0,
+      "deconv_l": 0.75,
+      "deconv_r": 0.1
+    },
+    "rerank_w": 0.0,
+    "s2_top2_w": 0.7,
+    "rerank_margin": 0.0
+  },
+  "oof_8fold_video_grouped": {
+    "seek_hit1_pct": 82.0,
+    "r1_iou05_pct": 57.8,
+    "r1_iou03_pct": 78.6,
+    "r1_iou07_pct": 31.3,
+    "r8_iou05_pct": 74.2,
+    "miou_top1_pct": 53.52,
+    "variant_both_hit_pct": 45.2
+  }
+}
